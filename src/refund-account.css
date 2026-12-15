@@ -1,0 +1,11 @@
+.ad-cancel-form .refund-account{margin:16px 0;padding:16px;min-width:0;border:1px solid #9997;display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.refund-account legend{padding:0 6px;font-weight:600;font-size:15px}
+.ad-cancel-form .refund-account :is(p,label){margin:0}
+.refund-account p,.refund-account label:nth-of-type(n+3){grid-column:1/-1}
+.refund-account input:not([type=checkbox]){display:block;width:100%;min-width:0;box-sizing:border-box;padding:10px;margin:5px 0 0;border:1px solid #9999;color:inherit;background:transparent;font:inherit;font-size:16px}
+.ad-cancel-form .refund-account .refund-consent{display:flex;align-items:flex-start;gap:8px}
+.refund-consent input[type=checkbox]{flex:none;width:18px;height:18px;margin:1px 0}
+.refund-transfer dl{display:grid;gap:4px;margin:10px 0;overflow-wrap:anywhere}
+.refund-transfer dt{font-size:12px;opacity:.8}
+.refund-transfer dd{margin:0 0 5px;font-weight:600;user-select:text}
+@media(max-width:580px){.ad-cancel-form .refund-account{grid-template-columns:1fr;padding:12px}}

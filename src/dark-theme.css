@@ -1,0 +1,113 @@
+/* The light theme is unchanged. Neutral whites on charcoal; photography,
+   material swatches and the room preview retain their original colours. */
+.theme-switch{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;width:44px;height:44px;padding:10px;border:1px solid transparent;background:transparent;color:inherit;border-radius:50%;cursor:pointer}
+.theme-switch:hover{background:#f1f2f3;border-color:#d7d9db}
+.theme-switch:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.theme-switch-mobile{display:none}
+@media(max-width:760px){
+ .header-actions .theme-switch-desktop{display:none}
+ .retail-nav .theme-switch-mobile{display:flex;width:100%;height:52px;gap:12px;border-radius:3px;padding:10px 12px;border:1px solid var(--line);margin:16px 0 4px;text-align:left;font-size:14px}
+ .theme-switch-value{margin-left:auto;font-size:12px;color:var(--muted)}
+}
+
+html[data-theme=dark]{
+ --night-base:#181a1c;--night-surface:#222528;--night-raised:#2c3034;--night-hover:#353a40;
+ --night-text:#f0f1f2;--night-muted:#b9bec4;--night-line:#484e55;
+ --ink:var(--night-text);--muted:var(--night-muted);--paper:var(--night-base);--white:var(--night-surface);--line:var(--night-line);
+ --green:var(--night-text);--green2:#d5dae0;--button-hover-bg:var(--night-raised);--button-hover-ink:var(--night-text);
+ color-scheme:dark;background:var(--night-base)
+}
+html[data-theme=dark] body{background:var(--night-base);color:var(--night-text)}
+html[data-theme=dark] :focus-visible{outline-color:#dfe9f5}
+html[data-theme=dark] ::selection{background:#b8cce2;color:#181a1c}
+html[data-theme=dark] :is(.site-header.retail-header,.retail-nav.main-nav,.retail-dropdown,.search-panel,.home-concept,.home-inspiration-journal,.inspiration-article,.shop-page-v7,.shop-editorial-copy,.shop-mood-toolbar,.shop-hero,.journal-studio,.editorial-page,.room-designer,.rooms-overview,.ro-page,.product-detail,.account-page,.ad-page,.contact-page,.auth-page,.quiz-page,.auth-callback){background:var(--night-base);color:var(--night-text)}
+html[data-theme=dark] :is(.site-header,.retail-nav-label>a,.main-nav a,.retail-dropdown h2,.mega-link-grid strong,.mega-guide h3,.page-title,.page-title em,.section-heading h2,.shop-hero h1,.shop-hero h1 em,.auth-form-inner h1,.auth-form-inner label,.journal-teaser h2,.editorial h2,.feature-strip h2,.room-itinerary-final h2,.rd-heading h1 em){color:var(--night-text)}
+html[data-theme=dark] :is(.header-search,.feature-strip,.journal-teaser,.editorial,.quiz-hero,.quiz-card,.quiz-result,.quiz-option span,.mood-room-toolbar,.mood-switcher,.shop-search-v7,.shop-sort select,.product-preview-dialog,.shop-filter-dialog,.auth-card,.ad-card,.summary-box,.order-summary,.account-card,.quick-bag-panel,.registration-success,.care-case,.search-panel){background:var(--night-surface);color:var(--night-text);border-color:var(--night-line)}
+html[data-theme=dark] :is(.sr-offer-bar,.sr-home-offer,.sr-price-update,.sandbox-notice,.sandbox-checkout,.summary,.commerce-note,.ad-stats>a,.ad-address-summary,.ad-sandbox,.order-progress,.auth-room-legend,.rd-auto-scene,.empty-collection,.js-cover,.js-editorial-spread,.js-collage-story,.je-board,.je-practice,.after-sales form,.ad-cancel-form,.ad-payment-prompt,.payment-deadline,.contact-hotline .chat-call-confirm,.guest-receipt){background:var(--night-surface);color:var(--night-text);border-color:var(--night-line)}
+html[data-theme=dark] :is(.sr-offer-bar a,.sr-price-values strong,.shop-product-top h2,.shop-product-top h2 a,.shop-product-bottom,.cart-item h3,.product-buy-row,.product-facts dt,.ad-payment-next,.ad-signout,.ad-cancel-trigger,.ad-sidebar nav a,.ad-stats span,.ad-stats>a>svg,.order-progress .is-complete,.rd-filter-trigger,.rd-filter-menu [role=option],.rd-fit-controls>summary,.auth-password button){color:var(--night-text)}
+html[data-theme=dark] :is(.sr-price-values del,.sr-price-terms,.sr-offer-dates,.product-short-description,.product-delivery-note,.product-detail-sections p,.product-facts dd,.product-facts dt small,.product-gallery figcaption,.product-breadcrumb,.pp-eyebrow,.pp-description,.pp-info dt,.auth-intro,.auth-hint,.auth-note,.auth-eyebrow,.auth-social-divider,.hc-editorial-heading>p,.hc-product-copy p,.ad-order-total>span,.ad-test-label,.ad-payment-prompt p,.ad-payment-review>p,.ad-cancel-form p,.ad-cancel-feedback,.ad-cancel-policy,.payment-deadline small,.sr-order-totals small,.order-timeline,.order-progress li,.rd-fit-copy small,.rd-filter-count,.rd-disclaimer,.quick-bag-panel>p,.care-case small,.guest-private-note,.studio-heading>p,.studio-introduction figcaption,.studio-introduction p,.studio-service-grid p,.studio-numbers span,.studio-section-heading>p,.studio-concept-note,.studio-team-grid .eyebrow,.studio-team-grid .studio-member-bio,.studio-details>div:last-child,.editorial-credit,.studio-mobile-more,.js-index-title p,.js-story-title p,.js-article-text p,.je-board p,.je-board small,.js-more-grid p,.js-sources,.js-editorial-spread p,.js-collage-story p,.section-no){color:var(--night-muted)}
+html[data-theme=dark] .sr-price-saving{color:#bbd7c4!important}
+html[data-theme=dark] :is(.sr-savings-row,.sr-on-sale-filter,.pp-feedback){color:#bbd7c4}
+html[data-theme=dark] :is(input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=color]),select,textarea){background-color:var(--night-surface);color:var(--night-text);border-color:#69717a}
+html[data-theme=dark] :is(input,textarea)::placeholder{color:#aab1b9;opacity:1}
+html[data-theme=dark] :is(input[type=checkbox],input[type=radio],input[type=range]){accent-color:#dce1e7}
+html[data-theme=dark] :is(input,textarea):-webkit-autofill{-webkit-text-fill-color:var(--night-text);-webkit-box-shadow:0 0 0 1000px var(--night-surface) inset}
+html[data-theme=dark] :is(.button,.button-outline,.quick-add,.wishlist-button,.quantity,.pp-quantity,.rd-panel,.rd-fit-controls>summary,.product-detail-sections,.product-detail-sections>details,.product-facts dl>div,.ad-order-card,.ad-cancel-trigger,.shop-search-v7,.shop-sort,.shop-results-head){border-color:var(--night-line)}
+html[data-theme=dark] :is(.button.dark,.button-dark,.header-checkout,.auth-page .auth-submit,.rd-primary,.pp-add,.md-add,.detail-add,.ad-primary,.quick-buy,.shop-page-v7 .shop-purchase-actions>.quick-buy,.receipt-controls .button.dark,.receipt-navigation .button.dark,.order-customer-actions .button.dark){background:#e8ebee;color:#1b1e21;border-color:#e8ebee}
+html[data-theme=dark] :is(.button.dark,.button-dark,.header-checkout,.auth-page .auth-submit,.rd-primary,.pp-add,.md-add,.detail-add,.ad-primary,.quick-buy,.shop-page-v7 .shop-purchase-actions>.quick-buy):not(:disabled):hover{background:#cdd3da;color:#15181b;border-color:#cdd3da}
+html[data-theme=dark] :is(.shop-page-v7 .shop-purchase-actions>.shop-add-button,.auth-page .auth-google,.shop-mood-chip:not(.is-active) span,.shop-mood-chip input:not(:checked)+span,.receipt-controls .button,.receipt-navigation .button){background:var(--night-surface);color:var(--night-text);border-color:#69717a}
+html[data-theme=dark] :is(.shop-page-v7 .shop-purchase-actions>.shop-add-button,.auth-page .auth-google):not(:disabled):hover{background:var(--night-raised);border-color:#b9bec4}
+html[data-theme=dark] :is(.theme-switch:hover,.mega-link-grid a:hover,.mega-link-grid a:focus-visible,.hij-topic:hover,.ad-sidebar nav a:hover,.rd-products .rd-catalog>button:hover){background:var(--night-hover);color:var(--night-text)}
+html[data-theme=dark] :is(.shop-mood-chip input:checked+span,.shop-mood-chip.is-active span,.ad-sidebar nav a[aria-current=page],.rd-catalog>button.is-active,.rd-light-options button[aria-pressed=true],.quiz-option input:checked+span,.shop-view-buttons button.is-active,.care-kind-buttons button[aria-pressed=true]){background:var(--night-raised);color:var(--night-text);border-color:#cbd1d8}
+html[data-theme=dark] :is(.count-badge,.sr-sale-badge,.quick-tag,.shop-product-mood,.shop-mood-label){background:#272c31;color:#f0f1f2;border-color:#6c747d}
+html[data-theme=dark] :is(.heart-btn,.heart-btn.is-saved,.pp-close){background:#f0f1f2;color:#22272c}
+html[data-theme=dark] :is(.ad-avatar,.ad-filter-count,.care-case header span,.quick-bag-quantity button,.order-progress li>span){background:var(--night-raised);color:var(--night-text)}
+html[data-theme=dark] .account-dashboard{--ad-ink:var(--night-text);--ad-muted:var(--night-muted);--ad-line:var(--night-line);--ad-paper:var(--night-surface)}
+html[data-theme=dark] .room-designer{--rd-ink:var(--night-text);--rd-muted:var(--night-muted);--rd-border:var(--night-line);--rd-line:var(--night-line)}
+html[data-theme=dark] :is(.rd-panel,.rd-catalog>button,.rd-background-grid button,.rd-filter-trigger,.rd-filter-menu,.rd-fit-controls>summary,.rd-zoom-dialog){background:var(--night-surface);color:var(--night-text);border-color:var(--night-line)}
+html[data-theme=dark] :is(.rd-filter-menu [role=option].is-highlighted,.rd-filter-menu [role=option][aria-selected=true],.rd-fit-controls[open]>.rd-sliders){background:var(--night-raised);color:var(--night-text)}
+html[data-theme=dark] .rd-filter-trigger[aria-expanded=true]{border-color:#cbd1d8}
+/* Controls placed on the actual room image keep a light surface and dark ink. */
+html[data-theme=dark] :is(.rd-scene-badge,.rd-enlarge){color:#20252b}
+html[data-theme=dark] :is(.floating-bag,.floating-help){background:var(--night-raised);color:var(--night-text);border-color:#727a84;box-shadow:0 6px 24px #0005}
+html[data-theme=dark] :is(.quick-bag-panel footer,.quick-bag-undo){background:var(--night-surface);color:var(--night-text);border-color:var(--night-line)}
+html[data-theme=dark] :is(.error,.auth-message.is-error,[role=alert].error){color:#ffaaa6}
+html[data-theme=dark] .ad-status{background:#30353b;color:#dce1e7}
+html[data-theme=dark] :is(.ad-status-paid,.admin-success){background:#253a30;color:#c3e2ce}
+html[data-theme=dark] .ad-status-pending{background:#3c3427;color:#e8d4ab}
+html[data-theme=dark] :is(.order-progress .is-complete>span,.sr-price-update button){background:#d4dce4;color:#1b2026}
+html[data-theme=dark] .auth-social-divider::before,html[data-theme=dark] .auth-social-divider::after{background:var(--night-line)}
+html[data-theme=dark] .auth-room-divider{background:var(--night-surface)}
+html[data-theme=dark] :is(.site-footer,.footer-promo,.footer-main,.footer-bottom){background:#131517;color:var(--night-text);border-color:var(--night-line)}
+html[data-theme=dark] :is(.site-footer h2,.site-footer h3,.site-footer p,.site-footer small,.site-footer a,.footer-main>div:not(.footer-brand) a){color:#d7dbe0}
+html[data-theme=dark] .site-footer .newsletter button{background:#e8ebee;color:#1b1e21;border-color:#e8ebee}
+/* Admin uses the same contrast hierarchy as the customer account. */
+html[data-theme=dark] :is(.admin-page table,.admin-editor,.admin-config-form,.admin-article-preview,.admin-product-image,.admin-product-placement,.admin-chat-layout>aside>button){background:var(--night-surface);color:var(--night-text);border-color:var(--night-line)}
+html[data-theme=dark] :is(.admin-page th,.admin-tabs button,.admin-page td button,.admin-pagination button,.admin-chat-layout>aside>button.selected,.chat-message,.chat-message.is-own){background:var(--night-raised);color:var(--night-text);border-color:var(--night-line)}
+html[data-theme=dark] :is(.admin-tabs .selected,.admin-tabs button[aria-pressed=true]){background:#dce1e6;color:#1b1e21}
+html[data-theme=dark] :is(.admin-note,.admin-editor-note,.admin-stock-list small,.admin-message small,.delivery-help,.admin-chat-layout>aside small,.admin-conversation>header small,.chat-message>small,.chat-message time){color:var(--night-muted)}
+/* Receipts remain usable on screen; printing always uses white paper. */
+html[data-theme=dark] :is(.receipt-document,.receipt-provider,.receipt-provenance){background:var(--night-surface);color:var(--night-text);border-color:var(--night-line)}
+html[data-theme=dark] :is(.receipt-brand span,.receipt-confirmed p,.receipt-meta dt,.receipt-line-heading,.receipt-controls small){color:var(--night-muted)}
+html[data-theme=dark] .receipt-confirmed>span{background:var(--night-raised)}
+/* The provider owns its embedded UI. Keep native controls in that frame light. */
+html[data-theme=dark] #chtl-chat-iframe{color-scheme:light}
+@media print{
+ html[data-theme=dark],html[data-theme=dark] body{color-scheme:light;background:#fff;color:#111}
+ html[data-theme=dark] .payment-receipt,html[data-theme=dark] .payment-receipt *{color:#222!important;border-color:#bbb!important}
+ html[data-theme=dark] :is(.receipt-document,.receipt-provider,.receipt-provenance,.receipt-confirmed>span){background:#fff!important}
+ .theme-switch{display:none!important}
+}
+
+/* Text and nested surfaces identified in the full-page contrast audit. */
+html[data-theme=dark] .language-switch button{color:var(--night-muted)}
+html[data-theme=dark] .language-switch button[aria-pressed=true]{color:var(--night-text);border-color:var(--night-text)}
+html[data-theme=dark] :is(.catalog-load-more,.shop-mobile-filter-button,.shop-reset-link,.shop-filter-sidebar,.shop-active-filters button,.shop-active-filters a,.rd-products,.rd-background-options){background:var(--night-surface);color:var(--night-text);border-color:var(--night-line)}
+html[data-theme=dark] :is(.shop-filter-options span,.shop-filter-dialog label,.attribute-filter-note,.ro-heading p,.ro-copy p,.ro-bottom,.auth-room-legend span:nth-child(2),.hc-detail-footer a,.hij-heading p,.hij-topic p,.contact-page .editorial-intro>p,.contact-paths p,.contact-form small,.contact-faq p,.information-page p,.product-price p,.je-material-notes li span){color:var(--night-muted)}
+html[data-theme=dark] :is(.ro-heading h1 em,.ro-bottom a){color:var(--night-text)}
+html[data-theme=dark] .journal-refreshed.journal-studio{--jr-ink:var(--night-text);--jr-muted:var(--night-muted);--jr-line:var(--night-line)}
+html[data-theme=dark] :is(.jr-feature,.journal-refreshed .jr-study,.journal-refreshed .je-practice){background:var(--night-surface);color:var(--night-text)}
+html[data-theme=dark] :is(.journal-refreshed .js-index-links a>span,.journal-refreshed .js-article-text p,.jr-study .js-board-label){color:var(--night-muted)}
+html[data-theme=dark] :is(.jr-topics button[aria-pressed=true],.jr-topics button:hover:not([aria-pressed=true])){background:var(--night-raised);color:var(--night-text);border-color:var(--night-line)}
+html[data-theme=dark] :is(.empty-collection,.ec-recommendations){--ec-ink:var(--night-text);--ec-muted:var(--night-muted);--ec-line:var(--night-line);--ec-paper:var(--night-surface)}
+html[data-theme=dark] .ec-primary{background:#e8ebee;color:#1b1e21}
+html[data-theme=dark] .ec-moods a:hover{background:var(--night-raised)}
+html[data-theme=dark] .product-gallery figure figcaption{background:var(--night-base);color:var(--night-muted);padding:12px}
+html[data-theme=dark] .shop-mobile-filter-button span{background:var(--night-raised);color:var(--night-text)}
+html[data-theme=dark] :is(.mood-index-page,.md-page,.home-mood-compact){background:var(--night-base);color:var(--night-text)}
+html[data-theme=dark] :is(.md-product-panel,.md-piece,.md-add-edit,.md-space-options button,.hmc-tabs){background:var(--night-surface);color:var(--night-text);border-color:var(--night-line)}
+html[data-theme=dark] :is(.md-piece[aria-pressed=true],.md-space-options button[aria-pressed=true],.hmc-tabs button[aria-selected=true]){background:var(--night-raised);color:var(--night-text);border-color:#cbd1d8}
+html[data-theme=dark] :is(.mi-collection-layout>aside>p,.mi-card-caption>span,.mi-mood-card>p,.mi-story-label>p,.mi-story-tags>span,.mi-space-caption small,.md-mood-nav>div>a,.md-heading .eyebrow,.md-pieces-heading .eyebrow,.md-heading>p,.md-room-caption,.md-kicker,.md-kicker>span,.md-product-type,.md-shipping,.md-details,.md-piece-copy>small,.md-status,.md-space-options small,.md-room-total,.md-room-availability,.hmc-tabs button,.hmc-copy>span,.hmc-copy p){color:var(--night-muted)}
+html[data-theme=dark] .mi-story-description{color:var(--night-muted)!important}
+html[data-theme=dark] :is(.mi-story-description>span,.md-room-total strong,.md-save,.md-heading>p>span,.hmc-copy a){color:var(--night-text)}
+html[data-theme=dark] .md-mood-nav a[aria-current]{background:var(--night-raised);color:var(--night-text)}
+html[data-theme=dark] .button{background:var(--night-surface);color:var(--night-text)}
+html[data-theme=dark] :is(.ad-delivery-current,.ad-order-id,.ad-order-details p){color:var(--night-muted)}
+html[data-theme=dark] .ad-order-filters button{background:var(--night-surface);color:var(--night-text);border-color:var(--night-line)}
+html[data-theme=dark] .ad-order-filters button[aria-pressed=true]{background:#e8ebee;color:#1b1e21;border-color:#e8ebee}
+html[data-theme=dark] :is(.catalog-notice,.catalog-loading,.toast){background:var(--night-surface);color:var(--night-text);border-color:var(--night-line)}
+
+html[data-theme=dark] :is(.receipt-lines th,.receipt-provenance){background:var(--night-raised)}
+html[data-theme=dark] :is(.receipt-document,.receipt-lines td){color:var(--night-text)}
+html[data-theme=dark] :is(.receipt-lines th,.receipt-lines td small,.receipt-footer h3,.receipt-proof dt){color:var(--night-muted)}
+html[data-theme=dark] :is(.receipt-footer,.receipt-lines td,.receipt-brand,.receipt-totals .receipt-total){border-color:var(--night-line)}

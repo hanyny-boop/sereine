@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Safari textarea zoom regression</title>
+<style>
+body{margin:32px;font:16px/1.5 system-ui;color:#222;background:#fff}
+main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;max-width:900px}
+section{padding:24px;border:1px solid #ccc;border-radius:12px;min-width:0}
+label{display:block;margin-bottom:12px;font-weight:600}
+textarea{box-sizing:border-box;width:100%;font:14px/1.4 system-ui;padding:12px;resize:none;overflow-y:hidden}
+#patched{overflow-x:hidden}
+@media(max-width:600px){main{grid-template-columns:1fr}}
+</style>
+<h1>Safari textarea zoom regression</h1>
+<p>Use Safari page zoom at 125%, 150% and 200%. Leave the fields empty, then type and clear text.</p>
+<main>
+<section><label for="original">Default horizontal overflow</label><textarea id="original" rows="1" placeholder="Type your message here…"></textarea></section>
+<section><label for="patched">Explicit horizontal overflow hidden</label><textarea id="patched" rows="1" placeholder="Type your message here…"></textarea></section>
+</main>
+<p>This independent reproduction does not load Chatling or send messages.</p>
+</html>

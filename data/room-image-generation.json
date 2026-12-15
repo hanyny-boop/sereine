@@ -1,0 +1,55 @@
+{
+  "mode": "built-in image_gen",
+  "images": [
+    {
+      "id": "linen-oak",
+      "source": "/Users/tranthihangny/.codex/generated_images/01a157fd-5208-7c72-8695-f4e135f9687c/exec-ec3dc23e-fb55-4960-b973-81d0ae13751a.png",
+      "prompt": "Use case: photorealistic-natural. Asset type: empty photographic background for Sereine interactive furniture preview. A refined empty living room or bedroom, ivory limewashed plaster wall with a shallow architectural vertical recess at the far right, pale natural oak wide-plank floor, soft diffuse daylight from an unseen window at left. Warm neutral editorial interiors photography, restrained Scandinavian palette. Landscape 3:2 image. Camera faces the main wall straight on, verticals parallel, wall-floor junction horizontal at 60 percent image height; unobstructed floor across bottom 40 percent. Camera at low eye level, 50mm lens, wide enough for a sofa. Center 80 percent of frame entirely empty with no objects. Natural materials with subtle realistic texture, elegant magazine quality. Gentle diffuse illumination suitable for compositing product cutouts. No dramatic streaks of sunlight or hard shadows, no rug, no furniture, no plants, no decorative objects, no text, no logos, no people.",
+      "mode": "built-in image_gen",
+      "path": "site/room-backgrounds-v2/linen-oak.webp",
+      "bytes": 35860
+    },
+    {
+      "id": "warm-walnut",
+      "source": "/Users/tranthihangny/.codex/generated_images/01a157fd-5208-7c72-8695-f4e135f9687c/exec-1c35727c-64d9-4246-ba4e-c7875cea2d9f.png",
+      "prompt": "Use case: photorealistic-natural. Asset type: empty photographic background for Sereine interactive furniture preview. A refined empty contemporary dining room, warm taupe plaster wall with a narrow vertical walnut panel on the far right occupying only 15 percent of image width, medium honey oak floor, indirect warm daylight. Sophisticated calm editorial interior photography. Landscape 3:2 image. Camera faces the main wall straight on, verticals parallel, wall-floor junction horizontal at 60 percent image height; unobstructed floor across bottom 40 percent. Camera at low eye level, 50mm lens, wide enough for a sofa. Center 80 percent of frame entirely empty with no objects. Natural materials with subtle realistic texture, elegant magazine quality. Gentle diffuse illumination suitable for compositing product cutouts. No dramatic streaks of sunlight or hard shadows, no rug, no furniture, no plants, no decorative objects, no text, no logos, no people.",
+      "mode": "built-in image_gen",
+      "path": "site/room-backgrounds-v2/warm-walnut.webp",
+      "bytes": 69722
+    },
+    {
+      "id": "ivory-limestone",
+      "source": "/Users/tranthihangny/.codex/generated_images/01a157fd-5208-7c72-8695-f4e135f9687c/exec-cea646e3-ca15-415c-84a8-281dcfdd7c51.png",
+      "prompt": "Use case: photorealistic-natural. Asset type: empty photographic background for Sereine interactive furniture preview. A refined empty modern bathroom setting, matte warm ivory large-format limestone tiled wall with very faint thin grout, pale beige limestone floor, a shallow built-in niche at the far right margin only, completely empty. Natural diffuse daylight. No sink, bathtub, mirror, taps, accessories or furniture. Landscape 3:2 image. Camera faces the main wall straight on, verticals parallel, wall-floor junction horizontal at 60 percent image height; unobstructed floor across bottom 40 percent. Camera at low eye level, 50mm lens, wide enough for a sofa. Center 80 percent of frame entirely empty with no objects. Natural materials with subtle realistic texture, elegant magazine quality. Gentle diffuse illumination suitable for compositing product cutouts. No dramatic streaks of sunlight or hard shadows, no rug, no furniture, no plants, no decorative objects, no text, no logos, no people.",
+      "mode": "built-in image_gen",
+      "path": "site/room-backgrounds-v2/ivory-limestone.webp",
+      "bytes": 96352
+    },
+    {
+      "id": "travertine-tabletop",
+      "source": "/Users/tranthihangny/.codex/generated_images/01a157fd-5208-7c72-8695-f4e135f9687c/exec-8050cb1c-5e54-432f-847e-1912c2354f8f.png",
+      "prompt": "Use case: photorealistic-natural. Asset type: empty photographic background for Sereine interactive furniture preview. Close-up product photography backdrop: a large empty honed ivory travertine tabletop in front of a warm pale greige plaster wall. The surface back edge is a level horizontal line at 57 percent image height, surface extends to all bottom and side edges without visible front edge. Straight-on view gently looking down onto tabletop. Blank center for compositing a table lamp, no objects or decor. Landscape 3:2 image. Natural materials with subtle realistic texture, elegant magazine quality. Gentle diffuse illumination suitable for compositing product cutouts. No dramatic streaks of sunlight or hard shadows, no rug, no furniture, no plants, no decorative objects, no text, no logos, no people.",
+      "mode": "built-in image_gen",
+      "path": "site/room-backgrounds-v2/travertine-tabletop.webp",
+      "bytes": 136458
+    },
+    {
+      "id": "bedroom-cover-v2",
+      "source": "/Users/tranthihangny/.codex/generated_images/01a157fd-5208-7c72-8695-f4e135f9687c/exec-b815a25e-4d19-4e06-b458-e3dbfe9f0fe6.png",
+      "prompt": "Use case: compositing. Create a sophisticated editorial bedroom photograph for the Sereine home page, wide landscape 3:2. Reference image is the exact bed design: retain its light oak posts, upholstered ivory headboard and rails, simple form and cream bedding. Re-stage this bed in a beautiful lived-in minimalist bedroom, three-quarter view from foot, with full bed visible at center, a small simple walnut bedside table, understated ceramic lamp, softly draped linen curtains at left, warm ivory plaster, natural oak floor and plain pale woven rug. A single branch in a restrained ceramic vase in background. Gentle morning daylight, realistic tactile materials, art-directed like a high-end interiors magazine, calm creamy neutral color palette, depth without clutter. No people, no bold patterns, no text or logos. Leave room around all sides of the bed and keep key furniture within central 60 percent width so the image crops gracefully on mobile. Lower right quieter area for website text overlay.",
+      "reference": "/Users/tranthihangny/Desktop/School/Digital Commercial Web Design/WEB/Sereine1/Sereine-Media/images/bed/698a7b230f473eaf568c53f29b7d83287304f3ee03e122556714248a0fdb0fe7.webp",
+      "mode": "built-in image_gen",
+      "path": "site/room-covers-v2/bedroom-cover-v2.webp",
+      "bytes": 209058
+    },
+    {
+      "id": "bathroom-cover-v2",
+      "source": "/Users/tranthihangny/.codex/generated_images/01a157fd-5208-7c72-8695-f4e135f9687c/exec-fc90a269-e3b4-450a-83be-cae3a656c32c.png",
+      "prompt": "Use case: compositing. Create an elegant editorial bathroom photograph for Sereine home page, landscape 3:2. Reference image defines the exact warm walnut double vanity with pill-shaped recessed carved drawer fronts, small brass knobs and dark stone double basin top; preserve these product details. Place it in a refined spa-like bathroom with warm ivory plaster and subtle light limestone floor, a wide clean rectangular wall mirror with very thin bronze frame, two restrained brass wall-mounted taps aligned over the two basins. Gentle natural daylight from tall window at far left, a neatly folded cream towel and one small ceramic vessel, quiet neutral styling with generous negative space and a realistic sense of architectural depth. Three-quarter front view from slightly to the left showing the full vanity, not a close crop. Sophisticated warm natural magazine photography, realistic reflections and materials. No busy marble patterns, no ornate accessories, no other cabinets, no plants overlapping the vanity, no text, logos or people. Vanity centered in middle 60 percent of frame; lower right simple stone floor reserved for website text.",
+      "reference": "/Users/tranthihangny/Desktop/School/Digital Commercial Web Design/WEB/Sereine1/Sereine-Media/images/bathroom-vanity/dcf9f46cd02a9bed3350e7140302dd3292b90b7ad3b051799eb34abcd4a76cb8.webp",
+      "mode": "built-in image_gen",
+      "path": "site/room-covers-v2/bathroom-cover-v2.webp",
+      "bytes": 139132
+    }
+  ]
+}

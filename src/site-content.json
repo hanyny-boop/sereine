@@ -1,0 +1,2846 @@
+{
+  "moodCovers": {
+    "Calm": "site/mood-scenes-v1/calm.webp",
+    "Cozy": "site/mood-scenes-v1/cozy.webp",
+    "Minimal": "site/mood-scenes-v1/minimal.webp",
+    "Warm": "site/mood-scenes-v3/warm-dining-v3.webp",
+    "Romantic": "site/mood-scenes-v1/romantic.webp",
+    "Energetic": "site/mood-scenes-v3/energetic-living-v3.webp"
+  },
+  "roomCovers": {
+    "living-room": "images/sofa/933a6963dffdae03d62006391fa8305a7258d611d29baf12a528f5da337e73e7.webp",
+    "bedroom": "site/room-covers-v2/bedroom-cover-v2.webp",
+    "dining-room": "site/mood-scenes-v3/warm-dining-v3.webp",
+    "bathroom": "/home-rooms/bathroom-main.jpg"
+  },
+  "moodAlternate": {
+    "Calm": "images/bed/698a7b230f473eaf568c53f29b7d83287304f3ee03e122556714248a0fdb0fe7.webp",
+    "Cozy": "images/armchair/7adb852290bbe741e21aa10551daf766514522d1addc68ca4f8d7af2a6c2c977.webp",
+    "Minimal": "images/sofa/9f55d516fae3e497d0e607652750b68fbf7c00e1fb5fe1d044003ad624556ac7.webp",
+    "Warm": "images/dining-table/8bda08ac11842de21b301f5c0e97e4ea6723204d8d181980abb1e04491768878.webp",
+    "Romantic": "images/bed/58459b1818cb7c4e077db3b3831970799aa46bdb9119acc21b0e3d404b030bcf.webp",
+    "Energetic": "site/mood-scenes-v3/energetic-reading-v3.webp"
+  },
+  "moodIds": {
+    "Calm": [
+      100092,
+      100061,
+      100111,
+      100027
+    ],
+    "Cozy": [
+      100095,
+      100062,
+      100017,
+      100038
+    ],
+    "Minimal": [
+      100368,
+      100108,
+      100119,
+      100021
+    ],
+    "Warm": [
+      100335,
+      100194,
+      100016,
+      100118
+    ],
+    "Romantic": [
+      100450,
+      100288,
+      100018,
+      100257
+    ],
+    "Energetic": [
+      100364,
+      100559,
+      100388,
+      100038
+    ]
+  },
+  "roomProductIds": {
+    "living-room": [
+      100092,
+      100095,
+      100061,
+      100062,
+      100107,
+      100108,
+      100118,
+      100020,
+      100017,
+      100036,
+      100161,
+      100166,
+      100064,
+      100073,
+      100096,
+      100097,
+      100099,
+      100100,
+      100065,
+      100066,
+      100070,
+      100072,
+      100075,
+      100112,
+      100114,
+      100026,
+      100028,
+      100034,
+      100295,
+      100305,
+      100246,
+      100248,
+      100251,
+      100030
+    ],
+    "dining-room": [
+      100051,
+      100053,
+      100001,
+      100002,
+      100016,
+      100025,
+      100036,
+      100331,
+      100004,
+      100005,
+      100010,
+      100009,
+      100011,
+      100012,
+      100055,
+      100026,
+      100028,
+      100034,
+      100295,
+      100305,
+      100246,
+      100248,
+      100251
+    ],
+    "bedroom": [
+      100273,
+      100450,
+      100288,
+      100465,
+      100077,
+      100017,
+      100027,
+      100059,
+      100285,
+      100065,
+      100066,
+      100070,
+      100072,
+      100075,
+      100277,
+      100454,
+      100026,
+      100028,
+      100034,
+      100295,
+      100305,
+      100246,
+      100248,
+      100251,
+      100030
+    ],
+    "bathroom": [
+      100221,
+      100396,
+      100084,
+      100238,
+      100240,
+      100245,
+      100225,
+      100228,
+      100242,
+      100243
+    ]
+  },
+  "featuredIds": [
+    100092,
+    100061,
+    100051,
+    100273,
+    100221,
+    100311,
+    100016,
+    100288
+  ],
+  "catalogIds": [
+    100092,
+    100124,
+    100362,
+    100594,
+    100093,
+    100126,
+    100368,
+    100595,
+    100094,
+    100127,
+    100370,
+    100596,
+    100095,
+    100128,
+    100371,
+    100597,
+    100061,
+    100141,
+    100347,
+    100559,
+    100062,
+    100142,
+    100349,
+    100547,
+    100063,
+    100144,
+    100345,
+    100548,
+    100001,
+    100186,
+    100325,
+    100527,
+    100002,
+    100187,
+    100328,
+    100528,
+    100003,
+    100188,
+    100329,
+    100529,
+    100051,
+    100176,
+    100335,
+    100512,
+    100053,
+    100177,
+    100336,
+    100513,
+    100054,
+    100178,
+    100337,
+    100516,
+    100107,
+    100150,
+    100382,
+    100607,
+    100108,
+    100151,
+    100384,
+    100608,
+    100109,
+    100152,
+    100388,
+    100609,
+    100280,
+    100445,
+    100272,
+    100446,
+    100273,
+    100447,
+    100274,
+    100448,
+    100275,
+    100450,
+    100276,
+    100451,
+    100286,
+    100465,
+    100288,
+    100466,
+    100289,
+    100467,
+    100468,
+    100469,
+    100217,
+    100396,
+    100220,
+    100397,
+    100221,
+    100398,
+    100223,
+    100399,
+    100224,
+    100400,
+    100077,
+    100079,
+    100084,
+    100257,
+    100258,
+    100259,
+    100431,
+    100437,
+    100443,
+    100078,
+    100081,
+    100087,
+    100036,
+    100171,
+    100311,
+    100567,
+    100037,
+    100172,
+    100312,
+    100568,
+    100038,
+    100173,
+    100313,
+    100569,
+    100016,
+    100024,
+    100203,
+    100240,
+    100247,
+    100291,
+    100485,
+    100491,
+    100490,
+    100025,
+    100207,
+    100293,
+    100019,
+    100238,
+    100239,
+    100414,
+    100022,
+    100241,
+    100249,
+    100415,
+    100029,
+    100237,
+    100244,
+    100245,
+    100307,
+    100418,
+    100017,
+    100206,
+    100018,
+    100023,
+    100027,
+    100035,
+    100020,
+    100204,
+    100021,
+    100205,
+    100208,
+    100209,
+    100118,
+    100119,
+    100121,
+    100122,
+    100111,
+    100110,
+    100155,
+    100156,
+    100161,
+    100162,
+    100163,
+    100154,
+    100166,
+    100167,
+    100168,
+    100169,
+    100170,
+    100284,
+    100285,
+    100287,
+    100290,
+    100059,
+    100064,
+    100073,
+    100331,
+    100096,
+    100097,
+    100099,
+    100100,
+    100123,
+    100131,
+    100133,
+    100134,
+    100363,
+    100364,
+    100365,
+    100367,
+    100373,
+    100588,
+    100065,
+    100066,
+    100070,
+    100072,
+    100075,
+    100143,
+    100145,
+    100148,
+    100149,
+    100346,
+    100350,
+    100352,
+    100354,
+    100357,
+    100549,
+    100550,
+    100004,
+    100005,
+    100010,
+    100009,
+    100011,
+    100012,
+    100189,
+    100191,
+    100192,
+    100194,
+    100326,
+    100330,
+    100332,
+    100334,
+    100052,
+    100055,
+    100179,
+    100180,
+    100338,
+    100339,
+    100344,
+    100514,
+    100519,
+    100520,
+    100112,
+    100114,
+    100153,
+    100381,
+    100383,
+    100386,
+    100390,
+    100610,
+    100611,
+    100612,
+    100277,
+    100278,
+    100281,
+    100449,
+    100452,
+    100454,
+    100458,
+    100459,
+    100470,
+    100471,
+    100477,
+    100481,
+    100472,
+    100473,
+    100218,
+    100222,
+    100225,
+    100228,
+    100401,
+    100402,
+    100404,
+    100219,
+    100080,
+    100082,
+    100083,
+    100088,
+    100260,
+    100263,
+    100265,
+    100430,
+    100432,
+    100433,
+    100039,
+    100040,
+    100041,
+    100046,
+    100174,
+    100314,
+    100315,
+    100316,
+    100321,
+    100570,
+    100026,
+    100028,
+    100034,
+    100210,
+    100211,
+    100212,
+    100214,
+    100292,
+    100295,
+    100305,
+    100242,
+    100410,
+    100413,
+    100417,
+    100243,
+    100411,
+    100246,
+    100248,
+    100251,
+    100419,
+    100030,
+    100213,
+    100215,
+    100120,
+    100157,
+    100158,
+    100159,
+    100160,
+    100164,
+    100165
+  ],
+  "heroVideo": "/video/home-v2/home.mp4",
+  "heroVideoHls": "/video/home-v2/index.m3u8",
+  "heroImage": "images/sofa/933a6963dffdae03d62006391fa8305a7258d611d29baf12a528f5da337e73e7.webp",
+  "productTags": {
+    "100092": {
+      "mood_tags": [
+        "Calm",
+        "Minimal"
+      ],
+      "compatible_rooms": [
+        "living-room"
+      ],
+      "cutoutBounds": {
+        "viewBox": "98 453 704 298",
+        "width": 900,
+        "height": 1200
+      }
+    },
+    "100124": {
+      "mood_tags": [
+        "Cozy",
+        "Calm",
+        "Warm"
+      ],
+      "compatible_rooms": [
+        "living-room"
+      ]
+    },
+    "100362": {
+      "mood_tags": [
+        "Cozy",
+        "Calm",
+        "Warm"
+      ],
+      "compatible_rooms": [
+        "living-room"
+      ]
+    },
+    "100594": {
+      "mood_tags": [
+        "Cozy",
+        "Calm",
+        "Warm"
+      ],
+      "compatible_rooms": [
+        "living-room"
+      ]
+    },
+    "100093": {
+      "mood_tags": [
+        "Romantic",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "living-room"
+      ]
+    },
+    "100126": {
+      "mood_tags": [
+        "Cozy",
+        "Calm",
+        "Warm"
+      ],
+      "compatible_rooms": [
+        "living-room"
+      ]
+    },
+    "100368": {
+      "mood_tags": [
+        "Minimal",
+        "Calm"
+      ],
+      "compatible_rooms": [
+        "living-room"
+      ]
+    },
+    "100595": {
+      "mood_tags": [
+        "Cozy",
+        "Calm",
+        "Warm"
+      ],
+      "compatible_rooms": [
+        "living-room"
+      ]
+    },
+    "100094": {
+      "mood_tags": [
+        "Romantic",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "living-room"
+      ]
+    },
+    "100127": {
+      "mood_tags": [
+        "Romantic",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "living-room"
+      ]
+    },
+    "100370": {
+      "mood_tags": [
+        "Romantic",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "living-room"
+      ]
+    },
+    "100596": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "living-room"
+      ]
+    },
+    "100095": {
+      "mood_tags": [
+        "Cozy",
+        "Calm",
+        "Warm"
+      ],
+      "compatible_rooms": [
+        "living-room"
+      ],
+      "cutoutBounds": {
+        "viewBox": "89 418 722 365",
+        "width": 900,
+        "height": 1200
+      }
+    },
+    "100128": {
+      "mood_tags": [
+        "Minimal",
+        "Calm"
+      ],
+      "compatible_rooms": [
+        "living-room"
+      ]
+    },
+    "100371": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "living-room"
+      ]
+    },
+    "100597": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "living-room"
+      ]
+    },
+    "100061": {
+      "mood_tags": [
+        "Calm",
+        "Minimal"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom"
+      ],
+      "cutoutBounds": {
+        "viewBox": "243 304 412 586",
+        "width": 900,
+        "height": 1200
+      }
+    },
+    "100141": {
+      "mood_tags": [
+        "Cozy",
+        "Calm",
+        "Warm"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100347": {
+      "mood_tags": [
+        "Minimal",
+        "Calm"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100559": {
+      "mood_tags": [
+        "Warm",
+        "Cozy",
+        "Energetic"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100062": {
+      "mood_tags": [
+        "Cozy",
+        "Calm",
+        "Warm"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom"
+      ],
+      "cutoutBounds": {
+        "viewBox": "179 258 542 684",
+        "width": 900,
+        "height": 1200
+      }
+    },
+    "100142": {
+      "mood_tags": [
+        "Minimal",
+        "Calm"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100349": {
+      "mood_tags": [
+        "Cozy",
+        "Calm",
+        "Warm"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100547": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100063": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100144": {
+      "mood_tags": [
+        "Calm",
+        "Minimal"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100345": {
+      "mood_tags": [
+        "Cozy",
+        "Calm",
+        "Warm"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100548": {
+      "mood_tags": [
+        "Romantic",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100001": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "dining-room"
+      ],
+      "cutoutBounds": {
+        "viewBox": "285 295 330 609",
+        "width": 900,
+        "height": 1200
+      }
+    },
+    "100186": {
+      "mood_tags": [
+        "Calm",
+        "Minimal"
+      ],
+      "compatible_rooms": [
+        "dining-room"
+      ]
+    },
+    "100325": {
+      "mood_tags": [
+        "Minimal",
+        "Calm"
+      ],
+      "compatible_rooms": [
+        "dining-room"
+      ]
+    },
+    "100527": {
+      "mood_tags": [
+        "Calm",
+        "Minimal"
+      ],
+      "compatible_rooms": [
+        "dining-room"
+      ]
+    },
+    "100002": {
+      "mood_tags": [
+        "Calm",
+        "Minimal"
+      ],
+      "compatible_rooms": [
+        "dining-room"
+      ],
+      "cutoutBounds": {
+        "viewBox": "113 161 674 884",
+        "width": 900,
+        "height": 1200
+      }
+    },
+    "100187": {
+      "mood_tags": [
+        "Calm",
+        "Minimal"
+      ],
+      "compatible_rooms": [
+        "dining-room"
+      ]
+    },
+    "100328": {
+      "mood_tags": [
+        "Minimal",
+        "Calm"
+      ],
+      "compatible_rooms": [
+        "dining-room"
+      ]
+    },
+    "100528": {
+      "mood_tags": [
+        "Energetic",
+        "Warm"
+      ],
+      "compatible_rooms": [
+        "dining-room"
+      ]
+    },
+    "100003": {
+      "mood_tags": [
+        "Minimal",
+        "Calm"
+      ],
+      "compatible_rooms": [
+        "dining-room"
+      ]
+    },
+    "100188": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "dining-room"
+      ]
+    },
+    "100329": {
+      "mood_tags": [
+        "Minimal",
+        "Calm"
+      ],
+      "compatible_rooms": [
+        "dining-room"
+      ]
+    },
+    "100529": {
+      "mood_tags": [
+        "Romantic",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "dining-room"
+      ]
+    },
+    "100051": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "dining-room"
+      ],
+      "cutoutBounds": {
+        "viewBox": "160 431 580 403",
+        "width": 900,
+        "height": 1200
+      }
+    },
+    "100176": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "dining-room"
+      ]
+    },
+    "100335": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "dining-room"
+      ]
+    },
+    "100512": {
+      "mood_tags": [
+        "Minimal",
+        "Calm"
+      ],
+      "compatible_rooms": [
+        "dining-room"
+      ]
+    },
+    "100053": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "dining-room"
+      ],
+      "cutoutBounds": {
+        "viewBox": "133 509 634 246",
+        "width": 900,
+        "height": 1200
+      }
+    },
+    "100177": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "dining-room"
+      ]
+    },
+    "100336": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "dining-room"
+      ]
+    },
+    "100513": {
+      "mood_tags": [
+        "Romantic",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "dining-room"
+      ]
+    },
+    "100054": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "dining-room"
+      ]
+    },
+    "100178": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "dining-room"
+      ]
+    },
+    "100337": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "dining-room"
+      ]
+    },
+    "100516": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "dining-room"
+      ]
+    },
+    "100107": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "living-room"
+      ],
+      "cutoutBounds": {
+        "viewBox": "79 504 742 193",
+        "width": 900,
+        "height": 1200
+      }
+    },
+    "100150": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "living-room"
+      ]
+    },
+    "100382": {
+      "mood_tags": [
+        "Energetic",
+        "Warm"
+      ],
+      "compatible_rooms": [
+        "living-room"
+      ]
+    },
+    "100607": {
+      "mood_tags": [
+        "Calm",
+        "Minimal"
+      ],
+      "compatible_rooms": [
+        "living-room"
+      ]
+    },
+    "100108": {
+      "mood_tags": [
+        "Minimal",
+        "Calm"
+      ],
+      "compatible_rooms": [
+        "living-room"
+      ],
+      "cutoutBounds": {
+        "viewBox": "90 496 721 209",
+        "width": 900,
+        "height": 1200
+      }
+    },
+    "100151": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "living-room"
+      ]
+    },
+    "100384": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "living-room"
+      ]
+    },
+    "100608": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "living-room"
+      ]
+    },
+    "100109": {
+      "mood_tags": [
+        "Minimal",
+        "Calm"
+      ],
+      "compatible_rooms": [
+        "living-room"
+      ]
+    },
+    "100152": {
+      "mood_tags": [
+        "Minimal",
+        "Calm"
+      ],
+      "compatible_rooms": [
+        "living-room"
+      ]
+    },
+    "100388": {
+      "mood_tags": [
+        "Warm",
+        "Cozy",
+        "Energetic"
+      ],
+      "compatible_rooms": [
+        "living-room"
+      ]
+    },
+    "100609": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "living-room"
+      ]
+    },
+    "100280": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "bedroom"
+      ]
+    },
+    "100445": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "bedroom"
+      ]
+    },
+    "100272": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "bedroom"
+      ]
+    },
+    "100446": {
+      "mood_tags": [
+        "Energetic",
+        "Warm"
+      ],
+      "compatible_rooms": [
+        "bedroom"
+      ]
+    },
+    "100273": {
+      "mood_tags": [
+        "Calm",
+        "Minimal"
+      ],
+      "compatible_rooms": [
+        "bedroom"
+      ],
+      "cutoutBounds": {
+        "viewBox": "65 76 1060 607",
+        "width": 1200,
+        "height": 720
+      }
+    },
+    "100447": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "bedroom"
+      ]
+    },
+    "100274": {
+      "mood_tags": [
+        "Calm",
+        "Minimal"
+      ],
+      "compatible_rooms": [
+        "bedroom"
+      ]
+    },
+    "100448": {
+      "mood_tags": [
+        "Romantic",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "bedroom"
+      ]
+    },
+    "100275": {
+      "mood_tags": [
+        "Romantic",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "bedroom"
+      ]
+    },
+    "100450": {
+      "mood_tags": [
+        "Romantic",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "bedroom"
+      ],
+      "cutoutBounds": {
+        "viewBox": "43 254 1139 820",
+        "width": 1200,
+        "height": 1200
+      }
+    },
+    "100276": {
+      "mood_tags": [
+        "Minimal",
+        "Calm"
+      ],
+      "compatible_rooms": [
+        "bedroom"
+      ]
+    },
+    "100451": {
+      "mood_tags": [
+        "Energetic",
+        "Warm"
+      ],
+      "compatible_rooms": [
+        "bedroom"
+      ]
+    },
+    "100286": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "bedroom"
+      ]
+    },
+    "100465": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "bedroom"
+      ],
+      "cutoutBounds": {
+        "viewBox": "122 156 862 959",
+        "width": 1078,
+        "height": 1200
+      }
+    },
+    "100288": {
+      "mood_tags": [
+        "Calm",
+        "Minimal",
+        "Romantic"
+      ],
+      "compatible_rooms": [
+        "bedroom"
+      ],
+      "cutoutBounds": {
+        "viewBox": "279 100 643 535",
+        "width": 1200,
+        "height": 720
+      }
+    },
+    "100466": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "bedroom"
+      ]
+    },
+    "100289": {
+      "mood_tags": [
+        "Calm",
+        "Minimal"
+      ],
+      "compatible_rooms": [
+        "bedroom"
+      ]
+    },
+    "100467": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "bedroom"
+      ]
+    },
+    "100468": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "bedroom"
+      ]
+    },
+    "100469": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "bedroom"
+      ]
+    },
+    "100217": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "bathroom"
+      ]
+    },
+    "100396": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "bathroom"
+      ],
+      "cutoutBounds": {
+        "viewBox": "59 114 1081 632",
+        "width": 1200,
+        "height": 800
+      }
+    },
+    "100220": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "bathroom"
+      ]
+    },
+    "100397": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "bathroom"
+      ]
+    },
+    "100221": {
+      "mood_tags": [
+        "Calm",
+        "Minimal"
+      ],
+      "compatible_rooms": [
+        "bathroom"
+      ],
+      "cutoutBounds": {
+        "viewBox": "174 19 853 1157",
+        "width": 1200,
+        "height": 1200
+      }
+    },
+    "100398": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "bathroom"
+      ]
+    },
+    "100223": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "bathroom"
+      ]
+    },
+    "100399": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "bathroom"
+      ]
+    },
+    "100224": {
+      "mood_tags": [
+        "Calm",
+        "Minimal"
+      ],
+      "compatible_rooms": [
+        "bathroom"
+      ]
+    },
+    "100400": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "bathroom"
+      ]
+    },
+    "100077": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "bedroom",
+        "living-room"
+      ],
+      "cutoutBounds": {
+        "viewBox": "220 35 528 1105",
+        "width": 960,
+        "height": 1200
+      }
+    },
+    "100079": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100084": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "bathroom"
+      ],
+      "cutoutBounds": {
+        "viewBox": "106 292 774 611",
+        "width": 960,
+        "height": 1200
+      }
+    },
+    "100257": {
+      "mood_tags": [
+        "Romantic",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100258": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "bathroom"
+      ]
+    },
+    "100259": {
+      "mood_tags": [
+        "Romantic",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "bedroom",
+        "living-room"
+      ]
+    },
+    "100431": {
+      "mood_tags": [
+        "Minimal",
+        "Calm"
+      ],
+      "compatible_rooms": [
+        "bathroom"
+      ]
+    },
+    "100437": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "bedroom",
+        "living-room"
+      ]
+    },
+    "100443": {
+      "mood_tags": [
+        "Minimal",
+        "Calm"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100078": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "bedroom",
+        "living-room"
+      ]
+    },
+    "100081": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100087": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "bathroom"
+      ]
+    },
+    "100036": {
+      "mood_tags": [
+        "Calm",
+        "Minimal"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom",
+        "dining-room"
+      ],
+      "cutoutBounds": {
+        "viewBox": "20 21 952 1161",
+        "width": 991,
+        "height": 1200
+      }
+    },
+    "100171": {
+      "mood_tags": [
+        "Calm",
+        "Minimal"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom",
+        "dining-room"
+      ]
+    },
+    "100311": {
+      "mood_tags": [
+        "Energetic",
+        "Warm"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom",
+        "dining-room"
+      ]
+    },
+    "100567": {
+      "mood_tags": [
+        "Energetic",
+        "Warm"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom",
+        "dining-room"
+      ]
+    },
+    "100037": {
+      "mood_tags": [
+        "Calm",
+        "Minimal"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom",
+        "dining-room"
+      ]
+    },
+    "100172": {
+      "mood_tags": [
+        "Minimal",
+        "Calm"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom",
+        "dining-room"
+      ]
+    },
+    "100312": {
+      "mood_tags": [
+        "Romantic",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom",
+        "dining-room"
+      ]
+    },
+    "100568": {
+      "mood_tags": [
+        "Romantic",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom",
+        "dining-room"
+      ]
+    },
+    "100038": {
+      "mood_tags": [
+        "Cozy",
+        "Calm",
+        "Warm",
+        "Energetic"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom",
+        "dining-room"
+      ]
+    },
+    "100173": {
+      "mood_tags": [
+        "Calm",
+        "Minimal"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom",
+        "dining-room"
+      ]
+    },
+    "100313": {
+      "mood_tags": [
+        "Romantic",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom",
+        "dining-room"
+      ]
+    },
+    "100569": {
+      "mood_tags": [
+        "Energetic",
+        "Warm"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom",
+        "dining-room"
+      ]
+    },
+    "100016": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "dining-room",
+        "living-room",
+        "bedroom"
+      ],
+      "cutoutBounds": {
+        "viewBox": "112 -1 677 529",
+        "width": 900,
+        "height": 1200
+      }
+    },
+    "100024": {
+      "mood_tags": [
+        "Minimal",
+        "Calm"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom",
+        "dining-room"
+      ]
+    },
+    "100203": {
+      "mood_tags": [
+        "Romantic",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "dining-room",
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100240": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "dining-room",
+        "living-room",
+        "bedroom",
+        "bathroom"
+      ],
+      "cutoutBounds": {
+        "viewBox": "433 170 335 860",
+        "width": 1200,
+        "height": 1200
+      }
+    },
+    "100247": {
+      "mood_tags": [
+        "Romantic",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "bedroom",
+        "living-room",
+        "dining-room"
+      ]
+    },
+    "100291": {
+      "mood_tags": [
+        "Minimal",
+        "Calm"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom",
+        "dining-room"
+      ]
+    },
+    "100485": {
+      "mood_tags": [
+        "Romantic",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom",
+        "dining-room"
+      ]
+    },
+    "100491": {
+      "mood_tags": [
+        "Romantic",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "bedroom",
+        "living-room",
+        "dining-room"
+      ]
+    },
+    "100490": {
+      "mood_tags": [
+        "Romantic",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "dining-room",
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100025": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "dining-room",
+        "living-room",
+        "bedroom"
+      ],
+      "cutoutBounds": {
+        "viewBox": "282 -1 336 902",
+        "width": 900,
+        "height": 1200
+      }
+    },
+    "100207": {
+      "mood_tags": [
+        "Romantic",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "dining-room",
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100293": {
+      "mood_tags": [
+        "Romantic",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "dining-room",
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100019": {
+      "mood_tags": [
+        "Romantic",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom",
+        "dining-room"
+      ]
+    },
+    "100238": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "bathroom"
+      ],
+      "cutoutBounds": {
+        "viewBox": "449 170 302 860",
+        "width": 1200,
+        "height": 1200
+      }
+    },
+    "100239": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom",
+        "dining-room"
+      ]
+    },
+    "100414": {
+      "mood_tags": [
+        "Romantic",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "bathroom"
+      ]
+    },
+    "100022": {
+      "mood_tags": [
+        "Romantic",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom",
+        "dining-room"
+      ]
+    },
+    "100241": {
+      "mood_tags": [
+        "Romantic",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "bathroom"
+      ]
+    },
+    "100249": {
+      "mood_tags": [
+        "Minimal",
+        "Calm"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom",
+        "dining-room"
+      ]
+    },
+    "100415": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "bathroom"
+      ]
+    },
+    "100029": {
+      "mood_tags": [
+        "Calm",
+        "Minimal"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom",
+        "dining-room"
+      ]
+    },
+    "100237": {
+      "mood_tags": [
+        "Romantic",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "bathroom"
+      ]
+    },
+    "100244": {
+      "mood_tags": [
+        "Romantic",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "bedroom",
+        "living-room",
+        "dining-room"
+      ]
+    },
+    "100245": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom",
+        "dining-room",
+        "bathroom"
+      ],
+      "cutoutBounds": {
+        "viewBox": "170 353 860 493",
+        "width": 1200,
+        "height": 1200
+      }
+    },
+    "100307": {
+      "mood_tags": [
+        "Romantic",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "dining-room",
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100418": {
+      "mood_tags": [
+        "Cozy",
+        "Calm",
+        "Warm"
+      ],
+      "compatible_rooms": [
+        "bathroom"
+      ]
+    },
+    "100017": {
+      "mood_tags": [
+        "Cozy",
+        "Calm",
+        "Warm"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom"
+      ],
+      "cutoutBounds": {
+        "viewBox": "179 311 722 578",
+        "width": 900,
+        "height": 1200
+      }
+    },
+    "100206": {
+      "mood_tags": [
+        "Cozy",
+        "Calm",
+        "Warm"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100018": {
+      "mood_tags": [
+        "Romantic",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100023": {
+      "mood_tags": [
+        "Cozy",
+        "Calm",
+        "Warm"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100027": {
+      "mood_tags": [
+        "Calm",
+        "Minimal"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom"
+      ],
+      "cutoutBounds": {
+        "viewBox": "179 258 542 684",
+        "width": 900,
+        "height": 1200
+      }
+    },
+    "100035": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100020": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom"
+      ],
+      "cutoutBounds": {
+        "viewBox": "316 299 269 602",
+        "width": 900,
+        "height": 1200
+      }
+    },
+    "100204": {
+      "mood_tags": [
+        "Energetic",
+        "Warm"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100021": {
+      "mood_tags": [
+        "Minimal",
+        "Calm"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100205": {
+      "mood_tags": [
+        "Minimal",
+        "Calm"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100208": {
+      "mood_tags": [
+        "Romantic",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100209": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100118": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom"
+      ],
+      "cutoutBounds": {
+        "viewBox": "89 286 722 627",
+        "width": 900,
+        "height": 1200
+      }
+    },
+    "100119": {
+      "mood_tags": [
+        "Minimal",
+        "Calm"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100121": {
+      "mood_tags": [
+        "Minimal",
+        "Calm"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100122": {
+      "mood_tags": [
+        "Minimal",
+        "Calm"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100111": {
+      "mood_tags": [
+        "Calm",
+        "Minimal"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100110": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100155": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "living-room"
+      ]
+    },
+    "100156": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "living-room"
+      ]
+    },
+    "100161": {
+      "mood_tags": [
+        "Minimal",
+        "Calm"
+      ],
+      "compatible_rooms": [
+        "living-room"
+      ],
+      "cutoutBounds": {
+        "viewBox": "24 138 1150 378",
+        "width": 1200,
+        "height": 600
+      }
+    },
+    "100162": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "living-room"
+      ]
+    },
+    "100163": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "living-room"
+      ]
+    },
+    "100154": {
+      "mood_tags": [
+        "Minimal",
+        "Calm"
+      ],
+      "compatible_rooms": [
+        "living-room"
+      ]
+    },
+    "100166": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "living-room"
+      ],
+      "cutoutBounds": {
+        "viewBox": "352 53 498 1088",
+        "width": 1200,
+        "height": 1200
+      }
+    },
+    "100167": {
+      "mood_tags": [
+        "Minimal",
+        "Calm"
+      ],
+      "compatible_rooms": [
+        "living-room"
+      ]
+    },
+    "100168": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "living-room"
+      ]
+    },
+    "100169": {
+      "mood_tags": [
+        "Minimal",
+        "Calm"
+      ],
+      "compatible_rooms": [
+        "living-room"
+      ]
+    },
+    "100170": {
+      "mood_tags": [
+        "Minimal",
+        "Calm"
+      ],
+      "compatible_rooms": [
+        "living-room"
+      ]
+    },
+    "100284": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "bedroom"
+      ]
+    },
+    "100285": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "bedroom"
+      ],
+      "cutoutBounds": {
+        "viewBox": "373 67 455 594",
+        "width": 1200,
+        "height": 720
+      }
+    },
+    "100287": {
+      "mood_tags": [
+        "Minimal",
+        "Calm"
+      ],
+      "compatible_rooms": [
+        "bedroom"
+      ]
+    },
+    "100290": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "bedroom"
+      ]
+    },
+    "100059": {
+      "mood_tags": [
+        "Minimal",
+        "Calm"
+      ],
+      "compatible_rooms": [
+        "bedroom"
+      ],
+      "cutoutBounds": {
+        "viewBox": "134 489 633 222",
+        "width": 900,
+        "height": 1200
+      }
+    },
+    "100064": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom"
+      ],
+      "cutoutBounds": {
+        "viewBox": "209 443 482 666",
+        "width": 900,
+        "height": 1200
+      }
+    },
+    "100073": {
+      "mood_tags": [
+        "Cozy",
+        "Calm",
+        "Warm"
+      ],
+      "compatible_rooms": [
+        "living-room",
+        "bedroom"
+      ],
+      "cutoutBounds": {
+        "viewBox": "179 415 542 369",
+        "width": 900,
+        "height": 1200
+      }
+    },
+    "100331": {
+      "mood_tags": [
+        "Warm",
+        "Cozy"
+      ],
+      "compatible_rooms": [
+        "dining-room"
+      ],
+      "cutoutBounds": {
+        "viewBox": "385 140 437 471",
+        "width": 1200,
+        "height": 720
+      }
+    },
+    "100096": {
+      "cutoutBounds": {
+        "width": 1050,
+        "height": 1400,
+        "viewBox": "55 484 940 442"
+      },
+      "cutout_image": "images/expanded-cutouts/efd7bd0dc6653683cd4a0071c7a853ce779c82ad54d0c77711add37590820ca6.webp",
+      "compatible_rooms": [
+        "living-room"
+      ]
+    },
+    "100097": {
+      "cutoutBounds": {
+        "width": 1050,
+        "height": 1400,
+        "viewBox": "74 549 682 298"
+      },
+      "cutout_image": "images/expanded-cutouts/67021d502a5604189daae4b472fcd9673685a4ceeb446093b802f4ea3704cf99.webp",
+      "compatible_rooms": [
+        "living-room"
+      ]
+    },
+    "100099": {
+      "cutoutBounds": {
+        "width": 1050,
+        "height": 1400,
+        "viewBox": "116 530 819 345"
+      },
+      "cutout_image": "images/expanded-cutouts/7c65777ce40bafd17fb1af85805a24541bc8b53c28dbc4c8424d6a8002a66c3a.webp",
+      "compatible_rooms": [
+        "living-room"
+      ]
+    },
+    "100100": {
+      "cutoutBounds": {
+        "width": 1050,
+        "height": 1400,
+        "viewBox": "101 435 848 526"
+      },
+      "cutout_image": "images/expanded-cutouts/5f8eaa0fe037d2349a77c61acfbb36efce75d2bb6009087bfa404584c88853f2.webp",
+      "compatible_rooms": [
+        "living-room"
+      ]
+    },
+    "100065": {
+      "cutoutBounds": {
+        "width": 1050,
+        "height": 1400,
+        "viewBox": "158 380 735 641"
+      },
+      "cutout_image": "images/expanded-cutouts/70a81d69b32e93f92534a4f512675ebe3061556cb5f8ad8334fcd7ab3f77c0fb.webp",
+      "compatible_rooms": [
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100066": {
+      "cutoutBounds": {
+        "width": 1050,
+        "height": 1400,
+        "viewBox": "134 370 782 652"
+      },
+      "cutout_image": "images/expanded-cutouts/d14e05bb927c055fbc841b33c80b177d0694374f8203f49f2df9602204fff4c5.webp",
+      "compatible_rooms": [
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100070": {
+      "cutoutBounds": {
+        "width": 1050,
+        "height": 1400,
+        "viewBox": "210 289 630 822"
+      },
+      "cutout_image": "images/expanded-cutouts/cc796b30966433c9182e7c12eb42623ffe81e2906ae8c6f3c7c232f119cb839e.webp",
+      "compatible_rooms": [
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100072": {
+      "cutoutBounds": {
+        "width": 1050,
+        "height": 1400,
+        "viewBox": "157 355 736 692"
+      },
+      "cutout_image": "images/expanded-cutouts/f84c1aacd0ca742df9c1bab9904596e838428187e9ef0264249942fbb23a5b16.webp",
+      "compatible_rooms": [
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100075": {
+      "cutoutBounds": {
+        "width": 1050,
+        "height": 1400,
+        "viewBox": "97 321 814 1043"
+      },
+      "cutout_image": "images/expanded-cutouts/a91746accab93a34589b87c98ba4907224738569127f5499b444aad1b1a5b124.webp",
+      "compatible_rooms": [
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100004": {
+      "cutoutBounds": {
+        "width": 1050,
+        "height": 1400,
+        "viewBox": "146 200 758 1005"
+      },
+      "cutout_image": "images/expanded-cutouts/f22acaa0806463a662520be4f9559a8fe637f813cc715f0cfb05fb2082c3976a.webp",
+      "compatible_rooms": [
+        "dining-room"
+      ]
+    },
+    "100005": {
+      "cutoutBounds": {
+        "width": 1050,
+        "height": 1400,
+        "viewBox": "327 355 396 690"
+      },
+      "cutout_image": "images/expanded-cutouts/b1d41051434cc543fcfbbb481795482dfd27ab9d10a14f5b50d3930c711a864f.webp",
+      "compatible_rooms": [
+        "dining-room"
+      ]
+    },
+    "100010": {
+      "cutoutBounds": {
+        "width": 1050,
+        "height": 1400,
+        "viewBox": "97 141 856 1122"
+      },
+      "cutout_image": "images/expanded-cutouts/4c824a4dc4166488d2f822ab090dc5c491277c05ea238d6686f2487af3ce77c0.webp",
+      "compatible_rooms": [
+        "dining-room"
+      ]
+    },
+    "100009": {
+      "cutoutBounds": {
+        "width": 1050,
+        "height": 1400,
+        "viewBox": "205 265 640 1024"
+      },
+      "cutout_image": "images/expanded-cutouts/9714e18a8c5fac8f78694253cc6f19a104075ce7b13fd675c5c7658936b06949.webp",
+      "compatible_rooms": [
+        "dining-room"
+      ]
+    },
+    "100011": {
+      "cutoutBounds": {
+        "width": 1050,
+        "height": 1400,
+        "viewBox": "195 163 660 1070"
+      },
+      "cutout_image": "images/expanded-cutouts/4ec59f02ee2da20945c37a0af008c6904ee604a7289921751aa6b3ff2f1dbeba.webp",
+      "compatible_rooms": [
+        "dining-room"
+      ]
+    },
+    "100012": {
+      "cutoutBounds": {
+        "width": 1050,
+        "height": 1400,
+        "viewBox": "145 198 760 991"
+      },
+      "cutout_image": "images/expanded-cutouts/82cb09670dd8ee1988030537cab045ad2f7934a68baab10475086ce49a69f216.webp",
+      "compatible_rooms": [
+        "dining-room"
+      ]
+    },
+    "100055": {
+      "cutoutBounds": {
+        "width": 1050,
+        "height": 1400,
+        "viewBox": "105 557 840 286"
+      },
+      "cutout_image": "images/expanded-cutouts/38142fc93a69fb22ef287d8e587487f3d63d4444e6df4ca8f4650f59c4dd9daa.webp",
+      "compatible_rooms": [
+        "dining-room"
+      ]
+    },
+    "100112": {
+      "cutoutBounds": {
+        "width": 1050,
+        "height": 1400,
+        "viewBox": "105 522 840 357"
+      },
+      "cutout_image": "images/expanded-cutouts/b10a22a6d839a2426877320646f9c8e73c48bcbc636f3440846ba409e5f0c30b.webp",
+      "compatible_rooms": [
+        "living-room"
+      ]
+    },
+    "100114": {
+      "cutoutBounds": {
+        "width": 1050,
+        "height": 1400,
+        "viewBox": "210 575 630 250"
+      },
+      "cutout_image": "images/expanded-cutouts/68420ec558530431f8c9492bce5976d23a595812155b141417a3e4e1f9d2a8bf.webp",
+      "compatible_rooms": [
+        "living-room"
+      ]
+    },
+    "100277": {
+      "cutoutBounds": {
+        "width": 1400,
+        "height": 840,
+        "viewBox": "49 129 1305 658"
+      },
+      "cutout_image": "images/expanded-cutouts/40b97401e4a50c1e373851d42ff27a51f434a2279ac5792d94d25e3a9aa139ec.webp",
+      "compatible_rooms": [
+        "bedroom"
+      ]
+    },
+    "100454": {
+      "cutoutBounds": {
+        "width": 1254,
+        "height": 1254,
+        "viewBox": "44 315 1194 767"
+      },
+      "cutout_image": "images/expanded-cutouts/963165759d1dff20a01586b555e884a47fe322185967d4d5fee8b938809db2ed.webp",
+      "compatible_rooms": [
+        "bedroom"
+      ]
+    },
+    "100225": {
+      "cutoutBounds": {
+        "width": 1254,
+        "height": 1254,
+        "viewBox": "230 68 794 1116"
+      },
+      "cutout_image": "images/expanded-cutouts/0e59d5e0029d41736c0baab7b796ef6b4de0064eca804c0c770d57d9acd1416f.webp",
+      "compatible_rooms": [
+        "bathroom"
+      ]
+    },
+    "100228": {
+      "cutoutBounds": {
+        "width": 1254,
+        "height": 1254,
+        "viewBox": "220 70 815 1115"
+      },
+      "cutout_image": "images/expanded-cutouts/8ef118bb1fe449e3bbee045fc0ca7f6fef562ee14ca881b12a830bd64f94d7e8.webp",
+      "compatible_rooms": [
+        "bathroom"
+      ]
+    },
+    "100026": {
+      "cutoutBounds": {
+        "width": 1050,
+        "height": 1400,
+        "viewBox": "393 0 264 939"
+      },
+      "cutout_image": "images/expanded-cutouts/f3069ee1ea5d5d9aac9087ac4c5d8b01ffa5ed088b0b980ed36efce8fe0afcc2.webp",
+      "compatible_rooms": [
+        "dining-room",
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100028": {
+      "cutoutBounds": {
+        "width": 1050,
+        "height": 1400,
+        "viewBox": "210 0 630 730"
+      },
+      "cutout_image": "images/expanded-cutouts/3b954ce49f5d601c6b5bacce2c896018459da7b38b0870d3a6ab2c19e61730a4.webp",
+      "compatible_rooms": [
+        "dining-room",
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100034": {
+      "cutoutBounds": {
+        "width": 1050,
+        "height": 1400,
+        "viewBox": "172 2 706 948"
+      },
+      "cutout_image": "images/expanded-cutouts/f09051293e2778de010b43765921d27cb6eb2fd058b9a7ecd92ca58d51e3e43c.webp",
+      "compatible_rooms": [
+        "dining-room",
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100292": {
+      "cutoutBounds": {
+        "width": 1400,
+        "height": 1400,
+        "viewBox": "341 200 718 1000"
+      },
+      "cutout_image": "images/expanded-cutouts/3132cad4e681f3e3ddb93672f4a81e6f89856db85b83b30fa357c14217f3a0fa.webp",
+      "compatible_rooms": [
+        "living-room",
+        "bedroom",
+        "dining-room"
+      ]
+    },
+    "100295": {
+      "cutoutBounds": {
+        "width": 1400,
+        "height": 1400,
+        "viewBox": "200 213 1000 974"
+      },
+      "cutout_image": "images/expanded-cutouts/4ff2d41e23115b75c1d393f0ebeb7bd4f38e1cb85ead717dd062c9fac5e40814.webp",
+      "compatible_rooms": [
+        "dining-room",
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100305": {
+      "cutoutBounds": {
+        "width": 1400,
+        "height": 1400,
+        "viewBox": "509 200 382 1000"
+      },
+      "cutout_image": "images/expanded-cutouts/4a8ab7bc4f78333e10cd5f5a218dc4df2b8135bd7a957780e46d4480f843f196.webp",
+      "compatible_rooms": [
+        "dining-room",
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100242": {
+      "cutoutBounds": {
+        "width": 1400,
+        "height": 1400,
+        "viewBox": "593 200 214 1000"
+      },
+      "cutout_image": "images/expanded-cutouts/8c578872c0e23c3f23911ea07398a1e4c8fbab2463844f0a050ea756786c60ba.webp",
+      "compatible_rooms": [
+        "bathroom"
+      ]
+    },
+    "100243": {
+      "cutoutBounds": {
+        "width": 1400,
+        "height": 1400,
+        "viewBox": "300 200 801 1000"
+      },
+      "cutout_image": "images/expanded-cutouts/da4c968c1eb632be9a8090e8b3ffd170af7940c9ba771d7403cba2ba367bd0f6.webp",
+      "compatible_rooms": [
+        "bathroom"
+      ]
+    },
+    "100246": {
+      "cutoutBounds": {
+        "width": 1400,
+        "height": 1400,
+        "viewBox": "200 436 1000 529"
+      },
+      "cutout_image": "images/expanded-cutouts/467934e3091d09890dfede78d1b67e664c71cf07f9855767506c2430eb81a8a2.webp",
+      "compatible_rooms": [
+        "living-room",
+        "bedroom",
+        "dining-room"
+      ]
+    },
+    "100248": {
+      "cutoutBounds": {
+        "width": 1400,
+        "height": 1400,
+        "viewBox": "200 367 1000 669"
+      },
+      "cutout_image": "images/expanded-cutouts/4498285228aee3babe686a20f2dce6fd103ce7e6a0ec8f6cbd6d34b33e5194d7.webp",
+      "compatible_rooms": [
+        "living-room",
+        "bedroom",
+        "dining-room"
+      ]
+    },
+    "100251": {
+      "cutoutBounds": {
+        "width": 1400,
+        "height": 1400,
+        "viewBox": "200 424 1000 553"
+      },
+      "cutout_image": "images/expanded-cutouts/398b804f08c42c9e31f1eed3d5bf732ddae84b6deeec2b82e9f929a06d169c8a.webp",
+      "compatible_rooms": [
+        "living-room",
+        "bedroom",
+        "dining-room"
+      ]
+    },
+    "100030": {
+      "cutoutBounds": {
+        "width": 1050,
+        "height": 1400,
+        "viewBox": "360 420 331 560"
+      },
+      "cutout_image": "images/expanded-cutouts/a5632b023993e93599c7a6b34245f2a29375ad442986422d8981170b5120796d.webp",
+      "compatible_rooms": [
+        "living-room",
+        "bedroom"
+      ]
+    },
+    "100364": {
+      "mood_tags": [
+        "Cozy",
+        "Calm",
+        "Warm",
+        "Energetic"
+      ]
+    },
+    "100194": {
+      "mood_tags": [
+        "Calm",
+        "Minimal",
+        "Warm"
+      ]
+    }
+  },
+  "studioImage": "site/backgrounds/306ee87894bb465716207acfbaea458fb144bc27fea946c749d9adccd61eb24b.webp",
+  "homeRoomCovers": {
+    "bedroom": "site/room-covers-v2/bedroom-cover-v2.webp",
+    "dining-room": "site/mood-scenes-v3/warm-dining-v3.webp"
+  }
+}

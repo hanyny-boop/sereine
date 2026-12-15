@@ -1,0 +1,10 @@
+{
+  "id": "refresh-your-space-2026-10",
+  "title": "Refresh your space",
+  "enabled": true,
+  "percent": 10,
+  "startsAt": "2026-10-20T00:00:00+07:00",
+  "endsAt": "2026-11-03T00:00:00+07:00",
+  "timeZone": "Asia/Ho_Chi_Minh",
+  "productIds": [100092, 100061, 100027, 100095, 100017, 100038, 100108, 100119, 100051, 100001, 100018, 100257]
+}

@@ -1,0 +1,67 @@
+{
+  "passed": true,
+  "missingFiles": [],
+  "unusedFiles": [],
+  "allRoomProductsHaveTrueAlpha": true,
+  "maxImageBytes": 376920,
+  "products": 181,
+  "productTypes": {
+    "armchair": 12,
+    "bathroom-vanity": 10,
+    "bed": 12,
+    "bedside-table": 8,
+    "ceiling-light": 6,
+    "chest-of-drawers": 4,
+    "coffee-table": 12,
+    "desk": 1,
+    "dining-chair": 12,
+    "dining-table": 12,
+    "floor-lamp": 6,
+    "mirror": 12,
+    "ottoman": 1,
+    "pendant-light": 12,
+    "rocking-chair": 1,
+    "rug": 12,
+    "shelving": 5,
+    "side-table": 6,
+    "sofa": 16,
+    "stool": 1,
+    "table-lamp": 6,
+    "tv-console": 6,
+    "wall-light": 8
+  },
+  "moods": [
+    "Calm",
+    "Cozy",
+    "Minimal",
+    "Warm",
+    "Romantic",
+    "Energetic"
+  ],
+  "rooms": {
+    "living-room": 14,
+    "dining-room": 8,
+    "bedroom": 9,
+    "bathroom": 6
+  },
+  "uniqueRoomProducts": 35,
+  "newCutouts": 13,
+  "backgrounds": 5,
+  "images": 375,
+  "totalBytes": 25731070,
+  "budgetBytes": 50000000,
+  "remainingBytes": 24268930,
+  "roomLayoutVersion": 2,
+  "browserPlacementsVerified": 37,
+  "verifiedViewports": [
+    {
+      "width": 390,
+      "height": 844
+    },
+    {
+      "width": 1440,
+      "height": 1000
+    }
+  ],
+  "scaleBasis": "Visual fit by product type and cutout aspect ratio; source dimensions are not available."
+}

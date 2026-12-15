@@ -1,0 +1,170 @@
+[
+  {
+    "id": "cream",
+    "name": "Cream & oak",
+    "src": "site/backgrounds/306ee87894bb465716207acfbaea458fb144bc27fea946c749d9adccd61eb24b.webp",
+    "caption": "Airy wall \u00b7 pale oak floor",
+    "description": "An empty soft grey room with a pale herringbone floor",
+    "placements": [
+      "floor",
+      "standing",
+      "wall",
+      "rug"
+    ],
+    "rooms": [
+      "living-room",
+      "bedroom",
+      "dining-room"
+    ],
+    "preferredRooms": [
+      "living-room",
+      "bedroom"
+    ],
+    "floorY": 0.87,
+    "wallZoom": 1.85,
+    "horizon": 0.572
+  },
+  {
+    "id": "sun",
+    "name": "Sunlit neutral",
+    "src": "site/backgrounds/b436ff54bc6d90bfd7c2bfea0420d463856dac61945fbef0861ab2f40fc3d42a.webp",
+    "caption": "Warm daylight \u00b7 quiet surfaces",
+    "description": "An empty neutral room with warm side light",
+    "placements": [
+      "floor",
+      "standing",
+      "wall",
+      "rug"
+    ],
+    "rooms": [
+      "living-room",
+      "bedroom",
+      "dining-room"
+    ],
+    "preferredRooms": [
+      "dining-room"
+    ],
+    "floorY": 0.89,
+    "wallZoom": 1.35,
+    "horizon": 0.746
+  },
+  {
+    "id": "bathroom",
+    "name": "Soft stone",
+    "src": "site/backgrounds/263c96ed5c51c521d6559598c6da97876e1dafbc775b124e39d099eb2f82d8d2.webp",
+    "caption": "Limestone floor \u00b7 ivory tile",
+    "description": "An empty bathroom setting with ivory stone walls and a limestone floor",
+    "placements": [
+      "floor",
+      "standing",
+      "wall"
+    ],
+    "rooms": [
+      "bathroom"
+    ],
+    "preferredRooms": [
+      "bathroom"
+    ],
+    "floorY": 0.88,
+    "wallZoom": 1.6,
+    "horizon": 0.685
+  },
+  {
+    "id": "tabletop",
+    "name": "Oak tabletop",
+    "src": "site/backgrounds/097e0891924dd2ecbd874f05c8ad76f260d66d6da32ccbbfbbf96a6f0ee6533b.webp",
+    "caption": "A close view for table lamps",
+    "description": "A clear oak tabletop against a warm greige wall",
+    "placements": [
+      "tabletop"
+    ],
+    "surfaceY": 0.72,
+    "surfaceMinY": 0.56,
+    "surfaceMaxY": 0.86
+  },
+  {
+    "id": "ceiling",
+    "name": "Ceiling detail",
+    "src": "site/backgrounds/a666958a13178714a4c233d4f7f478ce70bd2393cd78d854e8879c600eb5fd64.webp",
+    "caption": "A clear setting for hanging lights",
+    "description": "A light plaster ceiling and neutral wall with no existing fixtures",
+    "placements": [
+      "pendant",
+      "ceiling"
+    ],
+    "ceilingY": 0.585
+  },
+  {
+    "id": "linen-oak",
+    "name": "Linen & oak",
+    "caption": "Ivory plaster \u00b7 pale oak",
+    "description": "An airy ivory plaster room with pale oak flooring",
+    "rooms": [
+      "living-room",
+      "bedroom",
+      "dining-room"
+    ],
+    "placements": [
+      "floor",
+      "standing",
+      "wall",
+      "rug"
+    ],
+    "floorY": 0.88,
+    "wallZoom": 1.65,
+    "horizon": 0.665,
+    "src": "site/room-backgrounds-v2/linen-oak.webp"
+  },
+  {
+    "id": "warm-walnut",
+    "name": "Walnut retreat",
+    "caption": "Warm plaster \u00b7 walnut detail",
+    "description": "A warm neutral room with walnut wall detail and honey oak floor",
+    "rooms": [
+      "living-room",
+      "bedroom",
+      "dining-room"
+    ],
+    "placements": [
+      "floor",
+      "standing",
+      "wall",
+      "rug"
+    ],
+    "floorY": 0.88,
+    "wallZoom": 1.65,
+    "horizon": 0.65,
+    "src": "site/room-backgrounds-v2/warm-walnut.webp"
+  },
+  {
+    "id": "ivory-limestone",
+    "name": "Ivory limestone",
+    "caption": "Soft daylight \u00b7 natural stone",
+    "description": "An ivory limestone bathroom with a clear wall and stone floor",
+    "rooms": [
+      "bathroom"
+    ],
+    "placements": [
+      "floor",
+      "standing",
+      "wall"
+    ],
+    "floorY": 0.88,
+    "wallZoom": 1.6,
+    "horizon": 0.64,
+    "src": "site/room-backgrounds-v2/ivory-limestone.webp"
+  },
+  {
+    "id": "travertine-tabletop",
+    "name": "Travertine tabletop",
+    "caption": "Warm stone \u00b7 quiet texture",
+    "description": "An empty ivory travertine tabletop against a greige plaster wall",
+    "placements": [
+      "tabletop"
+    ],
+    "surfaceY": 0.72,
+    "surfaceMinY": 0.54,
+    "surfaceMaxY": 0.9,
+    "src": "site/room-backgrounds-v2/travertine-tabletop.webp"
+  }
+]

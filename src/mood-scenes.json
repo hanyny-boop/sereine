@@ -1,0 +1,353 @@
+{
+  "Calm": [
+    {
+      "src": "site/mood-scenes-v1/calm.webp",
+      "pieces": [
+        {
+          "id": 100092,
+          "x": 51,
+          "y": 48
+        },
+        {
+          "id": 100061,
+          "x": 86,
+          "y": 55
+        },
+        {
+          "id": 100111,
+          "x": 46,
+          "y": 74
+        },
+        {
+          "id": 100027,
+          "x": 37.5,
+          "y": 59
+        }
+      ],
+      "id": "quiet-morning",
+      "title": "A quiet morning",
+      "room": "Living room"
+    },
+    {
+      "id": "slow-mornings",
+      "title": "Slow mornings",
+      "room": "Bedroom",
+      "src": "site/mood-scenes-v2/calm.webp",
+      "pieces": [
+        {
+          "id": 100274,
+          "x": 49,
+          "y": 54
+        },
+        {
+          "id": 100289,
+          "x": 90,
+          "y": 55
+        },
+        {
+          "id": 100206,
+          "x": 92,
+          "y": 40
+        },
+        {
+          "id": 100036,
+          "x": 61,
+          "y": 87
+        }
+      ]
+    }
+  ],
+  "Cozy": [
+    {
+      "src": "site/mood-scenes-v1/cozy.webp",
+      "pieces": [
+        {
+          "id": 100095,
+          "x": 44,
+          "y": 42
+        },
+        {
+          "id": 100062,
+          "x": 85,
+          "y": 48
+        },
+        {
+          "id": 100017,
+          "x": 16.5,
+          "y": 25
+        },
+        {
+          "id": 100038,
+          "x": 49,
+          "y": 81
+        }
+      ],
+      "id": "soft-evening",
+      "title": "A soft evening",
+      "room": "Living room"
+    },
+    {
+      "id": "reading-retreat",
+      "title": "A reading retreat",
+      "room": "Reading corner",
+      "src": "site/mood-scenes-v2/cozy.webp",
+      "pieces": [
+        {
+          "id": 100349,
+          "x": 36,
+          "y": 51
+        },
+        {
+          "id": 100073,
+          "x": 61,
+          "y": 72
+        },
+        {
+          "id": 100023,
+          "x": 62,
+          "y": 36
+        },
+        {
+          "id": 100110,
+          "x": 61,
+          "y": 52
+        }
+      ]
+    }
+  ],
+  "Minimal": [
+    {
+      "src": "site/mood-scenes-v1/minimal.webp",
+      "pieces": [
+        {
+          "id": 100368,
+          "x": 51,
+          "y": 54
+        },
+        {
+          "id": 100108,
+          "x": 51,
+          "y": 76
+        },
+        {
+          "id": 100119,
+          "x": 87,
+          "y": 60
+        },
+        {
+          "id": 100021,
+          "x": 17,
+          "y": 26
+        }
+      ],
+      "id": "clear-lines",
+      "title": "Clear lines",
+      "room": "Living room"
+    },
+    {
+      "id": "simple-gatherings",
+      "title": "Simple gatherings",
+      "room": "Dining room",
+      "src": "site/mood-scenes-v2/minimal.webp",
+      "pieces": [
+        {
+          "id": 100512,
+          "x": 53,
+          "y": 58
+        },
+        {
+          "id": 100328,
+          "x": 23,
+          "y": 68,
+          "quantity": 2
+        },
+        {
+          "id": 100024,
+          "x": 47,
+          "y": 27
+        },
+        {
+          "id": 100431,
+          "x": 69,
+          "y": 33
+        }
+      ]
+    }
+  ],
+  "Warm": [
+    {
+      "src": "site/mood-scenes-v3/warm-dining-v3.webp",
+      "pieces": [
+        {
+          "id": 100335,
+          "x": 55,
+          "y": 50
+        },
+        {
+          "id": 100194,
+          "x": 44,
+          "y": 66,
+          "quantity": 4
+        },
+        {
+          "id": 100016,
+          "x": 45,
+          "y": 20
+        },
+        {
+          "id": 100118,
+          "x": 93,
+          "y": 56
+        }
+      ],
+      "id": "golden-hour",
+      "title": "Golden hour",
+      "room": "Dining room"
+    },
+    {
+      "id": "sunlit-living",
+      "title": "Sunlit living",
+      "room": "Living room",
+      "src": "site/mood-scenes-v2/warm.webp",
+      "pieces": [
+        {
+          "id": 100371,
+          "x": 48,
+          "y": 49
+        },
+        {
+          "id": 100063,
+          "x": 83,
+          "y": 68
+        },
+        {
+          "id": 100107,
+          "x": 29,
+          "y": 67
+        },
+        {
+          "id": 100020,
+          "x": 18,
+          "y": 27
+        }
+      ]
+    }
+  ],
+  "Romantic": [
+    {
+      "src": "site/mood-scenes-v1/romantic.webp",
+      "pieces": [
+        {
+          "id": 100450,
+          "x": 52,
+          "y": 75
+        },
+        {
+          "id": 100288,
+          "x": 79,
+          "y": 60
+        },
+        {
+          "id": 100018,
+          "x": 78,
+          "y": 43
+        },
+        {
+          "id": 100257,
+          "x": 12,
+          "y": 32
+        }
+      ],
+      "id": "afterglow",
+      "title": "Afterglow",
+      "room": "Bedroom"
+    },
+    {
+      "id": "dinner-for-two",
+      "title": "An intimate setting",
+      "room": "Dining room",
+      "src": "site/mood-scenes-v2/romantic.webp",
+      "pieces": [
+        {
+          "id": 100513,
+          "x": 53,
+          "y": 60
+        },
+        {
+          "id": 100529,
+          "x": 34,
+          "y": 67,
+          "quantity": 2
+        },
+        {
+          "id": 100247,
+          "x": 50,
+          "y": 20
+        },
+        {
+          "id": 100259,
+          "x": 89,
+          "y": 45
+        }
+      ]
+    }
+  ],
+  "Energetic": [
+    {
+      "src": "site/mood-scenes-v3/energetic-living-v3.webp",
+      "pieces": [
+        {
+          "id": 100364,
+          "x": 49,
+          "y": 57
+        },
+        {
+          "id": 100559,
+          "x": 84,
+          "y": 66
+        },
+        {
+          "id": 100388,
+          "x": 40,
+          "y": 74
+        },
+        {
+          "id": 100038,
+          "x": 58,
+          "y": 88
+        }
+      ],
+      "id": "colourful-living",
+      "title": "Colourful living",
+      "room": "Living room"
+    },
+    {
+      "id": "colourful-corner",
+      "title": "A colourful corner",
+      "room": "Reading corner",
+      "src": "site/mood-scenes-v3/energetic-reading-v3.webp",
+      "pieces": [
+        {
+          "id": 100559,
+          "x": 34,
+          "y": 46
+        },
+        {
+          "id": 100038,
+          "x": 34,
+          "y": 82
+        },
+        {
+          "id": 100382,
+          "x": 74,
+          "y": 76
+        },
+        {
+          "id": 100204,
+          "x": 54,
+          "y": 12
+        }
+      ]
+    }
+  ]
+}

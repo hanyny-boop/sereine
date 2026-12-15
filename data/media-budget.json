@@ -1,0 +1,50 @@
+{
+  "products": 317,
+  "productTypes": {
+    "sofa": 30,
+    "armchair": 28,
+    "dining-chair": 26,
+    "dining-table": 22,
+    "coffee-table": 22,
+    "bed": 20,
+    "bedside-table": 14,
+    "bathroom-vanity": 18,
+    "mirror": 22,
+    "rug": 22,
+    "pendant-light": 22,
+    "wall-light": 14,
+    "ceiling-light": 10,
+    "table-lamp": 7,
+    "floor-lamp": 8,
+    "side-table": 7,
+    "tv-console": 12,
+    "shelving": 5,
+    "chest-of-drawers": 4,
+    "desk": 1,
+    "rocking-chair": 1,
+    "ottoman": 1,
+    "stool": 1
+  },
+  "moods": [
+    "Calm",
+    "Cozy",
+    "Minimal",
+    "Warm",
+    "Romantic",
+    "Energetic"
+  ],
+  "rooms": {
+    "living-room": 34,
+    "dining-room": 23,
+    "bedroom": 25,
+    "bathroom": 10
+  },
+  "uniqueRoomProducts": 68,
+  "newCutouts": 17,
+  "backgrounds": 9,
+  "images": 604,
+  "totalBytes": 44570512,
+  "budgetBytes": 50000000,
+  "remainingBytes": 5429488,
+  "moodScenes": 12
+}

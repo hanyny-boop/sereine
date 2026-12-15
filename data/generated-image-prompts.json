@@ -1,0 +1,123 @@
+[
+  {
+    "id": 100273,
+    "sku": "SER-0273",
+    "path": "cutouts/bed/ff195dac1438e922eaa6d2473fa7c06dd53cdaa905e5bc117070d6e99461dbe5.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Background removal only. Preserve the exact product, materials, colors, geometry and camera angle. Remove surrounding scene and shadows, leaving a clean antialiased transparent background."
+  },
+  {
+    "id": 100450,
+    "sku": "SER-0450",
+    "path": "cutouts/bed/87d938fd3d08bd6d612ad044b1ec689b72b102154ae79186ff57b91adc613ee5.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Background removal only. Preserve the exact product, materials, colors, geometry and camera angle. Remove surrounding scene and shadows, leaving a clean antialiased transparent background."
+  },
+  {
+    "id": 100288,
+    "sku": "SER-0288",
+    "path": "cutouts/bedside-table/96bfe2bcaee4e200d39784a0576f85416b2813cf951f30464cf8524e49dcfd91.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: background-extraction. Edit the supplied original product photograph (SKU SER-0288). Isolate only the exact cream bedside cabinet on genuine transparent alpha. Remove the background and cast floor/wall shadow. Preserve the original product's shape, proportions, viewpoint, colors, materials, texture, every small component and fine edges. For mirrors preserve the reflective glass as opaque; only the outside background becomes transparent. Keep all product parts fully visible, centered with a small transparent margin, no redesign, no extra objects, no text, no artificial checkerboard. Clean natural antialiased edges without white fringe, colored fringe or stray pixels. This is the same item, cut out for an e-commerce room preview."
+  },
+  {
+    "id": 100465,
+    "sku": "SER-0465",
+    "path": "cutouts/bedside-table/4b1c224d29445cc9f33c1205c6dd67620330faa2719ce4876d0e8a4b18a71dbb.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: background-extraction. Edit the supplied original product photograph (SKU SER-0465). Isolate only the exact two-drawer dark wood and burl bedside cabinet on genuine transparent alpha. Remove the background and cast floor/wall shadow. Preserve the original product's shape, proportions, viewpoint, colors, materials, texture, every small component and fine edges. For mirrors preserve the reflective glass as opaque; only the outside background becomes transparent. Keep all product parts fully visible, centered with a small transparent margin, no redesign, no extra objects, no text, no artificial checkerboard. Clean natural antialiased edges without white fringe, colored fringe or stray pixels. This is the same item, cut out for an e-commerce room preview."
+  },
+  {
+    "id": 100077,
+    "sku": "SER-0077",
+    "path": "cutouts/mirror/e1942b94f75ee19aad6d0c936fbd454a4d75a8b90fc8856f1f83dfe34696694d.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: background-extraction. Edit the supplied original product photograph (SKU SER-0077). Isolate only the exact tall wooden-framed mirror on genuine transparent alpha. Remove the background and cast floor/wall shadow. Preserve the original product's shape, proportions, viewpoint, colors, materials, texture, every small component and fine edges. For mirrors preserve the reflective glass as opaque; only the outside background becomes transparent. Keep all product parts fully visible, centered with a small transparent margin, no redesign, no extra objects, no text, no artificial checkerboard. Clean natural antialiased edges without white fringe, colored fringe or stray pixels. This is the same item, cut out for an e-commerce room preview."
+  },
+  {
+    "id": 100221,
+    "sku": "SER-0221",
+    "path": "cutouts/bathroom-vanity/e283cacdf32ec426c2b038fea977b3bb9d6ee932ded8739cb3c7ba374b2d174a.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: background-extraction. Edit the supplied original product photograph (SKU SER-0221). Isolate only the exact white bathroom vanity including its countertop, sink and brass faucet on genuine transparent alpha. Remove the background and cast floor/wall shadow. Preserve the original product's shape, proportions, viewpoint, colors, materials, texture, every small component and fine edges. For mirrors preserve the reflective glass as opaque; only the outside background becomes transparent. Keep all product parts fully visible, centered with a small transparent margin, no redesign, no extra objects, no text, no artificial checkerboard. Clean natural antialiased edges without white fringe, colored fringe or stray pixels. This is the same item, cut out for an e-commerce room preview."
+  },
+  {
+    "id": 100396,
+    "sku": "SER-0396",
+    "path": "cutouts/bathroom-vanity/19a6ff77378a8dc86b395dc552b5f9edbf9b48efec57939d27bfc82f52da3456.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: background-extraction. Edit target: supplied original photo of SKU SER-0396. Remove only the floor/wall/background and cast shadows; isolate the exact wooden double bathroom vanity and its original marble countertop, keeping the two sink openings opaque and with no added faucets onto genuine transparent alpha. Keep the original product geometry, original orientation, proportions, original colors, materials, texture and every visible component faithfully. Do not redesign, invent parts, add anything, or change the viewpoint. Keep the complete object centered with a small transparent margin. No floor, room, text, watermark or painted checkerboard. Clean antialiased edges, no stray pixels or opaque background remnants. Needed for a faithful product cutout in the Rooms styling interface."
+  },
+  {
+    "id": 100084,
+    "sku": "SER-0084",
+    "path": "cutouts/mirror/6ba5e0960707704c88284a31ba7f8b95d86774edd3a76f77ebee088ffa1e355c.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: background-extraction. Edit target: supplied original photo of SKU SER-0084. Remove only the floor/wall/background and cast shadows; isolate the exact rounded rectangular wooden framed mirror, keeping the reflective glass opaque onto genuine transparent alpha. Keep the original product geometry, original orientation, proportions, original colors, materials, texture and every visible component faithfully. Do not redesign, invent parts, add anything, or change the viewpoint. Keep the complete object centered with a small transparent margin. No floor, room, text, watermark or painted checkerboard. Clean antialiased edges, no stray pixels or opaque background remnants. Needed for a faithful product cutout in the Rooms styling interface."
+  },
+  {
+    "id": 100036,
+    "sku": "SER-0036",
+    "path": "cutouts/rug/de9a86db0c5829a8075e4a0261b9e06c70b55a93a79883ff5a93856c38421e6d.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: background-extraction. Edit target: supplied original photo of SKU SER-0036. Remove only the floor/wall/background and cast shadows; isolate the exact entire rectangular cream rug, preserving its exact original top-down view, woven geometric pattern and edges onto genuine transparent alpha. Keep the original product geometry, original orientation, proportions, original colors, materials, texture and every visible component faithfully. Do not redesign, invent parts, add anything, or change the viewpoint. Keep the complete object centered with a small transparent margin. No floor, room, text, watermark or painted checkerboard. Clean antialiased edges, no stray pixels or opaque background remnants. Needed for a faithful product cutout in the Rooms styling interface."
+  },
+  {
+    "id": 100161,
+    "sku": "SER-0161",
+    "path": "cutouts/tv-console/4fbb66381ded45fdb42ca976995b42a32d88ebcab620f32232e4f2e552c39992.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: background-extraction. Edit target: supplied original photo of SKU SER-0161. Remove only the floor/wall/background and cast shadows; isolate the exact long low oak TV console with its original three sliding fronts and open end shelves onto genuine transparent alpha. Keep the original product geometry, original orientation, proportions, original colors, materials, texture and every visible component faithfully. Do not redesign, invent parts, add anything, or change the viewpoint. Keep the complete object centered with a small transparent margin. No floor, room, text, watermark or painted checkerboard. Clean antialiased edges, no stray pixels or opaque background remnants. Needed for a faithful product cutout in the Rooms styling interface."
+  },
+  {
+    "id": 100166,
+    "sku": "SER-0166",
+    "path": "cutouts/shelving/d12c973dae51b54cf94f83a58ff7f0438bfc7c6e5468f33288992ebb53047dd3.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: background-extraction. Edit target: supplied original photo of SKU SER-0166. Remove only the floor/wall/background and cast shadows; isolate the exact oak shelving cabinet, removing the white background BETWEEN the open shelves as well as around the outside onto genuine transparent alpha. Keep the original product geometry, original orientation, proportions, original colors, materials, texture and every visible component faithfully. Do not redesign, invent parts, add anything, or change the viewpoint. Keep the complete object centered with a small transparent margin. No floor, room, text, watermark or painted checkerboard. Clean antialiased edges, no stray pixels or opaque background remnants. Needed for a faithful product cutout in the Rooms styling interface."
+  },
+  {
+    "id": 100285,
+    "sku": "SER-0285",
+    "path": "cutouts/chest-of-drawers/f4b979caf71e268783fdb0658bdcdc1fc5a21685214685c379ffb3defb1a5d47.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: background-extraction. Edit target: supplied original photo of SKU SER-0285. Remove only the floor/wall/background and cast shadows; isolate the exact four-drawer light wood chest onto genuine transparent alpha. Keep the original product geometry, original orientation, proportions, original colors, materials, texture and every visible component faithfully. Do not redesign, invent parts, add anything, or change the viewpoint. Keep the complete object centered with a small transparent margin. No floor, room, text, watermark or painted checkerboard. Clean antialiased edges, no stray pixels or opaque background remnants. Needed for a faithful product cutout in the Rooms styling interface."
+  },
+  {
+    "id": 100331,
+    "sku": "SER-0331",
+    "path": "cutouts/stool/a66e174c47c762c48f7fac25e041afbd9293988103fc209dd455d68f903d90cc.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: background-extraction. Edit target: supplied original photo of SKU SER-0331. Remove only the floor/wall/background and cast shadows; isolate the exact wooden stool with its original upholstered seat onto genuine transparent alpha. Keep the original product geometry, original orientation, proportions, original colors, materials, texture and every visible component faithfully. Do not redesign, invent parts, add anything, or change the viewpoint. Keep the complete object centered with a small transparent margin. No floor, room, text, watermark or painted checkerboard. Clean antialiased edges, no stray pixels or opaque background remnants. Needed for a faithful product cutout in the Rooms styling interface."
+  },
+  {
+    "key": "studio",
+    "path": "site/backgrounds/306ee87894bb465716207acfbaea458fb144bc27fea946c749d9adccd61eb24b.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Precise object removal edit. Remove the entire bed, mattress, bedding, cushions and the bed's shadow from this photograph. Preserve the light neutral wall, white baseboard, pale herringbone timber floor, existing natural light, perspective and framing. Seamlessly continue the wall and floor where the bed was. Final image must be an empty, photorealistic room background for furniture placement. No furniture or new objects, no writing."
+  },
+  {
+    "key": "lighting-02",
+    "path": "site/backgrounds/b436ff54bc6d90bfd7c2bfea0420d463856dac61945fbef0861ab2f40fc3d42a.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Precise object removal. Remove ONLY the wooden hourglass stool/table and its cast shadow from this photo. Preserve the original wall, architectural edges, floor, framing, warm daylight and window light pattern. Seamlessly fill the removed object area to create an empty photographic room background ready for furniture placement. No new furniture, no text, no other changes."
+  },
+  {
+    "key": "rooms-v2-bathroom",
+    "path": "site/backgrounds/263c96ed5c51c521d6559598c6da97876e1dafbc775b124e39d099eb2f82d8d2.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Create a photorealistic EMPTY bathroom architectural background for an online furniture product preview. Landscape 3:2 framing, straight-on camera at about 110 cm height, normal 45 mm lens, no wide-angle distortion. Warm ivory large-format stone tiled back wall, subtle natural grout, light beige limestone floor. The horizontal wall-floor junction is at exactly 62 percent of the image height, level across the frame. Floor fills the bottom 38 percent. Soft daylight from camera left. Central 80 percent of the wall and floor is completely clear for compositing a freestanding bathroom vanity or a mirror. Only a narrow recessed architectural edge at far left if needed. Refined neutral Sereine/Japandi atmosphere, gentle tonal contrast, realistic texture. No vanity, sinks, taps, mirrors, lamps, furniture, plants, art, accessories, humans, text or logos. Show wall and floor, not a ceiling. Output landscape 1536x1024."
+  },
+  {
+    "key": "rooms-v2-tabletop",
+    "path": "site/backgrounds/097e0891924dd2ecbd874f05c8ad76f260d66d6da32ccbbfbbf96a6f0ee6533b.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Create a photorealistic close-up interior product display background for placing a table lamp. Landscape 3:2 image. A beautiful pale natural oak console tabletop spans the full lower frame, the front edge horizontal at 78 percent of image height and the back edge at 60 percent. The tabletop surface is clear and unobstructed; its center at 67 percent image height is where a lamp will rest. Minimal softly textured warm greige wall behind, medium-light tone with enough contrast for ivory lamps. Camera looks slightly down at the tabletop from the front, normal 50 mm lens, no distortion. Soft daylight from upper left, calm warm home atmosphere, gentle photorealistic wood grain. No objects on the table, no lamp, no decor, no handles, no humans, no text, no logo. The tabletop supports will be cropped out of the image. Frame a roughly 110 cm-wide stretch of tabletop. Output landscape 1536x1024."
+  },
+  {
+    "key": "rooms-v2-ceiling",
+    "path": "site/backgrounds/a666958a13178714a4c233d4f7f478ce70bd2393cd78d854e8879c600eb5fd64.webp",
+    "tool": "built-in image_gen",
+    "prompt": "Use case: product-mockup. Create a photorealistic empty architectural ceiling background for an online ceiling-light and pendant-light product preview. Landscape 3:2. Camera looking slightly upward at a warm light-grey plaster ceiling and a soft neutral greige wall. Ceiling fills the upper 62 percent, back wall fills the lower 38 percent, simple level ceiling-wall junction across frame at 62 percent image height. Gentle diffuse daylight from the left, realistic plaster texture, no strong shadows, no furniture or details competing with the product. The central ceiling is completely bare and usable for mounting a product at x50 percent y25 percent. Modest perspective, normal 45 mm lens, clean calm elegant interior, natural photographic realism. No existing lights, wiring, ceiling roses, beams, fans, windows in frame, text, logos or people. Output landscape 1536x1024."
+  }
+]

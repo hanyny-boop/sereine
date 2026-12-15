@@ -1,0 +1,34 @@
+[
+  {
+    "id": 100277,
+    "name": "Cove Bed 01",
+    "path": "/Users/tranthihangny/Documents/Codex/2026-10-20/h-y/work/images/MOODS/Organic modern/Bed room/bed/3.webp",
+    "source": "/Users/tranthihangny/.codex/generated_images/01a157fd-5208-7c72-8695-f4e135f9687c/exec-2c348145-76d4-478f-9285-50f634aac40f.png",
+    "prompt": "Use case: background-extraction. Input image is the exact edit target: Cove Bed 01. Remove ONLY the background and floor, retaining exactly one complete product including every leg, edge, cushion/bedding or tap and basin present. Keep the original shape, proportions, viewpoint, colors, material texture and all product details unchanged. Center the whole item with a small transparent margin, no cropping. Genuine transparent alpha background, no white backdrop, no checkerboard, no residual room, no cast shadow outside the item, no labels. This is an accurate furniture cutout for a room visualizer, not a redesign.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": 100454,
+    "name": "Cocoon Bed 01",
+    "path": "/Users/tranthihangny/Documents/Codex/2026-10-20/h-y/work/mood-spaces-v2/100454-input.png",
+    "source": "/Users/tranthihangny/.codex/generated_images/01a157fd-5208-7c72-8695-f4e135f9687c/exec-713470d5-0f8e-45de-824c-16c6622d5b04.png",
+    "prompt": "Use case: background-extraction. Input image is the exact edit target: Cocoon Bed 01. Remove ONLY the background and floor, retaining exactly one complete product including every leg, edge, cushion/bedding or tap and basin present. Keep the original shape, proportions, viewpoint, colors, material texture and all product details unchanged. Center the whole item with a small transparent margin, no cropping. Genuine transparent alpha background, no white backdrop, no checkerboard, no residual room, no cast shadow outside the item, no labels. This is an accurate furniture cutout for a room visualizer, not a redesign.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": 100225,
+    "name": "Drift Bathroom Vanity 03",
+    "path": "/Users/tranthihangny/Documents/Codex/2026-10-20/h-y/work/images/MOODS/Organic modern/Bath room/lavabo/17.webp",
+    "source": "/Users/tranthihangny/.codex/generated_images/01a157fd-5208-7c72-8695-f4e135f9687c/exec-b4d24277-9aba-4a75-bab1-4eedfd059e8d.png",
+    "prompt": "Use case: background-extraction. Input image is the exact edit target: Drift Bathroom Vanity 03. Remove ONLY the background and floor, retaining exactly one complete product including every leg, edge, cushion/bedding or tap and basin present. Keep the original shape, proportions, viewpoint, colors, material texture and all product details unchanged. Center the whole item with a small transparent margin, no cropping. Genuine transparent alpha background, no white backdrop, no checkerboard, no residual room, no cast shadow outside the item, no labels. This is an accurate furniture cutout for a room visualizer, not a redesign.",
+    "tool": "built-in image_gen"
+  },
+  {
+    "id": 100228,
+    "name": "Linea Bathroom Vanity 01",
+    "path": "/Users/tranthihangny/Documents/Codex/2026-10-20/h-y/work/images/MOODS/Organic modern/Bath room/lavabo/2.webp",
+    "source": "/Users/tranthihangny/.codex/generated_images/01a157fd-5208-7c72-8695-f4e135f9687c/exec-5733fada-fade-4b2b-af21-30edbab6979d.png",
+    "prompt": "Use case: background-extraction. Input image is the exact edit target: Linea Bathroom Vanity 01. Remove ONLY the background and floor, retaining exactly one complete product including every leg, edge, cushion/bedding or tap and basin present. Keep the original shape, proportions, viewpoint, colors, material texture and all product details unchanged. Center the whole item with a small transparent margin, no cropping. Genuine transparent alpha background, no white backdrop, no checkerboard, no residual room, no cast shadow outside the item, no labels. This is an accurate furniture cutout for a room visualizer, not a redesign.",
+    "tool": "built-in image_gen"
+  }
+]

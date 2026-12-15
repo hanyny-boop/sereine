@@ -1,0 +1,15 @@
+.warranty,.warranty form,.warranty label,.warranty article{display:grid;gap:16px;min-width:0;overflow-wrap:anywhere}
+.warranty{max-width:760px;grid-template-columns:minmax(0,1fr)}
+.warranty h2{font-size:clamp(28px,4vw,42px)}
+.warranty h3{font-size:20px;margin-top:12px}
+.warranty form,.warranty article,.warranty-row{padding:18px 0;border-top:1px solid var(--line,#ccc)}
+.warranty label{gap:8px;font-weight:500}
+.warranty select,.warranty textarea,.store-fields input,.store-fields select{width:100%;min-width:0;max-width:100%;padding:12px;border:1px solid #aaa;border-radius:4px;font:inherit;font-size:16px;color:inherit;background:transparent}
+.warranty-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.warranty-row span{flex:1;min-width:120px}
+.warranty button,.warranty .text-link{justify-self:start}
+.warranty button:disabled{opacity:.55}
+.care-case p{white-space:pre-line;overflow-wrap:anywhere}
+.store-fields{display:grid;gap:12px;min-width:0;margin:16px 0}
+.store-fields label{display:grid;gap:6px;min-width:0}
+.store-fields button{justify-self:start}

@@ -1,0 +1,27 @@
+.shipment{color:var(--ink);background:var(--white);margin:10px 0 18px;border:1px solid var(--line);border-radius:10px;overflow-wrap:anywhere;font-size:14px;line-height:1.5}
+.shipment>summary{display:flex;align-items:center;gap:14px;padding:16px 20px;cursor:pointer;color:var(--ink);background:var(--button-hover-bg);list-style:none}
+.shipment>summary::-webkit-details-marker{display:none}
+.shipment>summary:hover{background:color-mix(in srgb,var(--ink) 10%,var(--white))}
+.shipment>summary>span:last-child{margin-left:auto;display:flex;align-items:center;gap:6px;font-size:13px}
+.shipment[open]>summary>span:last-child svg{transform:rotate(180deg)}
+.shipment svg{flex:none}
+.shipment small{display:block;font-size:12px;font-weight:400}
+.shipment-body{padding:18px 22px}
+.shipment-code,.shipment-code button,.shipment li small{display:flex;align-items:center;gap:6px}
+.shipment-code{flex-wrap:wrap;gap:8px}
+.shipment-code button{font:inherit;font-size:13px;color:var(--ink);min-height:34px;padding:0 8px;cursor:pointer;border:1px solid var(--line);border-radius:6px;background:none}
+.shipment-code button:hover{background:color-mix(in srgb,var(--ink) 10%,var(--white))}
+.shipment-body p{margin:5px 0;font-size:13px}
+.shipment-body h3{display:flex;align-items:center;justify-content:space-between;margin:18px 0;padding-top:18px;border-top:1px solid var(--line);font-size:19px}
+.shipment ol{list-style:none;margin:0;padding:0}
+.shipment li{display:grid;grid-template-columns:78px 16px minmax(0,1fr);gap:14px;position:relative;min-height:70px}
+.shipment time{font-size:12px;text-align:right;font-variant-numeric:tabular-nums}
+.shipment time b{display:block}
+.shipment li i{display:grid;place-items:center;width:12px;height:12px;margin:5px auto;background:var(--muted);border-radius:50%;color:var(--white)}
+.shipment li:not(:last-child) i:after{content:'';position:absolute;width:1px;top:17px;bottom:-5px;background:var(--line)}
+.shipment li:first-child{color:var(--ink)}
+.shipment li:first-child i{background:var(--ink);box-shadow:0 0 0 4px var(--line)}
+.shipment li:not(:first-child){color:var(--muted)}
+.shipment li div{padding-bottom:18px}
+.shipment li small{margin-top:4px}
+@media(max-width:580px){.shipment>summary{padding:14px;gap:8px;display:grid;grid-template-columns:22px 1fr}.shipment>summary>span:last-child{grid-column:2;margin:0;justify-content:space-between}.shipment-body{padding:14px}.shipment li{grid-template-columns:62px 14px minmax(0,1fr);gap:9px}.shipment time{font-size:11px}}

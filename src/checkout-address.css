@@ -1,0 +1,149 @@
+.checkout-address {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+  border-top: 1px solid var(--line);
+  padding-top: 20px;
+}
+
+.checkout-form .checkout-address h2 {
+  margin: 0;
+}
+
+.checkout-address-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 18px;
+  align-items: start;
+}
+
+.checkout-address-wide {
+  grid-column: 1 / -1;
+}
+
+.checkout-address label,
+.checkout-address-fixed {
+  min-width: 0;
+}
+
+.checkout-address select,
+.checkout-address-fixed > span:last-child {
+  width: 100%;
+  min-height: 48px;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  padding: 10px 12px;
+  background: var(--white);
+  color: var(--ink);
+}
+
+.checkout-address input {
+  min-width: 0;
+  min-height: 48px;
+}
+
+.checkout-address-fixed {
+  display: grid;
+  gap: 7px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.checkout-address-fixed > span:last-child {
+  display: flex;
+  align-items: center;
+  background: var(--paper);
+}
+
+.checkout-address-optional {
+  margin-inline-start: 8px;
+  color: var(--muted);
+  font-weight: 400;
+  font-size: 12px;
+}
+
+.checkout-saved-address {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.checkout-saved-address summary {
+  width: fit-content;
+  cursor: pointer;
+}
+
+.checkout-saved-address p {
+  margin-top: 6px;
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+}
+
+.checkout-form .checkout-order-note textarea {
+  min-height: 72px;
+  resize: vertical;
+}
+
+@media (max-width: 600px) {
+  .checkout-address {
+    gap: 12px;
+    padding-top: 16px;
+  }
+
+  .checkout-address-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .checkout-address select {
+    font-size: 16px;
+  }
+}
+
+.checkout-carrier-rates {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid var(--line);
+}
+.checkout-carrier-rates legend { padding-inline: 6px; font-weight: 600; }
+.checkout-form .checkout-carrier-option {
+  display: grid;
+  grid-template-columns: auto minmax(0,1fr) auto;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  cursor: pointer;
+}
+.checkout-form .checkout-carrier-option input { width: auto; margin: 0; }
+
+.checkout-form .checkout-address select {
+  appearance:none;
+  -webkit-appearance:none;
+  background:var(--white) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='m3 6 5 5 5-5' stroke='%23808080' stroke-width='1.6' fill='none'/%3E%3C/svg%3E") right 14px center / 16px no-repeat;
+  padding:0 38px 0 12px;
+  height:46px;
+  min-height:46px;
+  text-overflow:ellipsis;
+  cursor:pointer;
+}
+.checkout-form .checkout-address select:disabled{cursor:default;opacity:.65}
+.checkout-form .checkout-address input{min-height:46px;padding:10px 12px}
+.checkout-extra summary{cursor:pointer;font-size:14px;padding:6px 0}
+.checkout-extra small{margin-left:6px;color:var(--muted)}
+.checkout-extra .checkout-address-grid{margin-top:12px}
+.checkout-form .checkout-carrier-rates{padding:14px 16px;gap:10px;border-radius:5px}
+.checkout-carrier-rates .field-hint{font-size:13px;line-height:1.5;margin:0;color:var(--muted)}
+.rate-actions{display:flex;align-items:center;flex-wrap:wrap;gap:4px 16px}
+.checkout-form .rate-actions button{font-weight:500;line-height:1.3;font-family:inherit;font-size:14px;min-height:42px;width:auto;margin:0;border:0;cursor:pointer;border-radius:4px}
+.checkout-form .rate-actions .rate-check{padding:10px 18px;background:var(--ink);color:var(--white)}
+.checkout-form .rate-actions .rate-demo{padding:6px 2px;background:transparent;color:var(--muted);text-decoration:underline;text-underline-offset:4px;font-size:13px}
+.rate-actions button:hover{opacity:.78}
+.rate-actions button:disabled{opacity:.55;cursor:wait}
+.checkout-form .checkout-carrier-rates .checkout-carrier-option{display:grid;grid-template-columns:18px minmax(0,1fr) auto;margin:0;border-radius:4px;color:var(--ink)}
+.checkout-form .checkout-carrier-option:has(:checked){border-color:var(--ink);background:var(--button-hover-bg)}
+.checkout-form .checkout-carrier-rates input[type=radio]{width:16px;height:16px;min-height:0;padding:0;margin:0;accent-color:var(--ink)}
+.checkout-form .checkout-order-note textarea{min-height:66px;padding:10px 12px}
+.checkout-order-note :is(.field-hint,.field-error):empty{display:none}

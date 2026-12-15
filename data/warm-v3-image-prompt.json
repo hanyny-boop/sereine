@@ -1,0 +1,12 @@
+{
+  "source": "/Users/tranthihangny/.codex/generated_images/01a157fd-5208-7c72-8695-f4e135f9687c/exec-ba8568ec-1586-432e-91dc-fad6c18ded13.png",
+  "mode": "reference-based generation",
+  "prompt": "Create a sophisticated editorial interior photograph for Sereine's WARM mood, landscape 3:2, magazine quality, lifelike lived-in warmth and exquisite balanced styling. Use the four supplied product references faithfully: (1) the long walnut oval dining table with two faceted tapered conical pedestals, (2) exactly FOUR identical cream upholstered dining chairs with rounded rectangular open-back cushion, oval cream seat and slender walnut frame, (3) the ivory fabric horizontal cylindrical pendant on two fine suspension wires, (4) the small dark walnut round side table with intersecting broad legs and an oval arch cut-out. Match their shapes, construction, textures and original colors, no invented furniture modifications. Compose a beautiful inviting dining room, table centered slightly left, four chairs placed naturally around it with correct scale and grounded feet, pendant above centered table, side table clearly visible on the back right with a simple ceramic vase and a branch. Camera at seated eye level, 35mm interior lens, natural diagonal depth and enough space around furniture to appreciate full silhouettes. Architecture: warm ivory limewash walls, a large glazed opening to a quiet leafy garden on the left, floor-length sheer cream linen curtains, deeper walnut shelving recessed softly in the far background right. Soft natural late-afternoon daylight, restrained honey highlights and creamy shadows, realistic neutral white balance, NOT orange color cast. A simple large plain oatmeal woven rug under dining set, rich muted walnut wooden floor outside rug, no patterns. Tasteful human presence through two understated ceramic place settings, crumpled linen napkins and a low handmade bowl, very few objects, table surface mostly clear. Soft atmosphere, beautiful tactile materials, unforced and premium, layered depth without clutter, no people, no text, no watermarks. Avoid a barren showroom, all-wood monotony, harsh yellow light, competing patterns, distorted or duplicate legs. Product fidelity is critical because shoppers will click these actual products. Full finished room image with opaque background.",
+  "productIds": [
+    100335,
+    100194,
+    100016,
+    100118
+  ],
+  "output": "site/mood-scenes-v3/warm-dining-v3.webp"
+}

@@ -1,0 +1,74 @@
+/* Preserve the editorial composition; show one crisp room image at a time. */
+.home-room-editorial{height:380vh;min-height:0;background:#282118;color:#f6f1e8}
+.home-room-editorial .room-showcase-grid{position:sticky;top:var(--header-h);height:calc(100svh - var(--header-h));min-height:0;display:block;overflow:hidden;isolation:isolate}
+.home-room-editorial .room-showcase-visual{position:absolute;inset:0;width:100%;height:100%;min-height:0;z-index:-2}
+.home-room-editorial .room-showcase-image{object-position:center;filter:none;transform:none;transition:none!important;will-change:auto}
+.home-room-editorial .room-showcase-image.is-active{filter:none;transform:none}
+.home-room-editorial .room-showcase-shade{position:absolute;inset:0;z-index:3;background:linear-gradient(90deg,transparent 45%,#17110b18 62%,#17110b78 100%),linear-gradient(0deg,#17110b80,transparent 42%)}
+.hre-side{position:absolute;inset:0 auto 0 0;width:25%;max-width:350px;min-width:230px;padding:40px clamp(20px,3vw,50px);display:flex;flex-direction:column;border-right:1px solid #ffffff1f;background:#22190f40;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);z-index:5}
+.hre-brand{font-size:10px;letter-spacing:.17em;margin:0;color:#ece3d1}
+.home-room-editorial .room-showcase-list{display:flex;flex-direction:column;gap:3px;margin:auto 0;border:0;background:transparent!important;padding:0}
+.home-room-editorial .room-showcase-card{min-height:0;padding:0;border:0!important;background:transparent!important;overflow:visible;color:#f2eada}
+.home-room-editorial .room-showcase-card:before{display:none}
+.hre-room-choice{border:0;background:transparent;color:#f4ecdd;width:100%;text-align:left;display:flex;gap:18px;align-items:center;min-height:65px;padding:12px 0;position:relative;cursor:pointer;opacity:.58;transition:opacity .4s,transform .4s}
+.hre-room-choice>span:last-child{font-size:13px;letter-spacing:.04em}.hre-room-choice small{font-size:8px;letter-spacing:.08em;display:block;margin-bottom:5px;color:#d4c8b4}.hre-nav-dot{display:block;position:relative;flex:0 0 5px;width:5px;height:5px;border-radius:50%;background:#ded2bc}.hre-nav-dot:after{content:'';position:absolute;left:2px;top:9px;width:1px;height:53px;background:#ffffff33}.room-showcase-card:last-child .hre-nav-dot:after{display:none}.is-active .hre-room-choice{opacity:1;transform:translateX(4px)}.is-active .hre-nav-dot{box-shadow:0 0 0 5px #ffffff18,0 0 15px #e6bf7f80}
+.hre-all-rooms{display:flex;gap:10px;align-items:center;font-size:10px;letter-spacing:.08em;color:#e9ddca;padding:14px 0}.hre-side-note{font-size:8px;line-height:1.8;letter-spacing:.15em;color:#c8bda9;margin-top:30px}
+.hre-content{position:absolute;left:46%;right:6%;top:21%;bottom:13%;display:flex;flex-direction:column;justify-content:space-between;animation:hre-copy .7s ease;color:#fff9ef}
+.hre-category{font-size:9px;letter-spacing:.2em;margin:0 0 18px;color:#f5ebd7}
+.hre-content h2{font:400 clamp(60px,7.5vw,125px)/.88 var(--serif);letter-spacing:-.055em;text-transform:uppercase;margin:0 auto auto 0;color:inherit}.hre-content h2 em{font-style:normal}
+.hre-bottom{display:grid;grid-template-columns:1fr 1.2fr;gap:30px;align-items:start;margin-top:38px}.hre-bottom>p{font-size:10px;line-height:1.9;text-transform:uppercase;letter-spacing:.14em;max-width:180px;margin:0}.hre-bottom>div>p{font-size:12px;line-height:1.65;max-width:270px;margin:0 0 20px;color:#eee6d7}.hre-explore{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid #ffffff66;padding-bottom:10px;font-size:10px;letter-spacing:.08em;color:#fff9ef}
+.home-room-editorial .hre-arrows{position:absolute;right:5%;bottom:4%;display:flex;gap:9px}.hre-arrows button{width:44px;height:44px;font-size:17px}.hre-scroll{position:absolute;bottom:5.5%;left:46%;font-size:8px;letter-spacing:.17em;color:#e3d9c5}.home-room-editorial button:focus-visible,.home-room-editorial a:focus-visible{outline:2px solid #e3cba6;outline-offset:5px}
+@keyframes hre-copy{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:900px){.home-room-editorial{height:auto}.home-room-editorial .room-showcase-grid{position:relative;top:auto;height:760px;min-height:0}.hre-side{min-width:190px;width:27%;padding:30px 20px}.hre-content{left:34%;right:5%;top:23%;bottom:17%}.hre-content h2{font-size:75px}.hre-bottom{grid-template-columns:1fr;gap:14px}.hre-scroll{left:34%}.home-room-editorial .room-showcase-visual{height:100%;min-height:0}.hre-bottom>div>p{max-width:100%}}
+@media(max-width:600px){.home-room-editorial .room-showcase-grid{height:790px}.hre-side{inset:0 0 auto;width:100%;max-width:none;min-width:0;padding:22px 20px 12px;background:#22190f5c;border-right:0;border-bottom:1px solid #ffffff25}.hre-brand{font-size:8px}.home-room-editorial .room-showcase-list{flex-direction:row;margin:16px 0 0;gap:15px}.home-room-editorial .room-showcase-card{flex:1}.hre-room-choice{gap:8px;min-height:48px;padding:5px 0}.hre-room-choice>span:last-child{font-size:11px}.hre-nav-dot:after{display:none}.hre-side-note,.hre-all-rooms{display:none}.hre-content{left:7%;right:7%;top:31%;bottom:15%}.hre-content h2{font-size:73px}.hre-bottom{grid-template-columns:.8fr 1.2fr;gap:20px}.hre-bottom>p{font-size:8px}.hre-bottom>div>p{font-size:11px}.hre-scroll{left:7%;bottom:5.5%}.home-room-editorial .hre-arrows{right:7%}.home-room-editorial .room-showcase-image{object-position:40% center}}
+@media(prefers-reduced-motion:reduce){.hre-content{animation:none}.hre-room-choice{transition:none}}
+/* Readable room navigation and a coherent lower-right editorial block. */
+.hre-content{left:auto;right:6%;top:auto;bottom:14%;width:43%;text-decoration:none;text-shadow:0 2px 20px #0006}.hre-category{font-size:12px;margin-bottom:20px}.hre-content h2{font-size:clamp(64px,7.2vw,118px)}.hre-bottom{grid-template-columns:1fr;gap:15px;margin-top:28px}.hre-bottom>p{font-size:13px;max-width:none}.hre-bottom>div>p{font-size:17px;line-height:1.6;max-width:390px;margin-bottom:18px}.hre-explore{font-size:14px;max-width:390px;padding-bottom:13px}.hre-room-choice{text-decoration:none}.hre-room-choice>span:last-child{font-size:17px}.hre-room-choice small{font-size:11px}.hre-brand{font-size:12px}.hre-all-rooms{font-size:14px}.hre-side-note{font-size:10px}.home-room-editorial .room-showcase-visual{display:block;z-index:0}.hre-content{z-index:4}.hre-scroll,.home-room-editorial .hre-arrows{z-index:5}.hre-scroll{font-size:10px}
+@media(max-width:900px){.hre-content{left:34%;right:5%;width:auto;top:auto;bottom:16%}.hre-content h2{font-size:72px}.hre-bottom>div>p{font-size:16px}}
+@media(max-width:600px){.hre-content{left:7%;right:7%;width:auto;bottom:15%;top:auto}.hre-content h2{font-size:68px}.hre-category{font-size:11px}.hre-bottom{grid-template-columns:1fr;gap:12px;margin-top:22px}.hre-bottom>p{font-size:12px}.hre-bottom>div>p{font-size:15px}.hre-room-choice>span:last-child{font-size:13px}.hre-room-choice small{font-size:10px}.hre-brand{font-size:10px}.hre-explore{font-size:14px}}
+/* Room copy occupies the rightmost 3/8 of the desktop composition. */
+@media(min-width:901px){
+ .home-room-editorial .hre-content{left:62.5%;right:0;top:auto;bottom:12%;width:37.5%;padding:0 clamp(30px,3.2vw,64px) 0 clamp(22px,2.5vw,48px);box-sizing:border-box;align-items:flex-end;text-align:right}
+ .home-room-editorial .hre-category{font-size:clamp(13px,1vw,16px);letter-spacing:.16em;margin-bottom:22px}
+ .home-room-editorial .hre-content h2{font-size:clamp(76px,7.7vw,138px);line-height:.91;letter-spacing:-.055em;margin:0 0 0 auto;max-width:100%}
+ .home-room-editorial .hre-bottom{width:100%;gap:17px;margin-top:28px;justify-items:end}
+ .home-room-editorial .hre-bottom>p{font-size:clamp(14px,1.15vw,19px);line-height:1.7;max-width:100%}
+ .home-room-editorial .hre-bottom>div{width:100%}
+ .home-room-editorial .hre-bottom>div>p{font-size:clamp(18px,1.3vw,23px);line-height:1.6;max-width:100%;margin:0 0 22px auto}
+ .home-room-editorial .hre-explore{font-size:clamp(15px,1.1vw,19px);max-width:100%;padding-bottom:13px}
+ .home-room-editorial .hre-arrows{right:3.2%;bottom:3.5%}
+ .home-room-editorial .hre-scroll{left:calc(25% + 32px)}
+}
+@media(min-width:901px) and (max-height:760px){
+ .home-room-editorial .hre-content{bottom:15%}
+ .home-room-editorial .hre-content h2{font-size:clamp(64px,6.4vw,105px)}
+ .home-room-editorial .hre-category{margin-bottom:12px}
+ .home-room-editorial .hre-bottom{margin-top:18px;gap:10px}
+ .home-room-editorial .hre-bottom>div>p{font-size:18px;margin-bottom:15px}
+}
+@media(max-width:900px){
+ .home-room-editorial .hre-content{align-items:flex-end;text-align:right}
+ .home-room-editorial .hre-content h2{margin-left:auto;margin-right:0;font-size:80px}
+ .home-room-editorial .hre-category{font-size:13px}
+ .home-room-editorial .hre-bottom>p{font-size:14px;max-width:none}
+ .home-room-editorial .hre-bottom>div>p{font-size:18px;margin-left:auto}
+ .home-room-editorial .hre-explore{font-size:16px;margin-left:auto}
+}
+@media(max-width:600px){
+ .home-room-editorial .hre-content h2{font-size:76px}
+ .home-room-editorial .hre-category{font-size:12px}
+ .home-room-editorial .hre-bottom>div>p{font-size:17px}
+ .home-room-editorial .hre-bottom>p{font-size:13px}
+}
+@media(min-width:901px){.home-room-editorial .hre-content h2{font-size:clamp(54px,6.5vw,118px)}}
+@media(max-width:600px){.home-room-editorial .hre-content h2{font-size:clamp(56px,17vw,76px)}}
+
+/* Photo and copy fades are coordinated by HomeRoomShowcase. */
+.home-room-editorial .hre-content{animation:none;opacity:0;pointer-events:none;will-change:opacity,transform}
+.home-room-editorial .hre-content.is-active{pointer-events:auto}
+.home-room-editorial .room-showcase-image{will-change:opacity}
+/* Count the pinned viewport separately from four full reading intervals. */
+@media(min-width:901px) and (prefers-reduced-motion:no-preference){
+ .room-showcase.home-room-editorial{height:calc(100svh - var(--header-h) + var(--room-count,4)*135svh)}
+}
+@media(prefers-reduced-motion:reduce){.home-room-editorial{height:auto}.home-room-editorial .room-showcase-grid{position:relative;top:0}.home-room-editorial .hre-content,.home-room-editorial .room-showcase-image{will-change:auto}}

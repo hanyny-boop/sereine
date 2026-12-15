@@ -1,0 +1,790 @@
+{
+  "100124": [
+    {
+      "path": "images/extra-views/7c1c88972f312ac7c8076433e910cde561d5bb43f803cc5b8be4283bb905aec3.webp",
+      "role": "finish-reference",
+      "width": 1400,
+      "height": 1400,
+      "transparent": false
+    },
+    {
+      "path": "images/extra-views/adb349fd2ed9f607dbc7ff0559cb50661ee9f841d9f7faa14fecc5ee02a93507.webp",
+      "role": "finish-reference",
+      "width": 1400,
+      "height": 1400,
+      "transparent": false
+    },
+    {
+      "path": "images/extra-views/e2804fb80ebfbb4ac4d238a176179604983ba398a032473ec001e063dc850398.webp",
+      "role": "finish-reference",
+      "width": 1400,
+      "height": 1400,
+      "transparent": false
+    }
+  ],
+  "100126": [
+    {
+      "path": "images/extra-views/712fc93aef5b6b83bf2201156623eead0b82cde3ce36f97f2117a49dd687bdae.webp",
+      "role": "finish-reference",
+      "width": 1400,
+      "height": 1400,
+      "transparent": false
+    },
+    {
+      "path": "images/extra-views/5b19254c7133615a4a2dd0997f74368ff35e581c21da6e51ecd7f1c938184c74.webp",
+      "role": "finish-reference",
+      "width": 1400,
+      "height": 1400,
+      "transparent": false
+    },
+    {
+      "path": "images/extra-views/69fa86c0d3b3985c62c032d2e27d512e695ef5235ba0e974a871faee2eab7589.webp",
+      "role": "finish-reference",
+      "width": 1400,
+      "height": 1400,
+      "transparent": false
+    },
+    {
+      "path": "images/extra-views/7a596707fc2c38a01594e97e5cbfd0df7fa36aec10a9962b2595e111fce1868c.webp",
+      "role": "finish-reference",
+      "width": 1400,
+      "height": 1400,
+      "transparent": false
+    }
+  ],
+  "100127": [
+    {
+      "path": "images/extra-views/5964197ecc98e72ce52302d5b65b621c56fe604e87c423bb705d64cd993d5090.webp",
+      "role": "finish-reference",
+      "width": 1400,
+      "height": 1400,
+      "transparent": false
+    },
+    {
+      "path": "images/extra-views/996a193ed74373ca0abb98e41ed8f307e69381e93fa4947c9a50d162bb6166a2.webp",
+      "role": "finish-reference",
+      "width": 1400,
+      "height": 1400,
+      "transparent": false
+    },
+    {
+      "path": "images/extra-views/f00a862982e0420747217d729f09b32cd04a326c054bd07aea2e7c407e7480dc.webp",
+      "role": "finish-reference",
+      "width": 1400,
+      "height": 1400,
+      "transparent": false
+    }
+  ],
+  "100128": [
+    {
+      "path": "images/extra-views/5aff24b2df29d847a129c890cf2632f49b74c092b4152ba81d39d8642bc70408.webp",
+      "role": "finish-reference",
+      "width": 1400,
+      "height": 1400,
+      "transparent": false
+    },
+    {
+      "path": "images/extra-views/cd03f1560f07659842ad3a85150f73233986ee0d84cb5a079393d943f6084155.webp",
+      "role": "finish-reference",
+      "width": 1400,
+      "height": 1400,
+      "transparent": false
+    },
+    {
+      "path": "images/extra-views/413faf51b4b70ffb8b5970b66bba96f0d74b93b9f9c82a41adb432598647ae9a.webp",
+      "role": "finish-reference",
+      "width": 1400,
+      "height": 1400,
+      "transparent": false
+    }
+  ],
+  "100141": [
+    {
+      "path": "images/extra-views/4b685d06bef36032f88ffd6fafc3e77b8cafb9bb155d4bcba85cfa1f02482328.webp",
+      "role": "finish-reference",
+      "width": 1400,
+      "height": 1400,
+      "transparent": false
+    }
+  ],
+  "100142": [
+    {
+      "path": "images/extra-views/e107b8fb085701024e52aedb4913b6da5d0e89a32ef4167717cdffa5419fd306.webp",
+      "role": "finish-reference",
+      "width": 1400,
+      "height": 1400,
+      "transparent": false
+    }
+  ],
+  "100144": [
+    {
+      "path": "images/extra-views/2cf262f943f2ab0e231e184a2ae2edd1e5f0e1b90e5a8c9d3f66f7539cd2550d.webp",
+      "role": "finish-reference",
+      "width": 1400,
+      "height": 1400,
+      "transparent": false
+    }
+  ],
+  "100186": [
+    {
+      "path": "images/extra-views/008e753ddb6ae1615b0acc72065877e2b1e80f79e415404e8216ed4185c96682.webp",
+      "role": "finish-reference",
+      "width": 684,
+      "height": 1000,
+      "transparent": false
+    },
+    {
+      "path": "images/extra-views/9672c84ac84fac100999f952b38425920dea007b2ac6570ea3f23f3cef4cc1a3.webp",
+      "role": "alternate",
+      "width": 684,
+      "height": 1000,
+      "transparent": false
+    }
+  ],
+  "100187": [
+    {
+      "path": "images/extra-views/021b9637139420d7cc1287c34026beeac486d4238bb6019055dde41cf0a7a447.webp",
+      "role": "finish-reference",
+      "width": 1400,
+      "height": 1400,
+      "transparent": false
+    }
+  ],
+  "100176": [
+    {
+      "path": "images/extra-views/7e6cb1d30ddd05c6f6bdbe6b790ab7009ad269b817dfb697d48ee86e92557db6.webp",
+      "role": "finish-reference",
+      "width": 1400,
+      "height": 1400,
+      "transparent": false
+    }
+  ],
+  "100177": [
+    {
+      "path": "images/extra-views/81d8266a7548e6ec83d8df4d14cca4f63776397a34ee3533d16d5d3aae34f967.webp",
+      "role": "finish-reference",
+      "width": 1400,
+      "height": 1400,
+      "transparent": false
+    }
+  ],
+  "100178": [
+    {
+      "path": "images/extra-views/d412a1b291cc0e0bb4b60d618e451e1ff317312eb2db56c94a814a63ecd7385e.webp",
+      "role": "finish-reference",
+      "width": 1400,
+      "height": 1400,
+      "transparent": false
+    }
+  ],
+  "100150": [
+    {
+      "path": "images/extra-views/bab57f643de5d0e0b00787e263b57a359df1eed71ad1c5c0272ab6dcf86cdad1.webp",
+      "role": "finish-reference",
+      "width": 1400,
+      "height": 1400,
+      "transparent": false
+    }
+  ],
+  "100152": [
+    {
+      "path": "images/extra-views/41cd431c0c196adda3130f3d63c2048a6a9ed8d2d753f52cd91131d7c4b30acf.webp",
+      "role": "finish-reference",
+      "width": 1400,
+      "height": 1400,
+      "transparent": false
+    },
+    {
+      "path": "images/extra-views/f11384b927d44a0f114b54b318a13a32f836ecde7ef40a187e6459b8c97e1c5d.webp",
+      "role": "finish-reference",
+      "width": 1400,
+      "height": 1400,
+      "transparent": false
+    }
+  ],
+  "100448": [
+    {
+      "path": "images/extra-views/b7b579dde769c6825d9d8a5437be2271b0c8b918fb597b3719264c8e0e420087.webp",
+      "role": "finish-reference",
+      "width": 900,
+      "height": 1000,
+      "transparent": false
+    },
+    {
+      "path": "images/extra-views/00974cbbd41d81af6cf6f5b3c365bc529413c354a2ea7ad2be6d4bac3fccfde1.webp",
+      "role": "finish-reference",
+      "width": 900,
+      "height": 1000,
+      "transparent": false
+    }
+  ],
+  "100451": [
+    {
+      "path": "images/extra-views/e21dd31904f10a391ebb585b4fee31dc9f008b438eef250d47b5e63d03af52fc.webp",
+      "role": "finish-reference",
+      "width": 900,
+      "height": 1000,
+      "transparent": false
+    }
+  ],
+  "100171": [
+    {
+      "path": "images/extra-views/8bc1c20e6ae52d701ed22d40c86c3b350864c0bbd6a886f91862373b15f65c7a.webp",
+      "role": "alternate",
+      "width": 1400,
+      "height": 1400,
+      "transparent": false
+    },
+    {
+      "path": "images/extra-views/dfcb6f4e2aebd74f88c216bf839460ba50c206e23114fe5a38f83387ded81d0a.webp",
+      "role": "finish-reference",
+      "width": 1400,
+      "height": 1400,
+      "transparent": false
+    }
+  ],
+  "100172": [
+    {
+      "path": "images/extra-views/ee484e20efee48f8732737698d5681a2f9db4c84c0d2dbd5575a4c6973b787c0.webp",
+      "role": "finish-reference",
+      "width": 1400,
+      "height": 1400,
+      "transparent": false
+    }
+  ],
+  "100204": [
+    {
+      "path": "images/extra-views/ed044d577a688ef0579edd0bd5897227c993461e95e38206077c28fb88780701.webp",
+      "role": "finish-reference",
+      "width": 1400,
+      "height": 1400,
+      "transparent": false
+    },
+    {
+      "path": "images/extra-views/ab84acfa2af9d5d4b8839c9d1e3f1e8cf4eabd0231f07a0cd29db61cf061f407.webp",
+      "role": "finish-reference",
+      "width": 1400,
+      "height": 1400,
+      "transparent": false
+    },
+    {
+      "path": "site/mood-scenes-v3/energetic-reading-v3.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "A colourful corner"
+    }
+  ],
+  "100156": [
+    {
+      "path": "images/extra-views/bba2c19982be249f2ab20a0e1e5f03d24311759c8fdd5f2105c2731a870c7984.webp",
+      "role": "finish-reference",
+      "width": 1400,
+      "height": 1400,
+      "transparent": false
+    }
+  ],
+  "100162": [
+    {
+      "path": "images/extra-views/3f7bfd051ed32efeeb4beae18a0a66cab1ffd53dc3777b733cf338e6d89b8cce.webp",
+      "role": "finish-reference",
+      "width": 1400,
+      "height": 1400,
+      "transparent": false
+    }
+  ],
+  "100168": [
+    {
+      "path": "images/extra-views/2e20291df7cb5872a70315d76a7936c152c1230184853bfb60835d906113aa23.webp",
+      "role": "finish-reference",
+      "width": 1400,
+      "height": 1400,
+      "transparent": false
+    }
+  ],
+  "100169": [
+    {
+      "path": "images/extra-views/f25501872893c0ab8bafad8174c35f104f9741ee65a02ed9406d7e49c537fc6e.webp",
+      "role": "finish-reference",
+      "width": 1400,
+      "height": 1400,
+      "transparent": false
+    },
+    {
+      "path": "images/extra-views/247d3bbf7e6c1072305ddffff8e59cefc854f457a1e7cea7b23915832740438b.webp",
+      "role": "finish-reference",
+      "width": 1400,
+      "height": 1400,
+      "transparent": false
+    }
+  ],
+  "100092": [
+    {
+      "path": "site/mood-scenes-v1/calm.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Calm · A quiet morning"
+    }
+  ],
+  "100061": [
+    {
+      "path": "site/mood-scenes-v1/calm.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Calm · A quiet morning"
+    }
+  ],
+  "100111": [
+    {
+      "path": "site/mood-scenes-v1/calm.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Calm · A quiet morning"
+    }
+  ],
+  "100027": [
+    {
+      "path": "site/mood-scenes-v1/calm.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Calm · A quiet morning"
+    }
+  ],
+  "100274": [
+    {
+      "path": "site/mood-scenes-v2/calm.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Calm · Slow mornings"
+    }
+  ],
+  "100289": [
+    {
+      "path": "site/mood-scenes-v2/calm.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Calm · Slow mornings"
+    }
+  ],
+  "100206": [
+    {
+      "path": "site/mood-scenes-v2/calm.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Calm · Slow mornings"
+    }
+  ],
+  "100036": [
+    {
+      "path": "site/mood-scenes-v2/calm.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Calm · Slow mornings"
+    }
+  ],
+  "100095": [
+    {
+      "path": "site/mood-scenes-v1/cozy.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Cozy · A soft evening"
+    }
+  ],
+  "100062": [
+    {
+      "path": "site/mood-scenes-v1/cozy.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Cozy · A soft evening"
+    }
+  ],
+  "100017": [
+    {
+      "path": "site/mood-scenes-v1/cozy.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Cozy · A soft evening"
+    }
+  ],
+  "100038": [
+    {
+      "path": "site/mood-scenes-v1/cozy.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Cozy · A soft evening"
+    },
+    {
+      "path": "site/mood-scenes-v3/energetic-living-v3.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Colourful living"
+    },
+    {
+      "path": "site/mood-scenes-v3/energetic-reading-v3.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "A colourful corner"
+    }
+  ],
+  "100349": [
+    {
+      "path": "site/mood-scenes-v2/cozy.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Cozy · A reading retreat"
+    }
+  ],
+  "100073": [
+    {
+      "path": "site/mood-scenes-v2/cozy.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Cozy · A reading retreat"
+    }
+  ],
+  "100023": [
+    {
+      "path": "site/mood-scenes-v2/cozy.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Cozy · A reading retreat"
+    }
+  ],
+  "100110": [
+    {
+      "path": "site/mood-scenes-v2/cozy.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Cozy · A reading retreat"
+    }
+  ],
+  "100368": [
+    {
+      "path": "site/mood-scenes-v1/minimal.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Minimal · Clear lines"
+    }
+  ],
+  "100108": [
+    {
+      "path": "site/mood-scenes-v1/minimal.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Minimal · Clear lines"
+    }
+  ],
+  "100119": [
+    {
+      "path": "site/mood-scenes-v1/minimal.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Minimal · Clear lines"
+    }
+  ],
+  "100021": [
+    {
+      "path": "site/mood-scenes-v1/minimal.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Minimal · Clear lines"
+    }
+  ],
+  "100512": [
+    {
+      "path": "site/mood-scenes-v2/minimal.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Minimal · Simple gatherings"
+    }
+  ],
+  "100328": [
+    {
+      "path": "site/mood-scenes-v2/minimal.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Minimal · Simple gatherings"
+    }
+  ],
+  "100024": [
+    {
+      "path": "site/mood-scenes-v2/minimal.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Minimal · Simple gatherings"
+    }
+  ],
+  "100431": [
+    {
+      "path": "site/mood-scenes-v2/minimal.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Minimal · Simple gatherings"
+    }
+  ],
+  "100051": [],
+  "100001": [],
+  "100016": [
+    {
+      "path": "site/mood-scenes-v3/warm-dining-v3.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Golden hour"
+    }
+  ],
+  "100118": [
+    {
+      "path": "site/mood-scenes-v3/warm-dining-v3.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Golden hour"
+    }
+  ],
+  "100371": [
+    {
+      "path": "site/mood-scenes-v2/warm.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Warm · Sunlit living"
+    }
+  ],
+  "100063": [
+    {
+      "path": "site/mood-scenes-v2/warm.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Warm · Sunlit living"
+    }
+  ],
+  "100107": [
+    {
+      "path": "site/mood-scenes-v2/warm.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Warm · Sunlit living"
+    }
+  ],
+  "100020": [
+    {
+      "path": "site/mood-scenes-v2/warm.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Warm · Sunlit living"
+    }
+  ],
+  "100450": [
+    {
+      "path": "site/mood-scenes-v1/romantic.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Romantic · Afterglow"
+    }
+  ],
+  "100288": [
+    {
+      "path": "site/mood-scenes-v1/romantic.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Romantic · Afterglow"
+    }
+  ],
+  "100018": [
+    {
+      "path": "site/mood-scenes-v1/romantic.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Romantic · Afterglow"
+    }
+  ],
+  "100257": [
+    {
+      "path": "site/mood-scenes-v1/romantic.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Romantic · Afterglow"
+    }
+  ],
+  "100513": [
+    {
+      "path": "site/mood-scenes-v2/romantic.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Romantic · An intimate setting"
+    }
+  ],
+  "100529": [
+    {
+      "path": "site/mood-scenes-v2/romantic.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Romantic · An intimate setting"
+    }
+  ],
+  "100247": [
+    {
+      "path": "site/mood-scenes-v2/romantic.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Romantic · An intimate setting"
+    }
+  ],
+  "100259": [
+    {
+      "path": "site/mood-scenes-v2/romantic.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Romantic · An intimate setting"
+    }
+  ],
+  "100528": [],
+  "100311": [],
+  "100382": [
+    {
+      "path": "site/mood-scenes-v3/energetic-reading-v3.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "A colourful corner"
+    }
+  ],
+  "100364": [
+    {
+      "path": "site/mood-scenes-v3/energetic-living-v3.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Colourful living"
+    }
+  ],
+  "100559": [
+    {
+      "path": "site/mood-scenes-v3/energetic-living-v3.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Colourful living"
+    },
+    {
+      "path": "site/mood-scenes-v3/energetic-reading-v3.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "A colourful corner"
+    }
+  ],
+  "100388": [
+    {
+      "path": "site/mood-scenes-v3/energetic-living-v3.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Colourful living"
+    }
+  ],
+  "100335": [
+    {
+      "path": "site/mood-scenes-v3/warm-dining-v3.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Golden hour"
+    }
+  ],
+  "100194": [
+    {
+      "path": "site/mood-scenes-v3/warm-dining-v3.webp",
+      "role": "styling",
+      "width": 1536,
+      "height": 1024,
+      "transparent": false,
+      "caption": "Golden hour"
+    }
+  ]
+}

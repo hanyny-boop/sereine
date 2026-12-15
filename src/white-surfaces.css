@@ -1,0 +1,42 @@
+/* Shared white content surfaces. Keep image overlays, swatches, action states
+   and the dark footer in their existing palettes. */
+.home-concept,
+.home-inspiration-journal,
+.inspiration-article,
+.shop-page-v7,
+.shop-editorial-copy,
+.shop-mood-toolbar,
+.quiz-page,
+.product-preview-dialog,
+.shop-page-v7 .shop-filter-dialog {
+  background: #fff;
+}
+
+/* White also shows through transparent product assets and image placeholders. */
+.hc-slide,
+.pp-image,
+.product-card .card-image,
+.shop-card .product-image,
+.shop-product-image-wrap,
+.checkout-summary-image,
+.mi-card-photo,
+.mi-story-images > a,
+.retail-dropdown a.mega-feature {
+  background: #fff;
+}
+
+.hotspot-card,
+.mood-product-float,
+.account-form input,
+.shop-mood-chip:not(.is-active) span,
+.shop-mood-chip input:not(:checked) + span {
+  background: #fff;
+}
+
+/* Neutral hover feedback keeps links and room selections easy to discover. */
+.hij-topic:hover,
+.mega-link-grid a:hover,
+.mega-link-grid a:focus-visible,
+.rd-products .rd-catalog > button:hover {
+  background: #f5f5f5;
+}

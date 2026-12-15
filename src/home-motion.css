@@ -1,0 +1,4 @@
+.home-motion-mask{display:inline-block;overflow:clip;vertical-align:bottom;padding-bottom:.13em;margin-bottom:-.13em}
+.home-motion-word{display:inline-block}
+@media(prefers-reduced-motion:reduce){.home-motion-word{transform:none!important;opacity:1!important}}
+.home-motion-text.home-motion-text,.home-motion-text .home-motion-mask,.home-motion-text .home-motion-word{font:inherit;letter-spacing:inherit;color:inherit;text-transform:inherit}

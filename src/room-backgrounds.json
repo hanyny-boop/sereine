@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Sunlit neutral",
+    "src": "site/backgrounds/b436ff54bc6d90bfd7c2bfea0420d463856dac61945fbef0861ab2f40fc3d42a.webp",
+    "group": "Room"
+  },
+  {
+    "name": "Soft stone",
+    "src": "site/backgrounds/263c96ed5c51c521d6559598c6da97876e1dafbc775b124e39d099eb2f82d8d2.webp",
+    "group": "Room"
+  },
+  {
+    "name": "Oak tabletop",
+    "src": "site/backgrounds/097e0891924dd2ecbd874f05c8ad76f260d66d6da32ccbbfbbf96a6f0ee6533b.webp",
+    "group": "Room"
+  },
+  {
+    "name": "Ceiling detail",
+    "src": "site/backgrounds/a666958a13178714a4c233d4f7f478ce70bd2393cd78d854e8879c600eb5fd64.webp",
+    "group": "Lighting"
+  }
+]

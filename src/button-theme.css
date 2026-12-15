@@ -1,0 +1,50 @@
+/* Warm, high-contrast feedback for filled purchase and account actions. */
+:root {
+  --button-hover-bg: #e8e0d4;
+  --button-hover-ink: #111;
+}
+
+:is(.button-dark, .button.dark, .header-checkout, .shop-add-button,
+    .auth-submit, .rd-primary, .pp-add, .md-add, .detail-add,
+    .newsletter button, .delivery-editor button,
+    .selected-product .button, .room-cart .button, .summary .button,
+    .checkout-form .button, .account-form .button, .empty .button,
+    .payment-result .button) {
+  transition: background-color .18s ease, color .18s ease, border-color .18s ease;
+}
+
+@media (hover: hover) {
+  :is(.button-dark, .button.dark, .header-checkout, .shop-add-button,
+      .auth-submit, .rd-primary, .pp-add, .md-add, .detail-add,
+      .newsletter button, .delivery-editor button,
+      .selected-product .button, .room-cart .button, .summary .button,
+      .checkout-form .button, .account-form .button, .empty .button,
+      .payment-result .button):not(:disabled):not([aria-disabled="true"]):hover {
+    background: var(--button-hover-bg);
+    color: var(--button-hover-ink);
+    border-color: var(--button-hover-ink);
+  }
+}
+
+:is(.button-dark, .button.dark, .header-checkout, .shop-add-button,
+    .auth-submit, .rd-primary, .pp-add, .md-add, .detail-add,
+    .newsletter button, .delivery-editor button):focus-visible {
+  outline: 2px solid var(--ink, #111);
+  outline-offset: 4px;
+}
+
+.room-designer .rd-catalog,
+.room-designer .rd-category-filters {
+  scrollbar-color: var(--ink, #111) transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :is(.button-dark, .button.dark, .header-checkout, .shop-add-button,
+      .auth-submit, .rd-primary, .pp-add, .md-add, .detail-add,
+      .newsletter button, .delivery-editor button,
+      .selected-product .button, .room-cart .button, .summary .button,
+      .checkout-form .button, .account-form .button, .empty .button,
+      .payment-result .button) {
+    transition: none;
+  }
+}

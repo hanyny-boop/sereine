@@ -1,0 +1,21 @@
+/* Shop: accessible, opt-in filters and visible wishlist controls. */
+.shop-page-v7 .shop-catalog{grid-template-columns:minmax(0,1fr)}
+.shop-page-v7 .shop-mobile-filter-button,.shop-wishlist-link{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 15px;border:1px solid #dedbd4;background:white;color:#171717;border-radius:4px;white-space:nowrap;font-size:14px}
+.shop-toolbar-actions{flex-wrap:wrap}
+.shop-wishlist-link span{font-size:12px;color:#666}
+.shop-page-v7 .shop-filter-dialog{position:fixed;inset:0 auto 0 0;margin:0;width:min(390px,92vw);height:100dvh;max-height:100dvh;max-width:92vw;padding:24px;border:0;border-right:1px solid #dedbd4;background:#faf9f5;color:#171717;overflow-y:auto;transform:none;box-sizing:border-box}
+.shop-page-v7 .shop-filter-dialog:not([open]){display:none}
+.shop-page-v7 .shop-filter-dialog[open]{display:block;animation:shop-filter-enter .22s ease-out}
+.shop-filter-dialog::backdrop{background:rgba(20,20,18,.4)}
+.shop-page-v7 .shop-filter-mobile-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:24px;font-size:26px}
+.shop-filter-mobile-head button{display:grid;place-items:center;width:44px;height:44px;border:0;background:transparent;font-size:30px}
+.shop-page-v7 .shop-product-image-wrap{position:relative}
+.shop-page-v7 .shop-product-image-wrap .heart-btn{position:absolute;top:12px;right:12px;z-index:3;display:grid;place-items:center;width:42px;height:42px;padding:0;border:1px solid #e6e2da;border-radius:50%;background:rgba(255,255,255,.96);color:#252522;opacity:1;visibility:visible;transform:none;cursor:pointer;box-shadow:0 2px 8px #0000000b}
+.shop-page-v7 .shop-product-image-wrap .heart-btn.is-saved{color:#8c4355;background:#fff4f5;border-color:#d9aab5}
+.shop-page-v7 button:focus-visible,.shop-wishlist-link:focus-visible{outline:2px solid #694859;outline-offset:3px}
+@keyframes shop-filter-enter{from{transform:translateX(-100%)}to{transform:translateX(0)}}
+@media(max-width:600px){.shop-page-v7 .shop-toolbar-actions{gap:10px}.shop-page-v7 .shop-search-v7{flex-basis:100%}.shop-page-v7 .shop-sort{margin-left:auto}.shop-page-v7 .shop-product-image-wrap .heart-btn{top:8px;right:8px}}
+@media(prefers-reduced-motion:reduce){.shop-page-v7 .shop-filter-dialog[open]{animation:none}}
+
+/* Keep sale and mood labels readable when both appear on the same product. */
+.shop-product-v7:has(.sr-sale-badge) .shop-product-mood{top:auto;bottom:10px}

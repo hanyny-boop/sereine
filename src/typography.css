@@ -1,0 +1,82 @@
+/* Two families throughout the storefront and administration, in both languages. */
+:root{--serif:'Cormorant Garamond',serif;--sans:'Be Vietnam Pro',sans-serif}
+body{font-family:var(--sans);line-height:1.65}
+button,input,select,textarea{font-family:var(--sans)}
+.brand{font-family:var(--serif);font-weight:500}
+:where(h1,h2,h3){text-wrap:balance}
+html[lang=vi] :is(h1,h2,h3){line-height:1.18;letter-spacing:-.025em}
+html[lang=vi] :is(.eyebrow,.hc-eyebrow,.hre-category){letter-spacing:.1em}
+.home-motion-mask{padding-block:.14em;margin-block:-.14em}
+.home-motion-text{line-height:inherit}
+.sr-price{font-family:var(--sans);font-variant-numeric:tabular-nums}
+@media(min-width:761px) and (max-width:1000px){
+ .site-header.retail-header .retail-nav{gap:16px;padding-inline:16px}
+ .site-header.retail-header .retail-nav-label>a{font-size:12px!important;letter-spacing:.025em}
+}
+
+/* Translate the full room title, then let its actual length determine the wrap. */
+.home-room-editorial .hre-content h2{
+ font-family:var(--serif);font-weight:400;font-size:clamp(52px,6.1vw,108px);
+ line-height:1.08;letter-spacing:-.035em;text-transform:none;max-width:100%;text-wrap:balance
+}
+.home-room-editorial .hre-category{font-size:12px;line-height:1.6;letter-spacing:.12em}
+.home-room-editorial .hre-bottom>p{font-size:12px;line-height:1.8;letter-spacing:.11em}
+.home-room-editorial .hre-bottom>div>p{font-size:16px;line-height:1.7}
+.home-room-editorial .hre-explore{font-size:14px;line-height:1.65;letter-spacing:.01em}
+.home-room-editorial .hre-room-choice>span:last-child{font-size:15px;line-height:1.5;letter-spacing:0}
+.home-room-editorial .hre-arrows{right:max(160px,10vw)}
+@media(min-width:901px){
+ .home-room-editorial .hre-content{left:58%;width:42%;bottom:17%}
+ .home-room-editorial .hre-bottom{margin-top:22px;gap:12px}
+}
+@media(min-width:901px) and (max-height:760px){
+ .home-room-editorial .hre-content h2{font-size:clamp(48px,5vw,76px)}
+ .home-room-editorial .hre-category{margin-bottom:12px}
+ .home-room-editorial .hre-bottom{margin-top:14px;gap:8px}
+ .home-room-editorial .hre-bottom>div>p{font-size:14px;margin-bottom:14px}
+}
+@media(max-width:680px){
+ .home-room-editorial .hre-content h2{font-size:clamp(40px,11vw,58px);line-height:1.14}
+ .home-room-editorial .hre-room-choice>span:last-child{font-size:12px}
+ .home-room-editorial .hre-arrows{right:88px;bottom:18px}
+ .home-room-editorial .hre-scroll{max-width:calc(100% - 212px);line-height:1.5;letter-spacing:.06em}
+}
+
+/* The product information sizes its row; longer translations cannot cover the CTA. */
+.home-concept .hc-gallery{display:grid;grid-template-columns:64% 24% 12%;grid-template-rows:clamp(265px,24vw,370px) auto;height:auto;min-height:0}
+.home-concept .hc-details{position:relative;left:auto;top:auto;bottom:auto;grid-column:2;grid-row:2;width:auto;padding:22px 0 0 20px;min-width:0}
+.home-concept .hc-slide-next,.home-concept .hc-slide-far,.home-concept .hc-slide-previous{height:clamp(265px,24vw,370px)}
+.home-concept .hc-controls{margin-bottom:14px;font-size:11px;line-height:1.5}
+.home-concept .hc-controls button{min-width:40px;min-height:40px;padding:4px;border:0;border-radius:0;background:transparent;box-shadow:none}
+.home-concept .hc-product-copy h3{font-family:var(--sans);font-size:14px;font-weight:500;line-height:1.55;letter-spacing:.025em;margin:0 0 10px}
+.home-concept .hc-product-copy p{font-size:13px;line-height:1.75;margin-bottom:14px;max-width:none}
+.home-concept .hc-product-copy strong{font-family:var(--sans);font-size:17px;font-weight:600;line-height:1.5;text-decoration:none;letter-spacing:0}
+.home-concept .hc-product-copy .sr-price{margin-bottom:16px}
+.home-concept .hc-add{display:flex;align-items:center;justify-content:space-between;align-self:stretch;gap:16px;min-height:48px;padding:12px 16px;border:1px solid #292923;border-radius:3px;background:#292923;color:#fff;font-family:var(--sans);font-size:14px;font-weight:500;line-height:1.5;letter-spacing:0;text-decoration:none;box-shadow:none;opacity:1;transition:background-color .18s,color .18s,border-color .18s}
+.home-concept .hc-add svg{flex:0 0 18px}
+.home-concept .hc-add:disabled{background:#eeece7;color:#69665e;border-color:#d5d1c8;cursor:not-allowed;opacity:1}
+.home-concept .hc-detail-footer{flex-wrap:wrap;gap:8px 16px;margin-top:8px;padding-top:0;font-size:12px;line-height:1.6}
+.home-concept .hc-detail-footer a,.home-concept .hc-detail-footer button{display:inline-flex;align-items:center;min-height:44px;padding:8px 0;border:0;border-radius:0;background:transparent;box-shadow:none;color:#555249;text-decoration:none}
+.home-concept .hc-add:focus-visible{outline:2px solid #292923;outline-offset:4px}
+@media(hover:hover){
+ .home-concept .hc-add:hover:not(:disabled){background:#e8e0d4;color:#24231f;border-color:#24231f;opacity:1}
+ .home-concept .hc-detail-footer a:hover,.home-concept .hc-detail-footer button:hover{text-decoration:underline;text-underline-offset:4px}
+}
+@media(min-width:681px) and (max-width:1000px){
+ .home-concept .hc-gallery{grid-template-columns:62% 30% 8%}
+ .home-concept .hc-details{padding-left:10px}
+ .home-concept .hc-add{padding-inline:12px;font-size:13px}
+}
+@media(max-width:680px){
+ .home-concept .hc-gallery{display:block;padding-top:clamp(290px,82vw,420px)}
+ .home-concept .hc-track{height:clamp(290px,82vw,420px)}
+ .home-concept .hc-slide-active{left:5%;width:78%;height:100%}
+ .home-concept .hc-slide-previous,.home-concept .hc-slide-next,.home-concept .hc-slide-far{height:66%}
+ .home-concept .hc-details{position:relative;left:auto;top:auto;width:auto;margin:0 5%;padding:18px 0 0}
+ .home-concept .hc-product-copy p{display:none}
+ .home-concept .hc-product-copy h3{font-size:14px;margin-bottom:8px}
+ .home-concept .hc-product-copy .sr-price{margin-bottom:16px}
+ .home-concept .hc-controls{margin-bottom:10px}
+ .home-concept .hc-detail-footer{margin-top:6px}
+}
+@media(prefers-reduced-motion:reduce){.home-concept .hc-add{transition:none}}

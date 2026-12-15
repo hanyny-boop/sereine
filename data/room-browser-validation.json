@@ -1,0 +1,261 @@
+[
+  {
+    "room": "Living Room",
+    "imageLoaded": true,
+    "name": "Aura Sofa 01 · On the floor",
+    "placement": "floor",
+    "within": true
+  },
+  {
+    "room": "Living Room",
+    "imageLoaded": true,
+    "name": "Nest Sofa 01 · On the floor",
+    "placement": "floor",
+    "within": true
+  },
+  {
+    "room": "Living Room",
+    "imageLoaded": true,
+    "name": "Aura Armchair 01 · On the floor",
+    "placement": "floor",
+    "within": true
+  },
+  {
+    "room": "Living Room",
+    "imageLoaded": true,
+    "name": "Nest Armchair 01 · On the floor",
+    "placement": "floor",
+    "within": true
+  },
+  {
+    "room": "Living Room",
+    "imageLoaded": true,
+    "name": "Amber Coffee Table 01 · On the floor",
+    "placement": "floor",
+    "within": true
+  },
+  {
+    "room": "Living Room",
+    "imageLoaded": true,
+    "name": "Forma Coffee Table 01 · On the floor",
+    "placement": "floor",
+    "within": true
+  },
+  {
+    "room": "Living Room",
+    "imageLoaded": true,
+    "name": "Amber Side Table 02 · On the floor",
+    "placement": "floor",
+    "within": true
+  },
+  {
+    "room": "Living Room",
+    "imageLoaded": true,
+    "name": "Amber Floor Lamp 01 · On the floor",
+    "placement": "floor",
+    "within": true
+  },
+  {
+    "room": "Living Room",
+    "imageLoaded": true,
+    "name": "Nest Table Lamp 01 · On a tabletop",
+    "placement": "tabletop",
+    "within": true
+  },
+  {
+    "room": "Living Room",
+    "imageLoaded": true,
+    "name": "Aura Rug 01 · On the floor",
+    "placement": "rug",
+    "within": true
+  },
+  {
+    "room": "Living Room",
+    "imageLoaded": true,
+    "name": "Axis TV Console 02 · On the floor",
+    "placement": "floor",
+    "within": true
+  },
+  {
+    "room": "Living Room",
+    "imageLoaded": true,
+    "name": "Terra Shelving 01 · On the floor",
+    "placement": "floor",
+    "within": true
+  },
+  {
+    "room": "Living Room",
+    "imageLoaded": true,
+    "name": "Amber Rocking Chair 01 · On the floor",
+    "placement": "floor",
+    "within": true
+  },
+  {
+    "room": "Living Room",
+    "imageLoaded": true,
+    "name": "Nest Ottoman 01 · On the floor",
+    "placement": "floor",
+    "within": true
+  },
+  {
+    "room": "Bedroom",
+    "imageLoaded": true,
+    "name": "Drift Bed 01 · On the floor",
+    "placement": "floor",
+    "within": true
+  },
+  {
+    "room": "Bedroom",
+    "imageLoaded": true,
+    "name": "Velvet Bed 02 · On the floor",
+    "placement": "floor",
+    "within": true
+  },
+  {
+    "room": "Bedroom",
+    "imageLoaded": true,
+    "name": "Drift Bedside Table 01 · On the floor",
+    "placement": "floor",
+    "within": true
+  },
+  {
+    "room": "Bedroom",
+    "imageLoaded": true,
+    "name": "Alder Bedside Table 01 · On the floor",
+    "placement": "floor",
+    "within": true
+  },
+  {
+    "room": "Bedroom",
+    "imageLoaded": true,
+    "name": "Amber Mirror 01 · Floor mirror",
+    "placement": "standing",
+    "within": true
+  },
+  {
+    "room": "Bedroom",
+    "imageLoaded": true,
+    "name": "Nest Table Lamp 01 · On a tabletop",
+    "placement": "tabletop",
+    "within": true
+  },
+  {
+    "room": "Bedroom",
+    "imageLoaded": true,
+    "name": "Aura Table Lamp 01 · On a tabletop",
+    "placement": "tabletop",
+    "within": true
+  },
+  {
+    "room": "Bedroom",
+    "imageLoaded": true,
+    "name": "Forma Desk 01 · On the floor",
+    "placement": "floor",
+    "within": true
+  },
+  {
+    "room": "Bedroom",
+    "imageLoaded": true,
+    "name": "Solis Chest of Drawers 02 · On the floor",
+    "placement": "floor",
+    "within": true
+  },
+  {
+    "room": "Dining Room",
+    "imageLoaded": true,
+    "name": "Amber Dining Table 01 · On the floor",
+    "placement": "floor",
+    "within": true
+  },
+  {
+    "room": "Dining Room",
+    "imageLoaded": true,
+    "name": "Amber Dining Table 02 · On the floor",
+    "placement": "floor",
+    "within": true
+  },
+  {
+    "room": "Dining Room",
+    "imageLoaded": true,
+    "name": "Amber Dining Chair 01 · On the floor",
+    "placement": "floor",
+    "within": true
+  },
+  {
+    "room": "Dining Room",
+    "imageLoaded": true,
+    "name": "Aura Dining Chair 01 · On the floor",
+    "placement": "floor",
+    "within": true
+  },
+  {
+    "room": "Dining Room",
+    "imageLoaded": true,
+    "name": "Amber Pendant Light 01 · Pendant setting",
+    "placement": "pendant",
+    "within": true
+  },
+  {
+    "room": "Dining Room",
+    "imageLoaded": true,
+    "name": "Amber Pendant Light 02 · Pendant setting",
+    "placement": "pendant",
+    "within": true
+  },
+  {
+    "room": "Dining Room",
+    "imageLoaded": true,
+    "name": "Aura Rug 01 · On the floor",
+    "placement": "rug",
+    "within": true
+  },
+  {
+    "room": "Dining Room",
+    "imageLoaded": true,
+    "name": "Solis Stool 01 · On the floor",
+    "placement": "floor",
+    "within": true
+  },
+  {
+    "room": "Bathroom",
+    "imageLoaded": true,
+    "name": "Drift Bathroom Vanity 01 · On the floor",
+    "placement": "floor",
+    "within": true
+  },
+  {
+    "room": "Bathroom",
+    "imageLoaded": true,
+    "name": "Alder Bathroom Vanity 01 · On the floor",
+    "placement": "floor",
+    "within": true
+  },
+  {
+    "room": "Bathroom",
+    "imageLoaded": true,
+    "name": "Amber Mirror 06 · On the wall",
+    "placement": "wall",
+    "within": true
+  },
+  {
+    "room": "Bathroom",
+    "imageLoaded": true,
+    "name": "Solis Wall Light 01 · On the wall",
+    "placement": "wall",
+    "within": true
+  },
+  {
+    "room": "Bathroom",
+    "imageLoaded": true,
+    "name": "Solis Pendant Light 01 · Pendant setting",
+    "placement": "pendant",
+    "within": true
+  },
+  {
+    "room": "Bathroom",
+    "imageLoaded": true,
+    "name": "Solis Ceiling Light 01 · Ceiling setting",
+    "placement": "ceiling",
+    "within": true
+  }
+]

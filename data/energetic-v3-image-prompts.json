@@ -1,0 +1,24 @@
+[
+  {
+    "key": "energetic-living-v3",
+    "refs": [
+      "/Users/tranthihangny/Documents/Codex/2026-10-20/h-y/work/mood-spaces-v2/energy-100364.png",
+      "/Users/tranthihangny/Documents/Codex/2026-10-20/h-y/work/mood-spaces-v2/energy-100559.png",
+      "/Users/tranthihangny/Documents/Codex/2026-10-20/h-y/work/mood-spaces-v2/energy-100388.png",
+      "/Users/tranthihangny/Documents/Codex/2026-10-20/h-y/work/mood-spaces-v2/energy-100038.png"
+    ],
+    "prompt": "Use case: compositing. Create an original premium interior magazine photograph for Sereine's Energetic mood, wide landscape 3:2. Four input images are exact product references: (1) ONE straight 3-module ivory sofa with broad low square arms, 3 back cushions and small ivory cushions, keep its straight configuration; (2) ONE burnt-orange/rust upholstered armchair with rounded back/arms and dark wood panel legs, copy only the chair from this reference; (3) ONE low oval pale stone-top coffee table with curved walnut supports; (4) ONE plain oatmeal rug with subtle fine speckling, no pattern. Preserve every product identity, proportions, texture and color. Room palette inspired by joyful refined modern interiors: soft aqua plaster side walls, one muted terracotta-orange feature wall, ivory ceiling and oak floor, mustard linen curtains at a tall arched window, a few lush green leaves. Natural bright daylight with delicate shadows, realistic 35mm editorial photography, coherent restrained color, no over-orange cast. Sofa midground against orange wall, chair foreground right angled toward sofa, oval table centered on plain rug, generous negative space with asymmetry and depth. ONE plain mustard cushion is allowed on sofa. No other furniture or light fixtures, no patterned upholstery or patterned rug, no excess decor, no text, watermark or UI. Products easily recognizable for individual shopping hotspots; full furniture within frame. Elegant lived-in home, not a showroom.",
+    "source": "/Users/tranthihangny/.codex/generated_images/01a157fd-5208-7c72-8695-f4e135f9687c/exec-63a0b956-45ca-4e2a-80b1-785e50fc8df0.png",
+    "tool": "built-in image_gen"
+  },
+  {
+    "key": "energetic-reading-v3",
+    "refs": [
+      "/Users/tranthihangny/.codex/generated_images/01a157fd-5208-7c72-8695-f4e135f9687c/exec-e48a6e38-5acd-4892-970e-cfef8dc7bbcc.png",
+      "/Users/tranthihangny/Documents/Codex/2026-10-20/h-y/work/mood-spaces-v2/energy-100559.png"
+    ],
+    "prompt": "Use case: precise-object-edit. Image1 is the edit target, image2 is an exact replacement product reference. Replace ONLY the patterned armchair with the rust-orange upholstered armchair from image2: rounded rust upholstered back and arms, smooth plain fabric, dark walnut broad panel legs and outline, exact design, same left-midground position and realistic scale. Preserve the three hexagonal wood and grey-stone tables, plain oatmeal rug and sage dome floor lamp from image1 exactly. Change the main plaster wall to a very soft desaturated aqua, keep the recessed niche muted terracotta-orange, and use neutral bright daylight instead of an orange cast. Keep the window, curtain and architectural framing, simplify foliage to the existing branch. Refined cheerful Energetic palette: aqua, rust, oatmeal, warm wood and sage. Natural editorial photography, more breathable, not saturated. No patterns on any upholstered furniture or rug, no new furniture, no text or watermark. Wide landscape 3:2.",
+    "source": "/Users/tranthihangny/.codex/generated_images/01a157fd-5208-7c72-8695-f4e135f9687c/exec-fcc78c85-4aea-4b2d-89b3-1cb2026b9bb0.png",
+    "tool": "built-in image_gen"
+  }
+]

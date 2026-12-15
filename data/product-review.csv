@@ -1,0 +1,182 @@
+﻿sku,name,product_type,style,room,mood_tags,rooms_placement,image,cutout_image
+SER-0092,Aura Sofa 01,sofa,Japandi,living-room,"Calm, Minimal",living-room,images/sofa/4a83db0d41b3ecdb62d4975ebf26d0ec7dd5acfc44b7423b272a2c0481f672a6.webp,images/sofa/4a83db0d41b3ecdb62d4975ebf26d0ec7dd5acfc44b7423b272a2c0481f672a6.webp
+SER-0124,Ember Sofa 01,sofa,Modern Contemporary,living-room,"Cozy, Calm, Warm",,images/sofa/f3dae3fa0d0580b7068290a9203668f93dac6af3d9dddd278067f4e48ca6767e.webp,
+SER-0362,Cove Sofa 01,sofa,Organic Modern,living-room,"Cozy, Calm, Warm",,images/sofa/fdae0f2be0cc425b4b3e8c6f552f0e2d19eb1a6bbf9cad1f233c7ef5ce971569.webp,
+SER-0594,Cocoon Sofa 02,sofa,Quiet Luxury,living-room,"Cozy, Calm, Warm",,images/sofa/6168e1598e8c29e69b7eae3000ec1d2f9c988a01b82ebd7d9f37832a9211a17b.webp,
+SER-0093,Lune Sofa 01,sofa,Japandi,living-room,"Romantic, Cozy",,images/sofa/0e0916a162643577050b6cf003353edda429ae055ffcd0484d744f9fb9e47638.webp,images/sofa/0e0916a162643577050b6cf003353edda429ae055ffcd0484d744f9fb9e47638.webp
+SER-0126,Ember Sofa 02,sofa,Modern Contemporary,living-room,"Cozy, Calm, Warm",,images/sofa/bc51350289a453c2dfdba1e67bf5ef126a3a35135c20885f20ed9b2ed33394e7.webp,
+SER-0368,Linea Sofa 02,sofa,Organic Modern,living-room,"Minimal, Calm",,images/sofa/a18247a47df2c478d5059ff05416520155d0b43f14575ac3665cf2f8b1beea0d.webp,
+SER-0595,Cocoon Sofa 03,sofa,Quiet Luxury,living-room,"Cozy, Calm, Warm",,images/sofa/57daae1805b97637a0c2232ec129c41ec1858e28986bcf0fcb4a955c3867d5f0.webp,
+SER-0094,Lune Sofa 02,sofa,Japandi,living-room,"Romantic, Cozy",,images/sofa/0d8a5d0193db960748d829a2586223d373e3a0a3bd4df9f3ac50a23ac071f862.webp,images/sofa/0d8a5d0193db960748d829a2586223d373e3a0a3bd4df9f3ac50a23ac071f862.webp
+SER-0127,Sonnet Sofa 01,sofa,Modern Contemporary,living-room,"Romantic, Cozy",,images/sofa/33dbde444039322265197862d2938dc11cf9391378637fcf8ebb28bcf3821595.webp,
+SER-0370,Rose Sofa 02,sofa,Organic Modern,living-room,"Romantic, Cozy",,images/sofa/e76221c242845dc8296e9505d56e126068f6ebe86b83e86d83100d4a599436d4.webp,
+SER-0596,Alder Sofa 03,sofa,Quiet Luxury,living-room,"Warm, Cozy",,images/sofa/dfbcae5a5b289c2c1e1d4d3d2128f4032b8c585bae5a5618cd9795dd9fee18a9.webp,
+SER-0095,Nest Sofa 01,sofa,Japandi,living-room,"Cozy, Calm, Warm",living-room,images/sofa/34b9b0d6b8bff335b67587d3d039d06e1a8743f2cbcecc9ab4e3a7102cadb2ec.webp,images/sofa/34b9b0d6b8bff335b67587d3d039d06e1a8743f2cbcecc9ab4e3a7102cadb2ec.webp
+SER-0128,Axis Sofa 03,sofa,Modern Contemporary,living-room,"Minimal, Calm",,images/sofa/ad2910c1c3c83f6fd4b77d0c07a8d5516e1641932921cc2dc3a70780566cf19d.webp,
+SER-0371,Solis Sofa 01,sofa,Organic Modern,living-room,"Warm, Cozy",,images/sofa/caeac822da4ef48ac6fd92bf1eea373a0986e924558087ec80f98209fd40674b.webp,
+SER-0597,Alder Sofa 04,sofa,Quiet Luxury,living-room,"Warm, Cozy",,images/sofa/dde3ab287317d24aca1fd51403e9f410879494532db6d070f1f5053d1b32231f.webp,
+SER-0061,Aura Armchair 01,armchair,Japandi,living-room,"Calm, Minimal",living-room,images/armchair/9b01d2515670b902247a4ee6cf16c4e6fa597811965f5ef8738d3cc78432ef58.webp,images/armchair/9b01d2515670b902247a4ee6cf16c4e6fa597811965f5ef8738d3cc78432ef58.webp
+SER-0141,Ember Armchair 01,armchair,Modern Contemporary,living-room,"Cozy, Calm, Warm",,images/armchair/b604c8984057a962e4418daf6fcb5a58950d57247079993ba6958252b051626c.webp,
+SER-0347,Linea Armchair 01,armchair,Organic Modern,living-room,"Minimal, Calm",,images/armchair/72beace16d189319142343d75840e389c66d1b0d5aa04d519897394301f6ffb4.webp,
+SER-0559,Alder Armchair 04,armchair,Quiet Luxury,living-room,"Warm, Cozy",,images/armchair/1811bfb617156f1fe5ce509f8d1c7598d29d63b10c9eec3800e03ea29b1b6b5e.webp,
+SER-0062,Nest Armchair 01,armchair,Japandi,living-room,"Cozy, Calm, Warm",living-room,images/armchair/32756afb210a36c2ff63480f1d1ebdc4b9e03691c864ee7b7005a55dc01402b3.webp,images/armchair/32756afb210a36c2ff63480f1d1ebdc4b9e03691c864ee7b7005a55dc01402b3.webp
+SER-0142,Axis Armchair 01,armchair,Modern Contemporary,living-room,"Minimal, Calm",,images/armchair/adc9be6285a834f3f6973996ab8247ffcbe4911676acf092f4c6ecab0bfa664b.webp,
+SER-0349,Cove Armchair 02,armchair,Organic Modern,living-room,"Cozy, Calm, Warm",,images/armchair/dae3a0cccddad9816fc67a5de3d33271e338df90ee4e9d321942e133f9be65d0.webp,
+SER-0547,Alder Armchair 01,armchair,Quiet Luxury,living-room,"Warm, Cozy",,images/armchair/5bdfc9e712a96694454b75732450b7a82d0ea99d8935e6428812d4b38691bed2.webp,
+SER-0063,Amber Armchair 01,armchair,Japandi,living-room,"Warm, Cozy",,images/armchair/17637fa4e24312467b09355c987371e7242271362ca31f0e5a4e9a7dcdde34fa.webp,images/armchair/17637fa4e24312467b09355c987371e7242271362ca31f0e5a4e9a7dcdde34fa.webp
+SER-0144,Lucent Armchair 01,armchair,Modern Contemporary,living-room,"Calm, Minimal",,images/armchair/09bd1dcd389879b26e5e472ad22d08ca915edd1882db02d717cffdf6fc8556be.webp,
+SER-0345,Cove Armchair 01,armchair,Organic Modern,living-room,"Cozy, Calm, Warm",,images/armchair/da91479a3e31dd5695086781ce6090334b79b249d63c49eafa5ab7e1cef0b3b6.webp,
+SER-0548,Velvet Armchair 01,armchair,Quiet Luxury,living-room,"Romantic, Cozy",,images/armchair/2d547812a5b32883adc7272b611a5ce3ba99bd138a96a19ec2ca6dd6ffc26d6b.webp,
+SER-0001,Amber Dining Chair 01,dining-chair,Japandi,dining-room,"Warm, Cozy",dining-room,images/dining-chair/7adeca2e233a122b808ddc4b5ef080efabcd0e4af0d10e90c8242e0409d10bb9.webp,images/dining-chair/7adeca2e233a122b808ddc4b5ef080efabcd0e4af0d10e90c8242e0409d10bb9.webp
+SER-0186,Lucent Dining Chair 01,dining-chair,Modern Contemporary,dining-room,"Calm, Minimal",,images/dining-chair/a6434c2035ec8c7a0cae6bed18fc4a0ebb34d122e023853b6a006eee974a6e61.webp,
+SER-0325,Linea Dining Chair 01,dining-chair,Organic Modern,dining-room,"Minimal, Calm",,images/dining-chair/4611db9440f5b0d6f16d890ee2568eb36505a3deea62f64bfba65bac3c4d4004.webp,
+SER-0527,Seren Dining Chair 01,dining-chair,Quiet Luxury,dining-room,"Calm, Minimal",,images/dining-chair/721b73f967b662657f7b6da1481be9e8397d37896201513463fd1d98e813da57.webp,
+SER-0002,Aura Dining Chair 01,dining-chair,Japandi,dining-room,"Calm, Minimal",dining-room,images/dining-chair/4096942ad7b58d588a03b9ff21e2ca5919f9b2512b7d276f940591149e577f53.webp,images/dining-chair/4096942ad7b58d588a03b9ff21e2ca5919f9b2512b7d276f940591149e577f53.webp
+SER-0187,Lucent Dining Chair 02,dining-chair,Modern Contemporary,dining-room,"Calm, Minimal",,images/dining-chair/28212dc09fbea79f544c0297c34ceacae897c0431c1c73945352785fd75b7db2.webp,
+SER-0328,Linea Dining Chair 02,dining-chair,Organic Modern,dining-room,"Minimal, Calm",,images/dining-chair/f69a185db072825ce23ee02bf77bdb1f5c3714566a6a5a6984347bb5ad31a8aa.webp,
+SER-0528,Tempo Dining Chair 01,dining-chair,Quiet Luxury,dining-room,"Energetic, Warm",,images/dining-chair/2246014f750d828a7d0643eed8a980b398a41fa8039b674d1436ba3b195553d9.webp,
+SER-0003,Forma Dining Chair 01,dining-chair,Japandi,dining-room,"Minimal, Calm",,images/dining-chair/cd1c864fce3cb5bb9b119817cadfedae519ca00f37a95a3376527bea61e64671.webp,images/dining-chair/cd1c864fce3cb5bb9b119817cadfedae519ca00f37a95a3376527bea61e64671.webp
+SER-0188,Terra Dining Chair 01,dining-chair,Modern Contemporary,dining-room,"Warm, Cozy",,images/dining-chair/f6a1da971bc0eb694bd0cae1d62351b4e6e21e5310ab68efeb2936634510d675.webp,
+SER-0329,Linea Dining Chair 03,dining-chair,Organic Modern,dining-room,"Minimal, Calm",,images/dining-chair/23c31d59da971e5e71da4ab7f4bce313988a0249fd09c8e2104420458f63b781.webp,
+SER-0529,Velvet Dining Chair 01,dining-chair,Quiet Luxury,dining-room,"Romantic, Cozy",,images/dining-chair/33071fbf4ac3edeb589d1780ede71b945a3f0cda75e17bd5454e9842aa0291c1.webp,
+SER-0051,Amber Dining Table 01,dining-table,Japandi,dining-room,"Warm, Cozy",dining-room,images/dining-table/dd40d14df4ec68b6d4ba6840a2c3a0005183b680909ddc6362538480fbf58d26.webp,images/dining-table/dd40d14df4ec68b6d4ba6840a2c3a0005183b680909ddc6362538480fbf58d26.webp
+SER-0176,Terra Dining Table 01,dining-table,Modern Contemporary,dining-room,"Warm, Cozy",,images/dining-table/67019064191adaf00ac1a7f872b06f82d4c2981d4b6b80709250085b76e14bf5.webp,
+SER-0335,Solis Dining Table 01,dining-table,Organic Modern,dining-room,"Warm, Cozy",,images/dining-table/33343eb92489cb028cb28799bf07dccbd59c06a8e480e9092db19b80ef0bda04.webp,
+SER-0512,Mono Dining Table 01,dining-table,Quiet Luxury,dining-room,"Minimal, Calm",,images/dining-table/5259e030f358066e93d8fec6f7ce1576dd9b2a45cd37962bdfeb3a0ff87e5376.webp,
+SER-0053,Amber Dining Table 02,dining-table,Japandi,dining-room,"Warm, Cozy",dining-room,images/dining-table/3cff3f764a15c8a6292df1bac20458127e3d4db23ffd0823364821784eb459be.webp,images/dining-table/3cff3f764a15c8a6292df1bac20458127e3d4db23ffd0823364821784eb459be.webp
+SER-0177,Terra Dining Table 02,dining-table,Modern Contemporary,dining-room,"Warm, Cozy",,images/dining-table/2e9011a4a9f761503d1a5bf2be96b473a8d7edef098f4baa4e1e4bc1685b00d4.webp,
+SER-0336,Solis Dining Table 02,dining-table,Organic Modern,dining-room,"Warm, Cozy",,images/dining-table/4802fde82e261ee649d5f61f84f7a52fbc0de87cf83798bec605b803f5d60349.webp,
+SER-0513,Velvet Dining Table 01,dining-table,Quiet Luxury,dining-room,"Romantic, Cozy",,images/dining-table/a68a04e61ae5f0fd25112dc29c4bed94cf69e6a52bf4c114c7c7e8cc098bc906.webp,
+SER-0054,Amber Dining Table 03,dining-table,Japandi,dining-room,"Warm, Cozy",,images/dining-table/01105c36fb8cfaf46258ff427127395b0b61966dd63349ebeab4ce86c2f21a03.webp,images/dining-table/01105c36fb8cfaf46258ff427127395b0b61966dd63349ebeab4ce86c2f21a03.webp
+SER-0178,Terra Dining Table 03,dining-table,Modern Contemporary,dining-room,"Warm, Cozy",,images/dining-table/6a25aa07c5e5f5779e2f3a232e0ddf2eb44c6040984cffc84fa059c6f9792608.webp,
+SER-0337,Solis Dining Table 03,dining-table,Organic Modern,dining-room,"Warm, Cozy",,images/dining-table/a91fe70e0a7fe7df82431137b688b9b5a4ddac6a10611b12aabc6c699c62ab99.webp,
+SER-0516,Alder Dining Table 03,dining-table,Quiet Luxury,dining-room,"Warm, Cozy",,images/dining-table/8b85093db32ec424575e4e1a17b6fabbfb3bccb6fd88ae7de766cea536d15902.webp,
+SER-0107,Amber Coffee Table 01,coffee-table,Japandi,living-room,"Warm, Cozy",living-room,images/coffee-table/de5bc335fc94ed2a8dd4751bb2955419774d6faf200ba9f31f018b27f9f09b8c.webp,images/coffee-table/de5bc335fc94ed2a8dd4751bb2955419774d6faf200ba9f31f018b27f9f09b8c.webp
+SER-0150,Terra Coffee Table 01,coffee-table,Modern Contemporary,living-room,"Warm, Cozy",,images/coffee-table/ba75013a24c71d71359ae7f665cb8cf91b1a062996bdb6842bdd2d8968ef4c2d.webp,
+SER-0382,Prism Coffee Table 01,coffee-table,Organic Modern,living-room,"Energetic, Warm",,images/coffee-table/16371f6f52b8eecb3cb42f35d7a7cbaa740acd57bc80494ea902f2702a961a51.webp,
+SER-0607,Seren Coffee Table 01,coffee-table,Quiet Luxury,living-room,"Calm, Minimal",,images/coffee-table/fa2be5c14780ebfa659e7b5427b5993207bf49e874f883bd3653aab76ffbdd43.webp,
+SER-0108,Forma Coffee Table 01,coffee-table,Japandi,living-room,"Minimal, Calm",living-room,images/coffee-table/7de7a6eb2114570a1789ea532c162512e9fa5e28947d59cc96e8e7872729edf6.webp,images/coffee-table/7de7a6eb2114570a1789ea532c162512e9fa5e28947d59cc96e8e7872729edf6.webp
+SER-0151,Terra Coffee Table 02,coffee-table,Modern Contemporary,living-room,"Warm, Cozy",,images/coffee-table/798311b4e6def5933a87b4255530aae6e094ec7d23dff1fc76c9e129dee246ed.webp,
+SER-0384,Solis Coffee Table 02,coffee-table,Organic Modern,living-room,"Warm, Cozy",,images/coffee-table/f677d29c778c444635924c1404c6f43e8aae07756146cca05909ae8b3125874b.webp,
+SER-0608,Alder Coffee Table 01,coffee-table,Quiet Luxury,living-room,"Warm, Cozy",,images/coffee-table/caa1d4bd3474b242f1bcc9c3c6977b7c4b4eda711acf8ee765e04ff03eb33ed1.webp,
+SER-0109,Forma Coffee Table 02,coffee-table,Japandi,living-room,"Minimal, Calm",,images/coffee-table/4cebcdd82cc5b6e62a50196ea77927c6e0811e8cd3a826c7c361d9fe865baf9f.webp,images/coffee-table/4cebcdd82cc5b6e62a50196ea77927c6e0811e8cd3a826c7c361d9fe865baf9f.webp
+SER-0152,Axis Coffee Table 01,coffee-table,Modern Contemporary,living-room,"Minimal, Calm",,images/coffee-table/8cb78aca5acacfce8ce102a52731b88f4ff53309263d8dfb1f275b0cc081ff8b.webp,
+SER-0388,Solis Coffee Table 05,coffee-table,Organic Modern,living-room,"Warm, Cozy",,images/coffee-table/2d1c41cc7e8335d0983401b5527042af459143ec953856789bed6453772e06c1.webp,
+SER-0609,Alder Coffee Table 02,coffee-table,Quiet Luxury,living-room,"Warm, Cozy",,images/coffee-table/d1fa4553335b99ddd5883c896f115980ea8831d322053d020775b9e0fb9a5acb.webp,
+SER-0280,Solis Bed 04,bed,Organic Modern,bedroom,"Warm, Cozy",,images/bed/b4693a7cdbf3c98d3ea517419161ee43d7f88cf452cd3e605e620c5bc417b548.webp,
+SER-0445,Alder Bed 01,bed,Quiet Luxury,bedroom,"Warm, Cozy",,images/bed/a4cce1c294ec5a42ef20bdef9e82d2f4762b4d241fd23c9efff6d2db1205f971.webp,
+SER-0272,Solis Bed 01,bed,Organic Modern,bedroom,"Warm, Cozy",,images/bed/66d88e07e257db77e39ffbf68a751fc5f2ddc6849f8ee1a80d28f43edf4d4fc2.webp,
+SER-0446,Tempo Bed 01,bed,Quiet Luxury,bedroom,"Energetic, Warm",,images/bed/4187d8ca51623e27c29c72973ca3852d4fe97acd1e55eaf2236edd9513e4c10c.webp,
+SER-0273,Drift Bed 01,bed,Organic Modern,bedroom,"Calm, Minimal",bedroom,images/bed/82f8c947342df9be86b5894722c863ee1eb6eb0eb580f8bc447a4edb8c6ea79b.webp,cutouts/bed/ff195dac1438e922eaa6d2473fa7c06dd53cdaa905e5bc117070d6e99461dbe5.webp
+SER-0447,Alder Bed 02,bed,Quiet Luxury,bedroom,"Warm, Cozy",,images/bed/3aa824925330664ed2f53b8f1a4947bf39daff73f6956e71d561750a747b1af1.webp,
+SER-0274,Drift Bed 02,bed,Organic Modern,bedroom,"Calm, Minimal",,images/bed/e8132440e32c0b1bcefa50c655326007661eeffde1db28bc75138aca1aa6060d.webp,
+SER-0448,Velvet Bed 01,bed,Quiet Luxury,bedroom,"Romantic, Cozy",,images/bed/79d9f0e599bdc18d9861c75b9900b5cf222dc2b8449537e6c03e330cc36b6038.webp,
+SER-0275,Rose Bed 01,bed,Organic Modern,bedroom,"Romantic, Cozy",,images/bed/9e1e22d255e1a0d333d215dc880a195a608c36e8a343af88e66f6f62f9670ddf.webp,
+SER-0450,Velvet Bed 02,bed,Quiet Luxury,bedroom,"Romantic, Cozy",bedroom,images/bed/22d2d07d251cad121d8ea5240e254e5997fc5b9f87caa3900e20babec08318fa.webp,cutouts/bed/87d938fd3d08bd6d612ad044b1ec689b72b102154ae79186ff57b91adc613ee5.webp
+SER-0276,Linea Bed 01,bed,Organic Modern,bedroom,"Minimal, Calm",,images/bed/be0317b28fc646310dc8f09b579cf526abd83fc4a4227eb578428205e5687b1f.webp,
+SER-0451,Tempo Bed 03,bed,Quiet Luxury,bedroom,"Energetic, Warm",,images/bed/5c24e6170f2b9a4c6bca53c19408feae16349c65673c2f6fe7a0ff778edc3ac6.webp,
+SER-0286,Solis Bedside Table 01,bedside-table,Organic Modern,bedroom,"Warm, Cozy",,images/bedside-table/587158f7d760c65098721a34ce6907a77dbcab88fb6e20212b096e2dcdebe665.webp,
+SER-0465,Alder Bedside Table 01,bedside-table,Quiet Luxury,bedroom,"Warm, Cozy",bedroom,images/bedside-table/cefc9ae8d4cfc3ecd52b889d3fa5bd51392a5913902c1d7d884227a8a83e2c73.webp,cutouts/bedside-table/4b1c224d29445cc9f33c1205c6dd67620330faa2719ce4876d0e8a4b18a71dbb.webp
+SER-0288,Drift Bedside Table 01,bedside-table,Organic Modern,bedroom,"Calm, Minimal, Romantic",bedroom,images/bedside-table/e9d3423d3815ec5f4472c5e7a7c2faae923224ff2afaadc102201df5a9c5a32c.webp,cutouts/bedside-table/96bfe2bcaee4e200d39784a0576f85416b2813cf951f30464cf8524e49dcfd91.webp
+SER-0466,Alder Bedside Table 02,bedside-table,Quiet Luxury,bedroom,"Warm, Cozy",,images/bedside-table/cf50ccf692cfdaad7138f3af39d7b6c5c1dfbb538990d7517ec0ae56ebc87acf.webp,
+SER-0289,Drift Bedside Table 02,bedside-table,Organic Modern,bedroom,"Calm, Minimal",,images/bedside-table/245d067edab83018349cc8f0ebaa46920fd72dca943680103e2a774c0e994b9a.webp,
+SER-0467,Alder Bedside Table 03,bedside-table,Quiet Luxury,bedroom,"Warm, Cozy",,images/bedside-table/93453515d4a75d20cf1a722792d0b7eabc90e904ab57023f6a1bf1cedb69fe14.webp,
+SER-0468,Alder Bedside Table 04,bedside-table,Quiet Luxury,bedroom,"Warm, Cozy",,images/bedside-table/d0b8a7a28c7c71498eac4faf6836fe65bae8f1169f2f1b5b7e6532932023f517.webp,
+SER-0469,Alder Bedside Table 05,bedside-table,Quiet Luxury,bedroom,"Warm, Cozy",,images/bedside-table/f1bd75307427631b031b4c33217b0cbe1fd71284cf659d31cff553f0b8753519.webp,
+SER-0217,Solis Bathroom Vanity 01,bathroom-vanity,Organic Modern,bathroom,"Warm, Cozy",,images/bathroom-vanity/33069f55c02d6ca9d786dafd1841e37822a1386a080c4c0bb3010e05958b64d7.webp,
+SER-0396,Alder Bathroom Vanity 01,bathroom-vanity,Quiet Luxury,bathroom,"Warm, Cozy",bathroom,images/bathroom-vanity/dcf9f46cd02a9bed3350e7140302dd3292b90b7ad3b051799eb34abcd4a76cb8.webp,cutouts/bathroom-vanity/19a6ff77378a8dc86b395dc552b5f9edbf9b48efec57939d27bfc82f52da3456.webp
+SER-0220,Solis Bathroom Vanity 02,bathroom-vanity,Organic Modern,bathroom,"Warm, Cozy",,images/bathroom-vanity/3c52bd8e4600544050b98d24de2dceba00d3a7b655d26c4765a069876331a8a4.webp,
+SER-0397,Alder Bathroom Vanity 02,bathroom-vanity,Quiet Luxury,bathroom,"Warm, Cozy",,images/bathroom-vanity/e33df7ca0f738ca2a8ba800cfc8f50006d593a4971eb885b4490e0729b924132.webp,
+SER-0221,Drift Bathroom Vanity 01,bathroom-vanity,Organic Modern,bathroom,"Calm, Minimal",bathroom,images/bathroom-vanity/329e9a39064fc45408635158f50c46cc9c91255936f8b756342d96b1054a4cf5.webp,cutouts/bathroom-vanity/e283cacdf32ec426c2b038fea977b3bb9d6ee932ded8739cb3c7ba374b2d174a.webp
+SER-0398,Alder Bathroom Vanity 03,bathroom-vanity,Quiet Luxury,bathroom,"Warm, Cozy",,images/bathroom-vanity/c9e7842bfd2383f84fb2f88ad6e984890872ed96f111af1366f34c58f1ea647f.webp,
+SER-0223,Solis Bathroom Vanity 04,bathroom-vanity,Organic Modern,bathroom,"Warm, Cozy",,images/bathroom-vanity/c8fd1364515a9974ac057f557e083c46fa8e7a802ba2829ade741a4a0a152d49.webp,
+SER-0399,Alder Bathroom Vanity 04,bathroom-vanity,Quiet Luxury,bathroom,"Warm, Cozy",,images/bathroom-vanity/d0a09d7d3321886d662fb39e21c49f261aa00a65a9d1568b46039e7fd337fb21.webp,
+SER-0224,Drift Bathroom Vanity 02,bathroom-vanity,Organic Modern,bathroom,"Calm, Minimal",,images/bathroom-vanity/751c01dfd965e0f39a5c5cf867498537ef789a516a65432404d069625baecb32.webp,
+SER-0400,Alder Bathroom Vanity 05,bathroom-vanity,Quiet Luxury,bathroom,"Warm, Cozy",,images/bathroom-vanity/b55c28f479086d643df68d4e9cf28acf73e96763954f4369149f0f05876b7120.webp,
+SER-0077,Amber Mirror 01,mirror,Japandi,bedroom,"Warm, Cozy",bedroom,images/mirror/6e2cc520edd6e45655b9a14f67beded7a7addf0eece1f3dda55c7611dd62b85a.webp,cutouts/mirror/e1942b94f75ee19aad6d0c936fbd454a4d75a8b90fc8856f1f83dfe34696694d.webp
+SER-0079,Amber Mirror 03,mirror,Japandi,living-room,"Warm, Cozy",,images/mirror/2927dc14877cb45442b01478aec150cdd13093ef82cbf19c8ecebac2836cc879.webp,
+SER-0084,Amber Mirror 06,mirror,Japandi,bathroom,"Warm, Cozy",bathroom,images/mirror/5d22905860be16b4126004852227d746b3fbc01b6ab1662c6572f6716c223897.webp,cutouts/mirror/6ba5e0960707704c88284a31ba7f8b95d86774edd3a76f77ebee088ffa1e355c.webp
+SER-0257,Rose Mirror 01,mirror,Organic Modern,living-room,"Romantic, Cozy",,images/mirror/b8d5c89036a35516cac2809b039d511715d4d5c9773a5d64c876f2167a695588.webp,
+SER-0258,Solis Mirror 01,mirror,Organic Modern,bathroom,"Warm, Cozy",,images/mirror/b36ba576bcc63a359d603e9f744a8478d5a8a81685c6cdf97b29ee91f9bd83df.webp,
+SER-0259,Rose Mirror 02,mirror,Organic Modern,bedroom,"Romantic, Cozy",,images/mirror/29a105b87d8302451c541459bbbb8045a3d5692afda202eebd64f8a0b35e6a93.webp,
+SER-0431,Mono Mirror 01,mirror,Quiet Luxury,bathroom,"Minimal, Calm",,images/mirror/0899d976dd061f9974f7fd224de80495e026e49dbbae564493cb712e463ae28c.webp,
+SER-0437,Alder Mirror 03,mirror,Quiet Luxury,bedroom,"Warm, Cozy",,images/mirror/293e966f14445395d947b134d6dde8cc64713eae367a6c0ebf7b8fa6f1b74149.webp,
+SER-0443,Mono Mirror 03,mirror,Quiet Luxury,living-room,"Minimal, Calm",,images/mirror/7fffbeb017c53271c961b154b4cbb2514fdefabeb540e559df83bcc9f6c7b63e.webp,
+SER-0078,Amber Mirror 02,mirror,Japandi,bedroom,"Warm, Cozy",,images/mirror/f142ad84b960d4418257e9ec4dc6e9f9316668eda7a7bdea10baf144c30ccd48.webp,
+SER-0081,Amber Mirror 04,mirror,Japandi,living-room,"Warm, Cozy",,images/mirror/bd6cb945c911486f8e0ee8b72ae2fed20a944ffcdb384a27e69ca05f3543ab11.webp,
+SER-0087,Amber Mirror 07,mirror,Japandi,bathroom,"Warm, Cozy",,images/mirror/97c4fe7a82d72822eeb1afe198e2416939f427a4402dfdbb401b9dcceb4be856.webp,
+SER-0036,Aura Rug 01,rug,Japandi,living-room,"Calm, Minimal","living-room, dining-room",images/rug/e83c24e4afca9886d26ea9bf5f46e9e2583f7bb6f7920cc2545a8a2713a51236.webp,cutouts/rug/de9a86db0c5829a8075e4a0261b9e06c70b55a93a79883ff5a93856c38421e6d.webp
+SER-0171,Lucent Rug 01,rug,Modern Contemporary,living-room,"Calm, Minimal",,images/rug/10635cf0d4128897d1f550107c8a8baa2355566f578901c1dfc8ed9eb0cc8c79.webp,
+SER-0311,Prism Rug 01,rug,Organic Modern,living-room,"Energetic, Warm",,images/rug/e07f1a81f5037ff41ed203f6808bddfc246018e4b59c5ce690851f57de5d7713.webp,
+SER-0567,Tempo Rug 01,rug,Quiet Luxury,living-room,"Energetic, Warm",,images/rug/65f7e12012663dd8f70800218f5561d4f6f1db631fa1ddd8960e3f960360b493.webp,
+SER-0037,Aura Rug 02,rug,Japandi,living-room,"Calm, Minimal",,images/rug/7f26fc254250eae4b7e5e70f6ce54f4c449f6f905e1f63da113d76e7567e4e48.webp,
+SER-0172,Axis Rug 01,rug,Modern Contemporary,living-room,"Minimal, Calm",,images/rug/c4893922712db56d6c0b0b27d59c1ea669be352206cef7d119414c5dbfcfdbd7.webp,
+SER-0312,Rose Rug 01,rug,Organic Modern,living-room,"Romantic, Cozy",,images/rug/3bc20c366e20026fc54aeb74019dedddf0df7a9afa0def35abbae36680b992fd.webp,
+SER-0568,Velvet Rug 01,rug,Quiet Luxury,living-room,"Romantic, Cozy",,images/rug/5b1fb297898a7f39529d30f911dcc19335e605fc5141b04f7cc5b9a8f935b2e1.webp,
+SER-0038,Nest Rug 01,rug,Japandi,living-room,"Cozy, Calm, Warm",,images/rug/7ea6e14d66bbc69128b7b6d24065cc9e988708a7af8de057ce690e68b0aeed93.webp,
+SER-0173,Lucent Rug 02,rug,Modern Contemporary,living-room,"Calm, Minimal",,images/rug/0cd26d3b868502f9ff61db76b1d9ee6fa8e28822ec278866feecd8c5a03e6140.webp,
+SER-0313,Rose Rug 02,rug,Organic Modern,living-room,"Romantic, Cozy",,images/rug/a4a991e8a5c10e0cc9b4ae4f74e1b8a1abfa9aea2515aab945a8696e1caaa353.webp,
+SER-0569,Tempo Rug 02,rug,Quiet Luxury,living-room,"Energetic, Warm",,images/rug/4e9b7256f266f8d65d5f22231b522f30074dd5fd46cbd1200b7dc8cc4de2388d.webp,
+SER-0016,Amber Pendant Light 01,pendant-light,Japandi,dining-room,"Warm, Cozy",dining-room,images/pendant-light/140dd948865023f566cd813e4f10851f679176ec7c23bcfb03e6774bd37350ed.webp,images/pendant-light/140dd948865023f566cd813e4f10851f679176ec7c23bcfb03e6774bd37350ed.webp
+SER-0024,Forma Pendant Light 01,pendant-light,Japandi,living-room,"Minimal, Calm",,images/pendant-light/e0af3129b9be9a70e94f18aca4868d2a128e252dd6378c26091bb3c602c21dde.webp,images/pendant-light/e0af3129b9be9a70e94f18aca4868d2a128e252dd6378c26091bb3c602c21dde.webp
+SER-0203,Sonnet Pendant Light 01,pendant-light,Modern Contemporary,dining-room,"Romantic, Cozy",,images/pendant-light/3a078eb4196a5908364b049c6d9d2263b461ea451c078aa4d425c068a8e50aec.webp,
+SER-0240,Solis Pendant Light 01,pendant-light,Organic Modern,dining-room,"Warm, Cozy",bathroom,images/pendant-light/6fe82ae4c4a60706ee639b565c042237a52d91b67e213b0b2cd81e0aaeafc22c.webp,images/pendant-light/6fe82ae4c4a60706ee639b565c042237a52d91b67e213b0b2cd81e0aaeafc22c.webp
+SER-0247,Rose Pendant Light 01,pendant-light,Organic Modern,bedroom,"Romantic, Cozy",,images/pendant-light/97cee4168bbc8c3f215030439da215dfecead17a265c512ae3523119232a6f94.webp,images/pendant-light/97cee4168bbc8c3f215030439da215dfecead17a265c512ae3523119232a6f94.webp
+SER-0291,Linea Pendant Light 01,pendant-light,Organic Modern,living-room,"Minimal, Calm",,images/pendant-light/96abc509e05c53b2a480cf035ae7d41e31816f3ada27ca26a9c04cd321824367.webp,images/pendant-light/96abc509e05c53b2a480cf035ae7d41e31816f3ada27ca26a9c04cd321824367.webp
+SER-0485,Velvet Pendant Light 01,pendant-light,Quiet Luxury,living-room,"Romantic, Cozy",,images/pendant-light/6eafb9874fb716d5d6b6d35e926eef13c9116b2ed7f0236ecf546e1c2cc2986a.webp,
+SER-0491,Velvet Pendant Light 06,pendant-light,Quiet Luxury,bedroom,"Romantic, Cozy",,images/pendant-light/3346df3b92015597170e553e1dd826d440d6b4aa2eb19b83c4b14bc077510346.webp,
+SER-0490,Velvet Pendant Light 05,pendant-light,Quiet Luxury,dining-room,"Romantic, Cozy",,images/pendant-light/cab7e02cc20a1bd46a4b7e869242f44d3e9e3ee9f037ddfc7d1968819a410bb4.webp,
+SER-0025,Amber Pendant Light 02,pendant-light,Japandi,dining-room,"Warm, Cozy",dining-room,images/pendant-light/20ca64d88c6897aaacc1f8435b82b44e14e48ca176b066b65fdba018724f4751.webp,images/pendant-light/20ca64d88c6897aaacc1f8435b82b44e14e48ca176b066b65fdba018724f4751.webp
+SER-0207,Sonnet Pendant Light 02,pendant-light,Modern Contemporary,dining-room,"Romantic, Cozy",,images/pendant-light/450bd69c85a43a82cefb8814309b92ad2bc8834eff3464577ce850d99ed8b5b9.webp,
+SER-0293,Rose Pendant Light 03,pendant-light,Organic Modern,dining-room,"Romantic, Cozy",,images/pendant-light/0f323e5dca648b11708320f67efea047b022191039a78bd897b7d14c26a57908.webp,images/pendant-light/0f323e5dca648b11708320f67efea047b022191039a78bd897b7d14c26a57908.webp
+SER-0019,Lune Wall Light 01,wall-light,Japandi,living-room,"Romantic, Cozy",,images/wall-light/cd6a77de8a3f3d5b17d25cfd3f736a1d2df289d9fb3af0dccd5b5bdd4866c319.webp,images/wall-light/cd6a77de8a3f3d5b17d25cfd3f736a1d2df289d9fb3af0dccd5b5bdd4866c319.webp
+SER-0238,Solis Wall Light 01,wall-light,Organic Modern,bathroom,"Warm, Cozy",bathroom,images/wall-light/d6a407f9deb0d96a82f92ac68819eab5dbf51afae75a96d9b8345c1246c0aede.webp,images/wall-light/d6a407f9deb0d96a82f92ac68819eab5dbf51afae75a96d9b8345c1246c0aede.webp
+SER-0239,Solis Wall Light 02,wall-light,Organic Modern,living-room,"Warm, Cozy",,images/wall-light/28716114df8118463c25200a06e6ce12bb6db07531edb22ed1b969ca1a66c7ea.webp,images/wall-light/28716114df8118463c25200a06e6ce12bb6db07531edb22ed1b969ca1a66c7ea.webp
+SER-0414,Velvet Wall Light 04,wall-light,Quiet Luxury,bathroom,"Romantic, Cozy",,images/wall-light/b3f31ae0f1ff4ffc86bee6fc4fe3b66e381547eefe6261b85ef5abd5a1dc1d11.webp,
+SER-0022,Lune Wall Light 02,wall-light,Japandi,living-room,"Romantic, Cozy",,images/wall-light/dcfb81429bcb6cb9ebcd8f51f401346d994f6ce0f66a59dc1a2b01f821e884a7.webp,images/wall-light/dcfb81429bcb6cb9ebcd8f51f401346d994f6ce0f66a59dc1a2b01f821e884a7.webp
+SER-0241,Rose Wall Light 01,wall-light,Organic Modern,bathroom,"Romantic, Cozy",,images/wall-light/4032461b09b414d69129e7b3e54d017fe6ba7aa984f7de10ba2a7853965aef69.webp,images/wall-light/4032461b09b414d69129e7b3e54d017fe6ba7aa984f7de10ba2a7853965aef69.webp
+SER-0249,Linea Wall Light 01,wall-light,Organic Modern,living-room,"Minimal, Calm",,images/wall-light/817466c1f51fdfd9889b5e671832529fb027b5ab19fda0e1063740068b858388.webp,images/wall-light/817466c1f51fdfd9889b5e671832529fb027b5ab19fda0e1063740068b858388.webp
+SER-0415,Alder Wall Light 01,wall-light,Quiet Luxury,bathroom,"Warm, Cozy",,images/wall-light/815a902f15d2fe757785b78ede862ba54b75ee45c087f218a2c5b63d9289eb17.webp,
+SER-0029,Aura Ceiling Light 01,ceiling-light,Japandi,living-room,"Calm, Minimal",,images/ceiling-light/605cbd1ff26eb33ee4da4f4c9e42747ed578473157b6c4ea99e80d3b21733adc.webp,images/ceiling-light/605cbd1ff26eb33ee4da4f4c9e42747ed578473157b6c4ea99e80d3b21733adc.webp
+SER-0237,Rose Ceiling Light 01,ceiling-light,Organic Modern,bathroom,"Romantic, Cozy",,images/ceiling-light/d4eeb47586496c6267fcb2288726e78b7f5918c7cf67354d46bf839184b2e604.webp,images/ceiling-light/d4eeb47586496c6267fcb2288726e78b7f5918c7cf67354d46bf839184b2e604.webp
+SER-0244,Rose Ceiling Light 02,ceiling-light,Organic Modern,bedroom,"Romantic, Cozy",,images/ceiling-light/ec95cfb1559bc0c1b30af8bbea8ef9eaeae4d7e87f7837fdc678c9c1feb1db28.webp,images/ceiling-light/ec95cfb1559bc0c1b30af8bbea8ef9eaeae4d7e87f7837fdc678c9c1feb1db28.webp
+SER-0245,Solis Ceiling Light 01,ceiling-light,Organic Modern,living-room,"Warm, Cozy",bathroom,images/ceiling-light/51c4b60c7e7e4d77f41ded808c61900dd842ca9b40ecc7c930cdfb1003f38ecd.webp,images/ceiling-light/51c4b60c7e7e4d77f41ded808c61900dd842ca9b40ecc7c930cdfb1003f38ecd.webp
+SER-0307,Rose Ceiling Light 07,ceiling-light,Organic Modern,dining-room,"Romantic, Cozy",,images/ceiling-light/6dbcd0c020157325e57f60c962aa3bb5d40e09ccf62e95dd2e77b1579523e5f3.webp,images/ceiling-light/1468343ab9ba7cef43a717681d6dbafbc4d238f1fc17ccec90f24cf4b74c34d2.webp
+SER-0418,Cocoon Ceiling Light 01,ceiling-light,Quiet Luxury,bathroom,"Cozy, Calm, Warm",,images/ceiling-light/4a43d537e25fc3c98c54b69dc4bee3c6e19ff0ae984734955dd9f370cbabb86c.webp,
+SER-0017,Nest Table Lamp 01,table-lamp,Japandi,living-room,"Cozy, Calm, Warm","living-room, bedroom",images/table-lamp/b3a85ab690308eca60754a51f338fc47c07148aac62c8bb1924af2ccc1b7fe40.webp,images/table-lamp/b3a85ab690308eca60754a51f338fc47c07148aac62c8bb1924af2ccc1b7fe40.webp
+SER-0206,Ember Table Lamp 01,table-lamp,Modern Contemporary,living-room,"Cozy, Calm, Warm",,images/table-lamp/4ae626fc9dc89d3876bd1be67e8d5e345b6aceca7ab673ac7e3292aaf709a7d1.webp,
+SER-0018,Lune Table Lamp 01,table-lamp,Japandi,living-room,"Romantic, Cozy",,images/table-lamp/3fa5852ecac1e5c704de7366dcbb93504d63da2852c27c0389a39adeaafaf8a6.webp,images/table-lamp/3fa5852ecac1e5c704de7366dcbb93504d63da2852c27c0389a39adeaafaf8a6.webp
+SER-0023,Nest Table Lamp 02,table-lamp,Japandi,living-room,"Cozy, Calm, Warm",,images/table-lamp/d9d349009c5d452bc31b1bd2fbc7c9df07290de7d7a3660f3c58c62e42b3c5a3.webp,images/table-lamp/d9d349009c5d452bc31b1bd2fbc7c9df07290de7d7a3660f3c58c62e42b3c5a3.webp
+SER-0027,Aura Table Lamp 01,table-lamp,Japandi,living-room,"Calm, Minimal",bedroom,images/table-lamp/c84cb210570a1b970f50fe1df23b2db2de41b2c0b5dacf04e67523d3596ed93b.webp,images/table-lamp/c84cb210570a1b970f50fe1df23b2db2de41b2c0b5dacf04e67523d3596ed93b.webp
+SER-0035,Amber Table Lamp 01,table-lamp,Japandi,living-room,"Warm, Cozy",,images/table-lamp/7a30cf60a5f28ce47f8041ba746cd40c9900e01cfe9c2618004003d73c4338af.webp,images/table-lamp/7a30cf60a5f28ce47f8041ba746cd40c9900e01cfe9c2618004003d73c4338af.webp
+SER-0020,Amber Floor Lamp 01,floor-lamp,Japandi,living-room,"Warm, Cozy",living-room,images/floor-lamp/ceda4493c674ffd9be033e66cbc32494ad415d4984a9fadb33bdcdfc8840fc66.webp,images/floor-lamp/ceda4493c674ffd9be033e66cbc32494ad415d4984a9fadb33bdcdfc8840fc66.webp
+SER-0204,Nova Floor Lamp 01,floor-lamp,Modern Contemporary,living-room,"Energetic, Warm",,images/floor-lamp/3b20aeb24599951f056c4c024356d863436a872b46a54eb1d701067d07b83818.webp,
+SER-0021,Forma Floor Lamp 01,floor-lamp,Japandi,living-room,"Minimal, Calm",,images/floor-lamp/82b4bc649ee57dd9b34cffa57d16ec060a16ec6eddb6a247bcae86540e39e07d.webp,images/floor-lamp/82b4bc649ee57dd9b34cffa57d16ec060a16ec6eddb6a247bcae86540e39e07d.webp
+SER-0205,Axis Floor Lamp 01,floor-lamp,Modern Contemporary,living-room,"Minimal, Calm",,images/floor-lamp/a8f8323eb4773f879346d29b81f78b7598459cfc52aca359d881ca8f62c56b08.webp,
+SER-0208,Sonnet Floor Lamp 01,floor-lamp,Modern Contemporary,living-room,"Romantic, Cozy",,images/floor-lamp/8b90885c977f41592fec676de6bc3b86ee5fb3de5e38ecde13609d8902bcff7a.webp,
+SER-0209,Terra Floor Lamp 01,floor-lamp,Modern Contemporary,living-room,"Warm, Cozy",,images/floor-lamp/b5c17f2c1b173dae286caff92b18acca8573ea576fec1fa06cad6bd20c09445d.webp,
+SER-0118,Amber Side Table 02,side-table,Japandi,living-room,"Warm, Cozy",living-room,images/side-table/5852df0602587ea735007b7c8feee9ed77e0438ef5400cbd0ad45c05be750f0e.webp,images/side-table/5852df0602587ea735007b7c8feee9ed77e0438ef5400cbd0ad45c05be750f0e.webp
+SER-0119,Forma Side Table 01,side-table,Japandi,living-room,"Minimal, Calm",,images/side-table/2ad040d5963aa34b697ba9fd92bbecf7dc895686dda756c6bd43753eca84c5fe.webp,images/side-table/2ad040d5963aa34b697ba9fd92bbecf7dc895686dda756c6bd43753eca84c5fe.webp
+SER-0121,Forma Side Table 02,side-table,Japandi,living-room,"Minimal, Calm",,images/side-table/827b7126c79c83f564a6ef20d0458376400cd27a65e41a940e895087bf138715.webp,images/side-table/827b7126c79c83f564a6ef20d0458376400cd27a65e41a940e895087bf138715.webp
+SER-0122,Forma Side Table 03,side-table,Japandi,living-room,"Minimal, Calm",,images/side-table/b9dcf441ee481c2bada59b5634b8ca8d56ab7863e1ac1d0df5cd92f0b080696d.webp,images/side-table/b9dcf441ee481c2bada59b5634b8ca8d56ab7863e1ac1d0df5cd92f0b080696d.webp
+SER-0111,Aura Side Table 01,side-table,Japandi,living-room,"Calm, Minimal",,images/side-table/0402c87f6d840148a3691301f05e50d8e7ed937984a3af176cfef0fa5c74fe34.webp,images/side-table/0402c87f6d840148a3691301f05e50d8e7ed937984a3af176cfef0fa5c74fe34.webp
+SER-0110,Amber Side Table 01,side-table,Japandi,living-room,"Warm, Cozy",,images/side-table/642fc6dfdd1cc47941901df63efa041a7e6480e1e24487a840e3da67e9bc5e95.webp,
+SER-0155,Terra TV Console 01,tv-console,Modern Contemporary,living-room,"Warm, Cozy",,images/tv-console/f03d43196143f13da5b971b2a8721708921a06069e3583798389baaeed21a01e.webp,
+SER-0156,Terra TV Console 02,tv-console,Modern Contemporary,living-room,"Warm, Cozy",,images/tv-console/4a011bf401cf7f33adb8700beef2ceda9100254fa9f1023b4ad90942b1de8fbb.webp,
+SER-0161,Axis TV Console 02,tv-console,Modern Contemporary,living-room,"Minimal, Calm",living-room,images/tv-console/29d9bd410b2adc8776e86b5a472d4641e0c767633ed537544ff193604295e6af.webp,cutouts/tv-console/4fbb66381ded45fdb42ca976995b42a32d88ebcab620f32232e4f2e552c39992.webp
+SER-0162,Terra TV Console 06,tv-console,Modern Contemporary,living-room,"Warm, Cozy",,images/tv-console/98da82cb220a8ba06654df0ec347bbf3ca829915e95a3b9b56dccc5055ac4043.webp,
+SER-0163,Terra TV Console 07,tv-console,Modern Contemporary,living-room,"Warm, Cozy",,images/tv-console/30131d61101fc1d4e6be3fbbf233085f8e0375e4c0b5951a600689e7090a0397.webp,
+SER-0154,Axis TV Console 01,tv-console,Modern Contemporary,living-room,"Minimal, Calm",,images/tv-console/3d53a27765c7115f2a0838621f905c86abce984f1fcd0a67e8d1cab86e0bd1aa.webp,
+SER-0166,Terra Shelving 01,shelving,Modern Contemporary,living-room,"Warm, Cozy",living-room,images/shelving/cc7e41f36742b7559d2437bca8c7158dac08d945479e9cf6e0fee4aa8a695e3a.webp,cutouts/shelving/d12c973dae51b54cf94f83a58ff7f0438bfc7c6e5468f33288992ebb53047dd3.webp
+SER-0167,Axis Shelving 01,shelving,Modern Contemporary,living-room,"Minimal, Calm",,images/shelving/0f646b687c425e67aae3993d0381ef5c8286605a37243df1149ba5d4ab3076ab.webp,
+SER-0168,Terra Shelving 02,shelving,Modern Contemporary,living-room,"Warm, Cozy",,images/shelving/b97c14172e3d8c4261cd8d3b21466e6589ec518a23ef6876f3b6a8b9986e240d.webp,
+SER-0169,Axis Shelving 02,shelving,Modern Contemporary,living-room,"Minimal, Calm",,images/shelving/1879adc32164c7d3a38556050e2f8781d79a28dfe3287aa07de12817b22698c1.webp,
+SER-0170,Axis Shelving 03,shelving,Modern Contemporary,living-room,"Minimal, Calm",,images/shelving/53cef28e73faf34d1b387d885bbfa2a2451c29b2975f18f7dddab5db1143f2ef.webp,
+SER-0284,Solis Chest of Drawers 01,chest-of-drawers,Organic Modern,bedroom,"Warm, Cozy",,images/chest-of-drawers/4ef5fd40fda8e01f0980e259613c1029e9bf15b2a8e15a6a15136c3b275ba991.webp,
+SER-0285,Solis Chest of Drawers 02,chest-of-drawers,Organic Modern,bedroom,"Warm, Cozy",bedroom,images/chest-of-drawers/e46ce44a3bee41e271a5a75f5a0744800a2988fcd3ac0f65e3781b7acfac42df.webp,cutouts/chest-of-drawers/f4b979caf71e268783fdb0658bdcdc1fc5a21685214685c379ffb3defb1a5d47.webp
+SER-0287,Linea Chest of Drawers 01,chest-of-drawers,Organic Modern,bedroom,"Minimal, Calm",,images/chest-of-drawers/0d1f953d237f12221365ad566d770239d4774d0ba3aefcfba8a4c528ed5deaec.webp,
+SER-0290,Solis Chest of Drawers 03,chest-of-drawers,Organic Modern,bedroom,"Warm, Cozy",,images/chest-of-drawers/d90ceb704f489d895c3b9682605c68a8f3b5dc3b5efc0d0935c18e696c5cdb09.webp,
+SER-0059,Forma Desk 01,desk,Japandi,bedroom,"Minimal, Calm",bedroom,images/desk/832bc4ff7488ebd5efac1e709e0dc9b3728f6b10ae004123010326f049ef89ba.webp,images/desk/832bc4ff7488ebd5efac1e709e0dc9b3728f6b10ae004123010326f049ef89ba.webp
+SER-0064,Amber Rocking Chair 01,rocking-chair,Japandi,living-room,"Warm, Cozy",living-room,images/rocking-chair/18b803625d6df15d9217757ec4b366be0b63273096373c81f717b9a312fd1752.webp,images/rocking-chair/18b803625d6df15d9217757ec4b366be0b63273096373c81f717b9a312fd1752.webp
+SER-0073,Nest Ottoman 01,ottoman,Japandi,living-room,"Cozy, Calm, Warm",living-room,images/ottoman/8c25c89c909327a303d132908ddb5d826ededb2b8ff72cb56aa1769eb34928e1.webp,images/ottoman/8c25c89c909327a303d132908ddb5d826ededb2b8ff72cb56aa1769eb34928e1.webp
+SER-0331,Solis Stool 01,stool,Organic Modern,dining-room,"Warm, Cozy",dining-room,images/stool/b38e4b2099e0977b627122efc0f550a307ca59e3d44ce472663311e766c7eaa2.webp,cutouts/stool/a66e174c47c762c48f7fac25e041afbd9293988103fc209dd455d68f903d90cc.webp

@@ -1,0 +1,14 @@
+/* Quiet interaction cues replace decorative diagonal arrows without changing layout. */
+[data-soft-action]{transition:background-color .2s ease,border-color .2s ease,color .2s ease,box-shadow .2s ease,text-decoration-color .2s ease}
+[data-soft-action]:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+a[data-soft-action]:not(:has(img,h2,h3,p,div)):not(.button):not(.ad-primary):not(.ad-outline){text-underline-offset:6px;text-decoration-thickness:1px}
+@media(hover:hover){
+ :is(button[data-soft-action],a.button[data-soft-action],a.ad-primary[data-soft-action],a.ad-outline[data-soft-action]):not(:disabled):not([aria-disabled="true"]):hover{background:#e9e3d8;color:#24231e;border-color:#958b7c;box-shadow:0 3px 10px #332b1d0d}
+ a[data-soft-action]:not(:has(img,h2,h3,p,div)):not(.button):not(.ad-primary):not(.ad-outline):hover{text-decoration-line:underline;text-decoration-thickness:1.5px;border-color:currentColor}
+ .ad-stats>a[data-soft-action]:hover,.hij-topic[data-soft-action]:hover{background:#eee9df;box-shadow:inset 0 0 0 1px #c9c0b3;text-decoration:none}
+ .ro-image[data-soft-action] img{transition:transform .35s ease}
+ .ro-image[data-soft-action]:hover img{transform:scale(1.025)}
+ [data-soft-action]:hover :is(.hre-explore,.jr-read,.mood-cinematic-cta){border-color:currentColor;text-decoration:underline;text-underline-offset:6px}
+}
+:is(button[data-soft-action],a.button[data-soft-action]):not(:disabled):not([aria-disabled="true"]):active{background:#ded5c7;color:#24231e;box-shadow:inset 0 1px 3px #332b1d20}
+@media(prefers-reduced-motion:reduce){[data-soft-action],[data-soft-action] img{transition:none!important}.ro-image[data-soft-action]:hover img{transform:none}}

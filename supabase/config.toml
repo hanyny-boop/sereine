@@ -1,0 +1,39 @@
+[functions.sepay-webhook]
+verify_jwt = false
+
+[functions.payment-status]
+verify_jwt = false
+
+[functions.sepay-ipn]
+verify_jwt = false
+
+[functions.create-order]
+verify_jwt = false
+
+[functions.admin-api]
+verify_jwt = false
+
+[functions.order-actions]
+verify_jwt = false
+
+[functions.guest-contact]
+verify_jwt = false
+
+[functions.receipt-mail]
+verify_jwt = false
+
+[functions.order-receipt]
+verify_jwt = false
+
+[functions.admin-product-image]
+verify_jwt = false
+
+# Public, read-only catalog for the Chatling product search action.
+[functions.chat-catalog]
+verify_jwt = false
+
+[functions.ghn-quote]
+verify_jwt = false
+
+[functions.carrier-tracking]
+verify_jwt = false
